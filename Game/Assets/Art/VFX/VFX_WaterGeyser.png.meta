@@ -1,0 +1,2359 @@
+fileFormatVersion: 2
+guid: ec7312d788460144586b4d62cad26a00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6268228555073282250
+    second: VFX_WaterGeyser_0
+  - first:
+      213: -4358726095651701827
+    second: VFX_WaterGeyser_1
+  - first:
+      213: 4971103408745994477
+    second: VFX_WaterGeyser_2
+  - first:
+      213: -7383646734064569176
+    second: VFX_WaterGeyser_3
+  - first:
+      213: 6852693068891435435
+    second: VFX_WaterGeyser_4
+  - first:
+      213: 7218455443705481673
+    second: VFX_WaterGeyser_5
+  - first:
+      213: -7506405750591950842
+    second: VFX_WaterGeyser_6
+  - first:
+      213: 4986572348109354049
+    second: VFX_WaterGeyser_7
+  - first:
+      213: -6674494673056189454
+    second: VFX_WaterGeyser_8
+  - first:
+      213: -8661680848601211538
+    second: VFX_WaterGeyser_9
+  - first:
+      213: 3148502687138418605
+    second: VFX_WaterGeyser_10
+  - first:
+      213: 1186009303346801727
+    second: VFX_WaterGeyser_11
+  - first:
+      213: -6252102878237693778
+    second: VFX_WaterGeyser_12
+  - first:
+      213: -3739050910743700631
+    second: VFX_WaterGeyser_13
+  - first:
+      213: -5584105249888496062
+    second: VFX_WaterGeyser_14
+  - first:
+      213: -1423147961138170459
+    second: VFX_WaterGeyser_15
+  - first:
+      213: 8971545227618847914
+    second: VFX_WaterGeyser_16
+  - first:
+      213: 6533500297864873214
+    second: VFX_WaterGeyser_17
+  - first:
+      213: -5899963628455199299
+    second: VFX_WaterGeyser_18
+  - first:
+      213: 3007866386572167310
+    second: VFX_WaterGeyser_19
+  - first:
+      213: 3579882475896536261
+    second: VFX_WaterGeyser_20
+  - first:
+      213: 2794423475044047028
+    second: VFX_WaterGeyser_21
+  - first:
+      213: -8019265724501182837
+    second: VFX_WaterGeyser_22
+  - first:
+      213: 8830775869913577987
+    second: VFX_WaterGeyser_23
+  - first:
+      213: -6474016004210583794
+    second: VFX_WaterGeyser_24
+  - first:
+      213: 3983450944967575275
+    second: VFX_WaterGeyser_25
+  - first:
+      213: -8213277392624065333
+    second: VFX_WaterGeyser_26
+  - first:
+      213: -4331422673810322335
+    second: VFX_WaterGeyser_27
+  - first:
+      213: 469186375261064496
+    second: VFX_WaterGeyser_28
+  - first:
+      213: 7717914460351977578
+    second: VFX_WaterGeyser_29
+  - first:
+      213: -2226289771209483140
+    second: VFX_WaterGeyser_30
+  - first:
+      213: 270192952193627248
+    second: VFX_WaterGeyser_31
+  - first:
+      213: -5088642860331681966
+    second: VFX_WaterGeyser_32
+  - first:
+      213: 9102049144497430843
+    second: VFX_WaterGeyser_33
+  - first:
+      213: 6151313951134221267
+    second: VFX_WaterGeyser_34
+  - first:
+      213: -2665370855004184878
+    second: VFX_WaterGeyser_35
+  - first:
+      213: -6053582392710736535
+    second: VFX_WaterGeyser_36
+  - first:
+      213: 8342503466242027495
+    second: VFX_WaterGeyser_37
+  - first:
+      213: -512908225770349850
+    second: VFX_WaterGeyser_38
+  - first:
+      213: 498595234819180656
+    second: VFX_WaterGeyser_39
+  - first:
+      213: -6207773143276194475
+    second: VFX_WaterGeyser_40
+  - first:
+      213: -2561578068361147628
+    second: VFX_WaterGeyser_41
+  - first:
+      213: -1010410777627436341
+    second: VFX_WaterGeyser_42
+  - first:
+      213: -8326550328293097139
+    second: VFX_WaterGeyser_43
+  - first:
+      213: 8724558608159703833
+    second: VFX_WaterGeyser_44
+  - first:
+      213: -1135496868754700732
+    second: VFX_WaterGeyser_45
+  - first:
+      213: 1715291243779267564
+    second: VFX_WaterGeyser_46
+  - first:
+      213: -3014666138201764029
+    second: VFX_WaterGeyser_47
+  - first:
+      213: -463805593749544952
+    second: VFX_WaterGeyser_48
+  - first:
+      213: 5191938117914292309
+    second: VFX_WaterGeyser_49
+  - first:
+      213: 367961186473392071
+    second: VFX_WaterGeyser_50
+  - first:
+      213: 8415948102585494163
+    second: VFX_WaterGeyser_51
+  - first:
+      213: -5283721201347942346
+    second: VFX_WaterGeyser_52
+  - first:
+      213: -5944031043837887890
+    second: VFX_WaterGeyser_53
+  - first:
+      213: 9122590151879718850
+    second: VFX_WaterGeyser_54
+  - first:
+      213: 481245445218241979
+    second: VFX_WaterGeyser_55
+  - first:
+      213: -1825491756772879853
+    second: VFX_WaterGeyser_56
+  - first:
+      213: -4072476058303659131
+    second: VFX_WaterGeyser_57
+  - first:
+      213: -1586205253280397082
+    second: VFX_WaterGeyser_58
+  - first:
+      213: 578654136745360846
+    second: VFX_WaterGeyser_59
+  - first:
+      213: -5349172603132953704
+    second: VFX_WaterGeyser_60
+  - first:
+      213: -1723695996486377178
+    second: VFX_WaterGeyser_61
+  - first:
+      213: -4823653693582218407
+    second: VFX_WaterGeyser_62
+  - first:
+      213: 3489923624430841232
+    second: VFX_WaterGeyser_63
+  - first:
+      213: 1347073533654133968
+    second: VFX_WaterGeyser_64
+  - first:
+      213: -6861729084525788476
+    second: VFX_WaterGeyser_65
+  - first:
+      213: -8293502405216975403
+    second: VFX_WaterGeyser_66
+  - first:
+      213: -3021408753009756920
+    second: VFX_WaterGeyser_67
+  - first:
+      213: -7630298496065547582
+    second: VFX_WaterGeyser_68
+  - first:
+      213: 409750792916356697
+    second: VFX_WaterGeyser_69
+  - first:
+      213: -5428229227448692992
+    second: VFX_WaterGeyser_70
+  - first:
+      213: -1451882379063684989
+    second: VFX_WaterGeyser_71
+  - first:
+      213: 1701117248213990563
+    second: VFX_WaterGeyser_72
+  - first:
+      213: 8259826485278564247
+    second: VFX_WaterGeyser_73
+  - first:
+      213: -8094825194313641373
+    second: VFX_WaterGeyser_74
+  - first:
+      213: -6625654729069212436
+    second: VFX_WaterGeyser_75
+  - first:
+      213: -1488845342989255734
+    second: VFX_WaterGeyser_76
+  - first:
+      213: -4275374350844035922
+    second: VFX_WaterGeyser_77
+  - first:
+      213: 5964002018747182068
+    second: VFX_WaterGeyser_78
+  - first:
+      213: -3934089067134035130
+    second: VFX_WaterGeyser_79
+  - first:
+      213: 8432707275089410667
+    second: VFX_WaterGeyser_80
+  - first:
+      213: 9137796909601300941
+    second: VFX_WaterGeyser_81
+  - first:
+      213: -1513795031447054228
+    second: VFX_WaterGeyser_82
+  - first:
+      213: 864334509474002873
+    second: VFX_WaterGeyser_83
+  - first:
+      213: -389759593488370988
+    second: VFX_WaterGeyser_84
+  - first:
+      213: 411740731111535907
+    second: VFX_WaterGeyser_85
+  - first:
+      213: -8292180788496671007
+    second: VFX_WaterGeyser_86
+  - first:
+      213: -6631944463644795312
+    second: VFX_WaterGeyser_87
+  - first:
+      213: -6073322681814490887
+    second: VFX_WaterGeyser_88
+  - first:
+      213: -1704533037803003667
+    second: VFX_WaterGeyser_89
+  - first:
+      213: 2549177570365956139
+    second: VFX_WaterGeyser_90
+  - first:
+      213: 8121862549681460964
+    second: VFX_WaterGeyser_91
+  - first:
+      213: -931584806385041985
+    second: VFX_WaterGeyser_92
+  - first:
+      213: -6034585755049605033
+    second: VFX_WaterGeyser_93
+  - first:
+      213: 4054357035161311316
+    second: VFX_WaterGeyser_94
+  - first:
+      213: 4947861118105555273
+    second: VFX_WaterGeyser_95
+  - first:
+      213: 5187286532122316546
+    second: VFX_WaterGeyser_96
+  - first:
+      213: -7748093285871759897
+    second: VFX_WaterGeyser_97
+  - first:
+      213: -8470166726435815990
+    second: VFX_WaterGeyser_98
+  - first:
+      213: -5989873840059577952
+    second: VFX_WaterGeyser_99
+  - first:
+      213: -5176270521202088526
+    second: VFX_WaterGeyser_100
+  - first:
+      213: 3980573367622966973
+    second: VFX_WaterGeyser_101
+  - first:
+      213: 8836894864904905853
+    second: VFX_WaterGeyser_102
+  - first:
+      213: 2866423289799411680
+    second: VFX_WaterGeyser_103
+  - first:
+      213: 1575716767823767149
+    second: VFX_WaterGeyser_104
+  - first:
+      213: 3036617774581962590
+    second: VFX_WaterGeyser_105
+  - first:
+      213: -1072602694457964227
+    second: VFX_WaterGeyser_106
+  - first:
+      213: 7628813431857964803
+    second: VFX_WaterGeyser_107
+  - first:
+      213: 6661627563222483987
+    second: VFX_WaterGeyser_108
+  - first:
+      213: -5472685580364622989
+    second: VFX_WaterGeyser_109
+  - first:
+      213: 3181756679931194163
+    second: VFX_WaterGeyser_110
+  - first:
+      213: -3767565784289235878
+    second: VFX_WaterGeyser_111
+  - first:
+      213: 4468550381054035956
+    second: VFX_WaterGeyser_112
+  - first:
+      213: -3594698176656723094
+    second: VFX_WaterGeyser_113
+  - first:
+      213: -3664424556015471071
+    second: VFX_WaterGeyser_114
+  - first:
+      213: -8954742331265254260
+    second: VFX_WaterGeyser_115
+  - first:
+      213: -3880671214472284487
+    second: VFX_WaterGeyser_116
+  - first:
+      213: -7737942448138373110
+    second: VFX_WaterGeyser_117
+  - first:
+      213: 8272852391174813823
+    second: VFX_WaterGeyser_118
+  - first:
+      213: -6342416144054792820
+    second: VFX_WaterGeyser_119
+  - first:
+      213: -8665702025644185151
+    second: VFX_WaterGeyser_120
+  - first:
+      213: -4058721893969913912
+    second: VFX_WaterGeyser_121
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterGeyser_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7fc3c3388461b54bac63ea5e2fcef89
+      internalID: -1631433761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83a83e2a386a564fb2d074773c17858
+      internalID: 744433370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8ce0c5d76c254e42a0ce29f22867974
+      internalID: 1925464047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_003
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf980cf699cc45f499908952f4559299
+      internalID: 1901297582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_004
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 417543c1cafc095409723010c98478ea
+      internalID: 1279629901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_005
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ef2a70054867e4ab3ecca6cb005c2d
+      internalID: 469612222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_006
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aee0a5988c1c5648bb2469234f76da5
+      internalID: 1795111579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_007
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c308d47e6448da6488df31cfe39aff6a
+      internalID: 1633230639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_008
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1344
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01fbb615efa257c4698e3bc5d7530705
+      internalID: 849210133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf165632a4e82c84db325933460319da
+      internalID: -1242855847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_010
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc6bc64a80a81e4288edd02efd2b062
+      internalID: -570517188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_011
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f212e6a9b4d75c4081eb79ff147672b
+      internalID: -1565733474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_012
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef83661508268da42a71abf2a8fc33ad
+      internalID: -957531101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_013
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4ff715f7fe5feb498def31b0a561e59
+      internalID: 600099265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_014
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5bba1d501a63f4cb713051854ec1bb
+      internalID: 1260941124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_015
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8e6de57e530f3145b60d9789f7ced23
+      internalID: 1985317247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_016
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498b8f029d3b475489aa35e0435f9bbe
+      internalID: 2099414321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_017
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1176
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 070bf56d54e3fbc45935ac6b61ee6a36
+      internalID: 1444732746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f0d76702e770d46bc09a9802ef1e51
+      internalID: 1979876016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_019
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a910078ed1e794e866c21f8de884ab
+      internalID: -751170834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_020
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91a067f1d541cdf4a853e95d06bc85a7
+      internalID: 392531229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_021
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c0d1a0400ea7345877e1543d3ef231
+      internalID: 1236129206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_022
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ce933a5d6f80e14bba9068c571ec577
+      internalID: -36572767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_023
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee272a80610a9b24c90e4880491a2d32
+      internalID: 266567679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_024
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3bca108a9cf73c43a205b870cea6a20
+      internalID: -612761870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_025
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63c167ea5a6cca345a30425aae589ef6
+      internalID: -32197462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_026
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1008
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c37d7429aac1ee847b5d6cea81722556
+      internalID: -1021706714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82aa1054336e9144a90121689d937e5
+      internalID: 1229677069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_028
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf81297a1ad45c4eb71ac642b8cd8e9
+      internalID: -179264778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_029
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd2dbad55734f0740a8b4884ab5ebbc8
+      internalID: -9086475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_030
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0cc65c17118994da2612200e2767d9
+      internalID: -233044441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_031
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aca29c16759e3f46aff019fcefa8370
+      internalID: 139286934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_032
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b1485c92be55343b1a6820f00e5bfe
+      internalID: 74918361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_033
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5faa41e6050f38844a9b41e79afec412
+      internalID: 1123062706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_034
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c51cf33f5b7b0448a946c4638e05e3
+      internalID: -1140318734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_035
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 840
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb52a7ae20a4974fb63c6f98066bc41
+      internalID: 207176591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e63e02473ba60145a966f0a8d11ff6a
+      internalID: 2043437794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_037
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d9e9cd2c2baae4498b45f5a80b30343
+      internalID: -447786302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_038
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e562e55c709a44a955db890268eadb
+      internalID: 2075896374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_039
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1e7b8ce8fd56c4a987101b2501b44e
+      internalID: -938668274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_040
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 627e6b7cdbb21814291bf8f7a261efc3
+      internalID: -1278775716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_041
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5bb0d1b6620e264290c68e091420845
+      internalID: 1199655188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_042
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9342d18ced8c0134294b7d2f75953cc9
+      internalID: 1165165224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_043
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27af8f872801e344bab809c7539df96b
+      internalID: 942623232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_044
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 672
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 360bd0dbba2ce0f4397eab863b5bb76e
+      internalID: 433884874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a4c0c500554cc49aa001ae8dcada00
+      internalID: 1150869338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_046
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee089246bdf704e42aaa0a69854318bc
+      internalID: 1362600076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_047
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c535f7909d5ad284282e8334a5664518
+      internalID: -346302983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_048
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 148744dc8f8c67e468db572f91e009d2
+      internalID: 103846109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_049
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b3fe0d0f59bc047aef6438bafb4df9
+      internalID: 2060296061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_050
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 812e7ca822b143a458000df6d84fb888
+      internalID: -2040123702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_051
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d73dd38b6617514dae308cfd459b168
+      internalID: 1373801748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_052
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22dd2116deed553478af548eed978ec4
+      internalID: -670469090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_053
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 504
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f218dfe23c366814ba3d85bfeb5a75d3
+      internalID: 1889025361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 579eaa06a30f4794d85b3d96aba95550
+      internalID: 837502873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_055
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c964faab988d9314992ae19378bc6d9a
+      internalID: -826671884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_056
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e68c1c7dd1dd7874db42ae90a24d3ac7
+      internalID: -507881989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_057
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9739edb36835d40ac33953da02fcb5
+      internalID: 1525592157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_058
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f032ed14f49881428ffa41daf852e1c
+      internalID: 209835826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_059
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c2810376ba44643bd5b3c3c05ad777
+      internalID: -1623732367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_060
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98479aa80b166a849b966696d4e10bab
+      internalID: -684821842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_061
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de8eadbd0a2c24845bc193138d049eb9
+      internalID: 801820901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_062
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 336
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78c7db43449f7e478754c2a623bfb4c
+      internalID: -942298160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f34d0080fb670a478bca1b58e66a7e2
+      internalID: -1828839323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_064
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f7d2301da13eb439bfc9e47613ad6a
+      internalID: -457970377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_065
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d588d2e3f36e7fb4fa24e1e8fbe7874e
+      internalID: 1196227922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_066
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c552f9dff25bf04eb7b99f23d7494f9
+      internalID: 751989132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_067
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d54529d832716f4c8cb77ac220bfd21
+      internalID: -1715153881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_068
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38fb6f70f67cdd478df7874a436f37e
+      internalID: 1942769795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_069
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2f370ecfa695b4da64be7ef6945f32
+      internalID: -1036021627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_070
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abab6f3a403faff47a36a0bf4fd48f95
+      internalID: 1100206274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_071
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 168
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a5c3278964c8ea42883c60f91661a7e
+      internalID: -1068470253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce7dcf4a13c1b0409e685a1f983e81c
+      internalID: -1700107129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_073
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6702e219ec7a9c74a81d5a6eafade7a2
+      internalID: -847956587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_074
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f055d31f42ea24b88cb57beed37392
+      internalID: 2046280777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_075
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae12f1c9ec317f34f90134b506552909
+      internalID: 1201774880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_076
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8d69ede69205d4180c11fa4a9c358a
+      internalID: 1621005126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_077
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 862959f1760ab1d47a046bc0ecfa3a1b
+      internalID: 240140307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_078
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e11842d7a00e7594c810e3efde54ee64
+      internalID: -1157351010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_079
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51fdfae7bb401c4a8881633351816fe
+      internalID: 868644481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterGeyser_080
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 0
+        width: 184
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 251e7c6f3f3ddb64f9e1db6cca43832f
+      internalID: 916325464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 74ad605f17d6aba4bb2da11a6ff78718
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WaterGeyser_000: -1631433761
+      WaterGeyser_001: 744433370
+      WaterGeyser_002: 1925464047
+      WaterGeyser_003: 1901297582
+      WaterGeyser_004: 1279629901
+      WaterGeyser_005: 469612222
+      WaterGeyser_006: 1795111579
+      WaterGeyser_007: 1633230639
+      WaterGeyser_008: 849210133
+      WaterGeyser_009: -1242855847
+      WaterGeyser_010: -570517188
+      WaterGeyser_011: -1565733474
+      WaterGeyser_012: -957531101
+      WaterGeyser_013: 600099265
+      WaterGeyser_014: 1260941124
+      WaterGeyser_015: 1985317247
+      WaterGeyser_016: 2099414321
+      WaterGeyser_017: 1444732746
+      WaterGeyser_018: 1979876016
+      WaterGeyser_019: -751170834
+      WaterGeyser_020: 392531229
+      WaterGeyser_021: 1236129206
+      WaterGeyser_022: -36572767
+      WaterGeyser_023: 266567679
+      WaterGeyser_024: -612761870
+      WaterGeyser_025: -32197462
+      WaterGeyser_026: -1021706714
+      WaterGeyser_027: 1229677069
+      WaterGeyser_028: -179264778
+      WaterGeyser_029: -9086475
+      WaterGeyser_030: -233044441
+      WaterGeyser_031: 139286934
+      WaterGeyser_032: 74918361
+      WaterGeyser_033: 1123062706
+      WaterGeyser_034: -1140318734
+      WaterGeyser_035: 207176591
+      WaterGeyser_036: 2043437794
+      WaterGeyser_037: -447786302
+      WaterGeyser_038: 2075896374
+      WaterGeyser_039: -938668274
+      WaterGeyser_040: -1278775716
+      WaterGeyser_041: 1199655188
+      WaterGeyser_042: 1165165224
+      WaterGeyser_043: 942623232
+      WaterGeyser_044: 433884874
+      WaterGeyser_045: 1150869338
+      WaterGeyser_046: 1362600076
+      WaterGeyser_047: -346302983
+      WaterGeyser_048: 103846109
+      WaterGeyser_049: 2060296061
+      WaterGeyser_050: -2040123702
+      WaterGeyser_051: 1373801748
+      WaterGeyser_052: -670469090
+      WaterGeyser_053: 1889025361
+      WaterGeyser_054: 837502873
+      WaterGeyser_055: -826671884
+      WaterGeyser_056: -507881989
+      WaterGeyser_057: 1525592157
+      WaterGeyser_058: 209835826
+      WaterGeyser_059: -1623732367
+      WaterGeyser_060: -684821842
+      WaterGeyser_061: 801820901
+      WaterGeyser_062: -942298160
+      WaterGeyser_063: -1828839323
+      WaterGeyser_064: -457970377
+      WaterGeyser_065: 1196227922
+      WaterGeyser_066: 751989132
+      WaterGeyser_067: -1715153881
+      WaterGeyser_068: 1942769795
+      WaterGeyser_069: -1036021627
+      WaterGeyser_070: 1100206274
+      WaterGeyser_071: -1068470253
+      WaterGeyser_072: -1700107129
+      WaterGeyser_073: -847956587
+      WaterGeyser_074: 2046280777
+      WaterGeyser_075: 1201774880
+      WaterGeyser_076: 1621005126
+      WaterGeyser_077: 240140307
+      WaterGeyser_078: -1157351010
+      WaterGeyser_079: 868644481
+      WaterGeyser_080: 916325464
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

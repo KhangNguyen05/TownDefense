@@ -1,0 +1,1660 @@
+fileFormatVersion: 2
+guid: 5a1838bb4c7272f4b8f28a84cb053f2d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9007123048791057221
+    second: VFX_ChargeUp_0
+  - first:
+      213: 2750403712256440055
+    second: VFX_ChargeUp_1
+  - first:
+      213: -7724800859026349871
+    second: VFX_ChargeUp_2
+  - first:
+      213: -6686758311620381765
+    second: VFX_ChargeUp_3
+  - first:
+      213: 7368947127675639561
+    second: VFX_ChargeUp_4
+  - first:
+      213: 7742773121507417556
+    second: VFX_ChargeUp_5
+  - first:
+      213: 1517131895683814668
+    second: VFX_ChargeUp_6
+  - first:
+      213: -5764969446593960872
+    second: VFX_ChargeUp_7
+  - first:
+      213: -4633603707657460137
+    second: VFX_ChargeUp_8
+  - first:
+      213: 5819714769128553560
+    second: VFX_ChargeUp_9
+  - first:
+      213: -8201437267392029632
+    second: VFX_ChargeUp_10
+  - first:
+      213: -197280593505945524
+    second: VFX_ChargeUp_11
+  - first:
+      213: -364730782309774071
+    second: VFX_ChargeUp_12
+  - first:
+      213: -2702062160506530932
+    second: VFX_ChargeUp_13
+  - first:
+      213: -8512398935746331110
+    second: VFX_ChargeUp_14
+  - first:
+      213: -6529309645498187433
+    second: VFX_ChargeUp_15
+  - first:
+      213: -1770388519748819918
+    second: VFX_ChargeUp_16
+  - first:
+      213: -4176397606034526219
+    second: VFX_ChargeUp_17
+  - first:
+      213: -2252124420212464429
+    second: VFX_ChargeUp_18
+  - first:
+      213: 5075369796088673005
+    second: VFX_ChargeUp_19
+  - first:
+      213: -1640953914375467746
+    second: VFX_ChargeUp_20
+  - first:
+      213: -4039405556524913202
+    second: VFX_ChargeUp_21
+  - first:
+      213: -4451150229085092237
+    second: VFX_ChargeUp_22
+  - first:
+      213: -4442876171853554589
+    second: VFX_ChargeUp_23
+  - first:
+      213: 741183059906964090
+    second: VFX_ChargeUp_24
+  - first:
+      213: -3482313738226779384
+    second: VFX_ChargeUp_25
+  - first:
+      213: 6894824140784211635
+    second: VFX_ChargeUp_26
+  - first:
+      213: -8866168219754300828
+    second: VFX_ChargeUp_27
+  - first:
+      213: 139186241227673987
+    second: VFX_ChargeUp_28
+  - first:
+      213: -276347127611918508
+    second: VFX_ChargeUp_29
+  - first:
+      213: 8206345004344660937
+    second: VFX_ChargeUp_30
+  - first:
+      213: -2520249195791817164
+    second: VFX_ChargeUp_31
+  - first:
+      213: 9133473569281259174
+    second: VFX_ChargeUp_32
+  - first:
+      213: 4606692198112051701
+    second: VFX_ChargeUp_33
+  - first:
+      213: -1957485513389951778
+    second: VFX_ChargeUp_34
+  - first:
+      213: 548337088295549813
+    second: VFX_ChargeUp_35
+  - first:
+      213: 4880260021592249367
+    second: VFX_ChargeUp_36
+  - first:
+      213: -5350097371683913574
+    second: VFX_ChargeUp_37
+  - first:
+      213: 3280266970314738404
+    second: VFX_ChargeUp_38
+  - first:
+      213: -321740816981907260
+    second: VFX_ChargeUp_39
+  - first:
+      213: -5325086443719969841
+    second: VFX_ChargeUp_40
+  - first:
+      213: -3537009669025386672
+    second: VFX_ChargeUp_41
+  - first:
+      213: -770574352122079097
+    second: VFX_ChargeUp_42
+  - first:
+      213: 2757086622693752365
+    second: VFX_ChargeUp_43
+  - first:
+      213: -792447719409337644
+    second: VFX_ChargeUp_44
+  - first:
+      213: -307920177496118485
+    second: VFX_ChargeUp_45
+  - first:
+      213: 8148500528965863148
+    second: VFX_ChargeUp_46
+  - first:
+      213: -3559461858388933455
+    second: VFX_ChargeUp_47
+  - first:
+      213: -2488113001556667015
+    second: VFX_ChargeUp_48
+  - first:
+      213: -2190944486607402711
+    second: VFX_ChargeUp_49
+  - first:
+      213: -1974548085291338396
+    second: VFX_ChargeUp_50
+  - first:
+      213: -6503583817782040645
+    second: VFX_ChargeUp_51
+  - first:
+      213: 2254374122902237987
+    second: VFX_ChargeUp_52
+  - first:
+      213: 7677171141597605234
+    second: VFX_ChargeUp_53
+  - first:
+      213: 6757219637641209618
+    second: VFX_ChargeUp_54
+  - first:
+      213: 7313241529107289598
+    second: VFX_ChargeUp_55
+  - first:
+      213: 1988126192870473007
+    second: VFX_ChargeUp_56
+  - first:
+      213: 7995247247568544618
+    second: VFX_ChargeUp_57
+  - first:
+      213: 6930794883508769609
+    second: VFX_ChargeUp_58
+  - first:
+      213: -2120099721899722310
+    second: VFX_ChargeUp_59
+  - first:
+      213: 3658241506070192711
+    second: VFX_ChargeUp_60
+  - first:
+      213: 53268811759505987
+    second: VFX_ChargeUp_61
+  - first:
+      213: 3532772790417882807
+    second: VFX_ChargeUp_62
+  - first:
+      213: -6228705801505502328
+    second: VFX_ChargeUp_63
+  - first:
+      213: -5637684709726051381
+    second: VFX_ChargeUp_64
+  - first:
+      213: -5699883834365965630
+    second: VFX_ChargeUp_65
+  - first:
+      213: -7199145240540070580
+    second: VFX_ChargeUp_66
+  - first:
+      213: -2375174389557100976
+    second: VFX_ChargeUp_67
+  - first:
+      213: 5027335637585324323
+    second: VFX_ChargeUp_68
+  - first:
+      213: 841450648150846786
+    second: VFX_ChargeUp_69
+  - first:
+      213: 5460885313152938165
+    second: VFX_ChargeUp_70
+  - first:
+      213: 4869672752229774567
+    second: VFX_ChargeUp_71
+  - first:
+      213: 2720978540604864043
+    second: VFX_ChargeUp_72
+  - first:
+      213: 6830807865181827230
+    second: VFX_ChargeUp_73
+  - first:
+      213: 6297634485436998551
+    second: VFX_ChargeUp_74
+  - first:
+      213: 6258988722976723449
+    second: VFX_ChargeUp_75
+  - first:
+      213: 3562934889868185684
+    second: VFX_ChargeUp_76
+  - first:
+      213: -8561399792074550821
+    second: VFX_ChargeUp_77
+  - first:
+      213: -231839744918930787
+    second: VFX_ChargeUp_78
+  - first:
+      213: 6133045718920876881
+    second: VFX_ChargeUp_79
+  - first:
+      213: -1019526211473543038
+    second: VFX_ChargeUp_80
+  - first:
+      213: 4781971919641793857
+    second: VFX_ChargeUp_81
+  - first:
+      213: -1313557603027221143
+    second: VFX_ChargeUp_82
+  - first:
+      213: -8581659493354738679
+    second: VFX_ChargeUp_83
+  - first:
+      213: 4710170854125529809
+    second: VFX_ChargeUp_84
+  - first:
+      213: -2931902187530263271
+    second: VFX_ChargeUp_85
+  - first:
+      213: -7994289252184209771
+    second: VFX_ChargeUp_86
+  - first:
+      213: 588719233938162793
+    second: VFX_ChargeUp_87
+  - first:
+      213: -1340662700105852621
+    second: VFX_ChargeUp_88
+  - first:
+      213: -809827286113766775
+    second: VFX_ChargeUp_89
+  - first:
+      213: 6223677482628457755
+    second: VFX_ChargeUp_90
+  - first:
+      213: -4998744948016074367
+    second: VFX_ChargeUp_91
+  - first:
+      213: 7474367704507672713
+    second: VFX_ChargeUp_92
+  - first:
+      213: -4126548719822460985
+    second: VFX_ChargeUp_93
+  - first:
+      213: 7617334420089828136
+    second: VFX_ChargeUp_94
+  - first:
+      213: -8775988404855386409
+    second: VFX_ChargeUp_95
+  - first:
+      213: 3597418318094453746
+    second: VFX_ChargeUp_96
+  - first:
+      213: -2874228524435084769
+    second: VFX_ChargeUp_97
+  - first:
+      213: 4131241428914151778
+    second: VFX_ChargeUp_98
+  - first:
+      213: 7693235897438318451
+    second: VFX_ChargeUp_99
+  - first:
+      213: -6218067552456418618
+    second: VFX_ChargeUp_100
+  - first:
+      213: -377921082111806750
+    second: VFX_ChargeUp_101
+  - first:
+      213: 4997046460257159459
+    second: VFX_ChargeUp_102
+  - first:
+      213: -7635215627760737670
+    second: VFX_ChargeUp_103
+  - first:
+      213: -8841132305573516870
+    second: VFX_ChargeUp_104
+  - first:
+      213: 777612200121275860
+    second: VFX_ChargeUp_105
+  - first:
+      213: -8540367392033398970
+    second: VFX_ChargeUp_106
+  - first:
+      213: -654033242562431117
+    second: VFX_ChargeUp_107
+  - first:
+      213: 8391710204500810172
+    second: VFX_ChargeUp_108
+  - first:
+      213: 3010004861031121029
+    second: VFX_ChargeUp_109
+  - first:
+      213: -3756350077897790900
+    second: VFX_ChargeUp_110
+  - first:
+      213: -3245503959655518708
+    second: VFX_ChargeUp_111
+  - first:
+      213: 5610035658551096298
+    second: VFX_ChargeUp_112
+  - first:
+      213: 1638906232315444611
+    second: VFX_ChargeUp_113
+  - first:
+      213: 821235636564929886
+    second: VFX_ChargeUp_114
+  - first:
+      213: 355215579046423512
+    second: VFX_ChargeUp_115
+  - first:
+      213: -1684470698914278632
+    second: VFX_ChargeUp_116
+  - first:
+      213: -4742046230711767631
+    second: VFX_ChargeUp_117
+  - first:
+      213: 3057014017562443271
+    second: VFX_ChargeUp_118
+  - first:
+      213: 2554047742119636230
+    second: VFX_ChargeUp_119
+  - first:
+      213: -951999900874626712
+    second: VFX_ChargeUp_120
+  - first:
+      213: 8063740192539700554
+    second: VFX_ChargeUp_121
+  - first:
+      213: 8889778085476539473
+    second: VFX_ChargeUp_122
+  - first:
+      213: -6249231867866932591
+    second: VFX_ChargeUp_123
+  - first:
+      213: -2333123617163803630
+    second: VFX_ChargeUp_124
+  - first:
+      213: 7239481910279936560
+    second: VFX_ChargeUp_125
+  - first:
+      213: 1532115125405767096
+    second: VFX_ChargeUp_126
+  - first:
+      213: -113005018637976839
+    second: VFX_ChargeUp_127
+  - first:
+      213: 8282808405318599197
+    second: VFX_ChargeUp_128
+  - first:
+      213: -6852511147708229360
+    second: VFX_ChargeUp_129
+  - first:
+      213: 3110894902579733604
+    second: VFX_ChargeUp_130
+  - first:
+      213: 2954792341052149119
+    second: VFX_ChargeUp_131
+  - first:
+      213: -3024654368324017917
+    second: VFX_ChargeUp_132
+  - first:
+      213: -2772837383615620310
+    second: VFX_ChargeUp_133
+  - first:
+      213: -836886596004561439
+    second: VFX_ChargeUp_134
+  - first:
+      213: 2495531402175657838
+    second: VFX_ChargeUp_135
+  - first:
+      213: 190889871857780511
+    second: VFX_ChargeUp_136
+  - first:
+      213: -1052407428706199386
+    second: VFX_ChargeUp_137
+  - first:
+      213: -8816999560466178956
+    second: VFX_ChargeUp_138
+  - first:
+      213: -5408158620706874996
+    second: VFX_ChargeUp_139
+  - first:
+      213: 8820520029068965134
+    second: VFX_ChargeUp_140
+  - first:
+      213: 521448567784178180
+    second: VFX_ChargeUp_141
+  - first:
+      213: 5370727041889958058
+    second: VFX_ChargeUp_142
+  - first:
+      213: 4091854286357525627
+    second: VFX_ChargeUp_143
+  - first:
+      213: 1064720683492641650
+    second: VFX_ChargeUp_144
+  - first:
+      213: 7645672460255143234
+    second: VFX_ChargeUp_145
+  - first:
+      213: 4764665089719528031
+    second: VFX_ChargeUp_146
+  - first:
+      213: -4096894069167084472
+    second: VFX_ChargeUp_147
+  - first:
+      213: -4393304184791527515
+    second: VFX_ChargeUp_148
+  - first:
+      213: 1496493506766794111
+    second: VFX_ChargeUp_149
+  - first:
+      213: 8819050208558788675
+    second: VFX_ChargeUp_150
+  - first:
+      213: 736313058668382304
+    second: VFX_ChargeUp_151
+  - first:
+      213: -1770964916840361459
+    second: VFX_ChargeUp_152
+  - first:
+      213: -938274730671717475
+    second: VFX_ChargeUp_153
+  - first:
+      213: 4948862457263344574
+    second: VFX_ChargeUp_154
+  - first:
+      213: 5263105825655054408
+    second: VFX_ChargeUp_155
+  - first:
+      213: 6017985744420321693
+    second: VFX_ChargeUp_156
+  - first:
+      213: -8977872678065092754
+    second: VFX_ChargeUp_157
+  - first:
+      213: 921652327798851268
+    second: VFX_ChargeUp_158
+  - first:
+      213: 4498967693268786599
+    second: VFX_ChargeUp_159
+  - first:
+      213: -8086084423041552097
+    second: VFX_ChargeUp_160
+  - first:
+      213: 1673401969721984040
+    second: VFX_ChargeUp_161
+  - first:
+      213: -8145921801849738579
+    second: VFX_ChargeUp_162
+  - first:
+      213: 225166621795782841
+    second: VFX_ChargeUp_163
+  - first:
+      213: 699485136999887100
+    second: VFX_ChargeUp_164
+  - first:
+      213: -2520422318123619633
+    second: VFX_ChargeUp_165
+  - first:
+      213: 3005193397305568939
+    second: VFX_ChargeUp_166
+  - first:
+      213: -8313617422500632358
+    second: VFX_ChargeUp_167
+  - first:
+      213: -3016060964835638614
+    second: VFX_ChargeUp_168
+  - first:
+      213: -2799272096975567040
+    second: VFX_ChargeUp_169
+  - first:
+      213: -3583525278614311307
+    second: VFX_ChargeUp_170
+  - first:
+      213: -6481589414108569201
+    second: VFX_ChargeUp_171
+  - first:
+      213: -6591411456379238438
+    second: VFX_ChargeUp_172
+  - first:
+      213: -220463508264696818
+    second: VFX_ChargeUp_173
+  - first:
+      213: 6816477390168552831
+    second: VFX_ChargeUp_174
+  - first:
+      213: 6455199783413095134
+    second: VFX_ChargeUp_175
+  - first:
+      213: 402145795435358316
+    second: VFX_ChargeUp_176
+  - first:
+      213: 7127791189590378247
+    second: VFX_ChargeUp_177
+  - first:
+      213: 5885212572235531461
+    second: VFX_ChargeUp_178
+  - first:
+      213: 8705691189455416633
+    second: VFX_ChargeUp_179
+  - first:
+      213: 6556085946425826392
+    second: VFX_ChargeUp_180
+  - first:
+      213: 7075176318125877040
+    second: VFX_ChargeUp_181
+  - first:
+      213: 4819485100452552834
+    second: VFX_ChargeUp_182
+  - first:
+      213: 111041908496667960
+    second: VFX_ChargeUp_183
+  - first:
+      213: -3365877059126717162
+    second: VFX_ChargeUp_184
+  - first:
+      213: 8944186314943581053
+    second: VFX_ChargeUp_185
+  - first:
+      213: 7966292535298395591
+    second: VFX_ChargeUp_186
+  - first:
+      213: 4924263440071325801
+    second: VFX_ChargeUp_187
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChargeUp_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1104
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36bff6cd3073bea4080e9eed5f82b288
+      internalID: 492467767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_001
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1104
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4edd63b2e96db3d469a7f5a744b3c7cc
+      internalID: 222811795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_002
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1104
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45a32afacabd2fb4fb0ece6c62219aae
+      internalID: -72329185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_003
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1104
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083ca56457280444490488dafeb72c85
+      internalID: -1466485668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_004
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1104
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42f71848dcb4b0d428c7ab64e30dd026
+      internalID: 721169369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_005
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1104
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f01f1f55f6c28347a5389f4bc61f6a5
+      internalID: -1849253740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 920
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c72742e89389640bd32523937526bf
+      internalID: -262108906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_007
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 920
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e412752076220124e8c5172c73e0d45f
+      internalID: 264840602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_008
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 920
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e6472a9983d9e341b53d0b8f942db1b
+      internalID: -1839125603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_009
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 920
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1dd7a74ed332e4cbc8e203a03589ae
+      internalID: -205352330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_010
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 920
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8325c4ed249de154cb05d75126279dc0
+      internalID: 762224144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_011
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 920
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e218900c0281a040ac1369013899972
+      internalID: 804548593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 456f7bea1d53a8f4d8451ffc632cefe5
+      internalID: -2088476469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_013
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 736
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecd92b7ce34754a4db81eddd719f7ac9
+      internalID: 1537554098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_014
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 736
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 940916e87cce2cf438a9250e82dad5d4
+      internalID: 1115557059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_015
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 736
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32e044aa5fdf19499080b8ad0d36bc8
+      internalID: -794239482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_016
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 736
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd888543e408dd4a8d93438a604f82f
+      internalID: -1972922162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_017
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 736
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e2556020f156e41b2e8622146db71d
+      internalID: 1320068294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 552
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 503aeeead76a2e740b93aadedfdadf10
+      internalID: 883371454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_019
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 552
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1120764efcb014e8a1a0caa85c2929
+      internalID: 1484233165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_020
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 552
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1775beb9023e9429aaace80a1dc5aa
+      internalID: 1462860723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_021
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 552
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe1293619fa4ecf469c800cb8778bf29
+      internalID: -2011955596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_022
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 552
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afa835ecd014ac7418a77f7b9b589d21
+      internalID: -770226267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_023
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 552
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf6ac7db8804114198fe0ab13e7ad1a
+      internalID: 1834974944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87804b0a83939ff46aac7d2e1a606cbf
+      internalID: 1260707315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_025
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 368
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81aee4d80837a4040ab5313a0eca30b5
+      internalID: -443253109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_026
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 368
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1834101333c197b47a529a2c339fc853
+      internalID: -1326743625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_027
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 368
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c35da1885a7ede94db0b6d1c1929b515
+      internalID: -1020289094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_028
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 368
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30789415b893b2c45adb0f839e907389
+      internalID: 2126009932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_029
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 368
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f4113b655f3dfb4298fcd8c5284ca03
+      internalID: 2112880376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375532b5411fd614bb71bce738c5d7ad
+      internalID: 1433787449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_031
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 184
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde74037dfa4304489e6cbf79753a64d
+      internalID: 789005799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_032
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 184
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e39ef4296658d478abee70fa6f474d
+      internalID: 698720049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_033
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 184
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbdfb7d601f59f48af8ec444401406f
+      internalID: -819338483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_034
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 184
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6fa41b9850dceb49bc38b09997fc7c6
+      internalID: -1774560031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_035
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 184
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c549cad830b4e14e8a416645a1fe065
+      internalID: -96360375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff4474ffbbf880499a169bdae11bef0
+      internalID: -1391937744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_037
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1dde019b2ef934f8e3f87fece30162
+      internalID: -1816492489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_038
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2288745d5dd010341902431940f8a0f0
+      internalID: -95587497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_039
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55da09b68a895bc4ba0710bf3c36ed8d
+      internalID: -2110085374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_040
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 335ae0378e8a5584181225f2bbb4d69b
+      internalID: -243702167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChargeUp_041
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 272
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddc93f5eefcb81b4481303c4c2a96573
+      internalID: 980242440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f0013a90f6466524195370fb2c48194f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChargeUp_000: 492467767
+      ChargeUp_001: 222811795
+      ChargeUp_002: -72329185
+      ChargeUp_003: -1466485668
+      ChargeUp_004: 721169369
+      ChargeUp_005: -1849253740
+      ChargeUp_006: -262108906
+      ChargeUp_007: 264840602
+      ChargeUp_008: -1839125603
+      ChargeUp_009: -205352330
+      ChargeUp_010: 762224144
+      ChargeUp_011: 804548593
+      ChargeUp_012: -2088476469
+      ChargeUp_013: 1537554098
+      ChargeUp_014: 1115557059
+      ChargeUp_015: -794239482
+      ChargeUp_016: -1972922162
+      ChargeUp_017: 1320068294
+      ChargeUp_018: 883371454
+      ChargeUp_019: 1484233165
+      ChargeUp_020: 1462860723
+      ChargeUp_021: -2011955596
+      ChargeUp_022: -770226267
+      ChargeUp_023: 1834974944
+      ChargeUp_024: 1260707315
+      ChargeUp_025: -443253109
+      ChargeUp_026: -1326743625
+      ChargeUp_027: -1020289094
+      ChargeUp_028: 2126009932
+      ChargeUp_029: 2112880376
+      ChargeUp_030: 1433787449
+      ChargeUp_031: 789005799
+      ChargeUp_032: 698720049
+      ChargeUp_033: -819338483
+      ChargeUp_034: -1774560031
+      ChargeUp_035: -96360375
+      ChargeUp_036: -1391937744
+      ChargeUp_037: -1816492489
+      ChargeUp_038: -95587497
+      ChargeUp_039: -2110085374
+      ChargeUp_040: -243702167
+      ChargeUp_041: 980242440
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

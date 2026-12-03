@@ -1,0 +1,746 @@
+fileFormatVersion: 2
+guid: 9a1313fb442218948ad293041219665a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1965643315897863318
+    second: Executioner_Death_0
+  - first:
+      213: 5687297516011842434
+    second: Executioner_Death_1
+  - first:
+      213: 4612530960327074321
+    second: Executioner_Death_2
+  - first:
+      213: 7888144162844653853
+    second: Executioner_Death_3
+  - first:
+      213: 3893487093879348870
+    second: Executioner_Death_4
+  - first:
+      213: 1329122657033576746
+    second: Executioner_Death_5
+  - first:
+      213: -7623025498733710653
+    second: Executioner_Death_6
+  - first:
+      213: -3047821897011276977
+    second: Executioner_Death_7
+  - first:
+      213: -8418264200601328470
+    second: Executioner_Death_8
+  - first:
+      213: -5271417043380733631
+    second: Executioner_Death_9
+  - first:
+      213: 7572174835709189722
+    second: Executioner_Death_10
+  - first:
+      213: -7411009562608817173
+    second: Executioner_Death_11
+  - first:
+      213: -1944829698990952747
+    second: Executioner_Death_12
+  - first:
+      213: -73604585250948488
+    second: Executioner_Death_13
+  - first:
+      213: -5764073403446684620
+    second: Executioner_Death_14
+  - first:
+      213: -5442776744342791681
+    second: Executioner_Death_15
+  - first:
+      213: 1933176107082866535
+    second: Executioner_Death_16
+  - first:
+      213: 2544642572287016538
+    second: Executioner_Death_17
+  - first:
+      213: 760323241642509978
+    second: Executioner_Death_18
+  - first:
+      213: -4164102062728225522
+    second: Executioner_Death_19
+  - first:
+      213: 1659226735657372202
+    second: Executioner_Death_20
+  - first:
+      213: -3069603794631956404
+    second: Executioner_Death_21
+  - first:
+      213: -2924075859965991562
+    second: Executioner_Death_22
+  - first:
+      213: -2624237048490638182
+    second: Executioner_Death_23
+  - first:
+      213: 8162167845250134584
+    second: Exec_Dead_000
+  - first:
+      213: 8214160543876236498
+    second: Exec_Dead_001
+  - first:
+      213: -1417967144625156649
+    second: Exec_Dead_002
+  - first:
+      213: 5177690175340503774
+    second: Exec_Dead_003
+  - first:
+      213: 5158473076853251429
+    second: Exec_Dead_004
+  - first:
+      213: 6713397615154782995
+    second: Exec_Dead_005
+  - first:
+      213: -9051913853956487829
+    second: Exec_Dead_006
+  - first:
+      213: 7084800253410139157
+    second: Exec_Dead_007
+  - first:
+      213: 1392733726721747675
+    second: Exec_Dead_008
+  - first:
+      213: 5427851011378076557
+    second: Exec_Dead_009
+  - first:
+      213: 7285033658336166965
+    second: Exec_Dead_010
+  - first:
+      213: 2521853796461096268
+    second: Exec_Dead_011
+  - first:
+      213: 6368284399496169773
+    second: Exec_Dead_012
+  - first:
+      213: -2847233290139344804
+    second: Exec_Dead_013
+  - first:
+      213: -4341585711636597089
+    second: Exec_Dead_014
+  - first:
+      213: -7526333603482963090
+    second: Exec_Dead_015
+  - first:
+      213: 994123257315171499
+    second: Exec_Dead_016
+  - first:
+      213: -373844356936848401
+    second: Exec_Dead_017
+  - first:
+      213: -5133869790766287073
+    second: Exec_Dead_018
+  - first:
+      213: 7245309892347331389
+    second: Exec_Dead_019
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Exec_Dead_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832ff350968d54170800000000000000
+      internalID: 8162167845250134584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_001
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4c5c18e7f8ef170800000000000000
+      internalID: 8214160543876236498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_002
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd4179056e525ce0800000000000000
+      internalID: -1417967144625156649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_003
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2633a28c9dad740800000000000000
+      internalID: 5177690175340503774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_004
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d1141cee3969740800000000000000
+      internalID: 5158473076853251429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_005
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3136147df87ca2d50800000000000000
+      internalID: 6713397615154782995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_006
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b658c751f44216280800000000000000
+      internalID: -9051913853956487829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_007
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cdb192b44425260800000000000000
+      internalID: 7084800253410139157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_008
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaa4f702fbf35310800000000000000
+      internalID: 1392733726721747675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_009
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b5fe2acb9935b40800000000000000
+      internalID: 5427851011378076557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53444e5b383a91560800000000000000
+      internalID: 7285033658336166965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_011
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4da881aaac6ff220800000000000000
+      internalID: 2521853796461096268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_012
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2981a4bbe0b06850800000000000000
+      internalID: 6368284399496169773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_013
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50e39c68689c78d0800000000000000
+      internalID: -2847233290139344804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f963df74cc69fb3c0800000000000000
+      internalID: -4341585711636597089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_015
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63ff4fb6771d8790800000000000000
+      internalID: -7526333603482963090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_016
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac993fd5d5dbcd00800000000000000
+      internalID: 994123257315171499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_017
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febae7fb986dfcaf0800000000000000
+      internalID: -373844356936848401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_018
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17344e20a4d0c8b0800000000000000
+      internalID: -5133869790766287073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exec_Dead_019
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d338cf4b5f28c8460800000000000000
+      internalID: 7245309892347331389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Exec_Dead_000: 8162167845250134584
+      Exec_Dead_001: 8214160543876236498
+      Exec_Dead_002: -1417967144625156649
+      Exec_Dead_003: 5177690175340503774
+      Exec_Dead_004: 5158473076853251429
+      Exec_Dead_005: 6713397615154782995
+      Exec_Dead_006: -9051913853956487829
+      Exec_Dead_007: 7084800253410139157
+      Exec_Dead_008: 1392733726721747675
+      Exec_Dead_009: 5427851011378076557
+      Exec_Dead_010: 7285033658336166965
+      Exec_Dead_011: 2521853796461096268
+      Exec_Dead_012: 6368284399496169773
+      Exec_Dead_013: -2847233290139344804
+      Exec_Dead_014: -4341585711636597089
+      Exec_Dead_015: -7526333603482963090
+      Exec_Dead_016: 994123257315171499
+      Exec_Dead_017: -373844356936848401
+      Exec_Dead_018: -5133869790766287073
+      Exec_Dead_019: 7245309892347331389
+      Executioner_Death_0: 1965643315897863318
+      Executioner_Death_1: 5687297516011842434
+      Executioner_Death_10: 7572174835709189722
+      Executioner_Death_11: -7411009562608817173
+      Executioner_Death_12: -1944829698990952747
+      Executioner_Death_13: -73604585250948488
+      Executioner_Death_14: -5764073403446684620
+      Executioner_Death_15: -5442776744342791681
+      Executioner_Death_16: 1933176107082866535
+      Executioner_Death_17: 2544642572287016538
+      Executioner_Death_18: 760323241642509978
+      Executioner_Death_19: -4164102062728225522
+      Executioner_Death_2: 4612530960327074321
+      Executioner_Death_20: 1659226735657372202
+      Executioner_Death_21: -3069603794631956404
+      Executioner_Death_22: -2924075859965991562
+      Executioner_Death_23: -2624237048490638182
+      Executioner_Death_3: 7888144162844653853
+      Executioner_Death_4: 3893487093879348870
+      Executioner_Death_5: 1329122657033576746
+      Executioner_Death_6: -7623025498733710653
+      Executioner_Death_7: -3047821897011276977
+      Executioner_Death_8: -8418264200601328470
+      Executioner_Death_9: -5271417043380733631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

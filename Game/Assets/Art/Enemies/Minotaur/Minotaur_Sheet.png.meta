@@ -1,0 +1,1578 @@
+fileFormatVersion: 2
+guid: 82167f91f63e3d648a1b0b38af690fab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2057161636275723752
+    second: Minotaur_Sheet_0
+  - first:
+      213: -4955772018455108142
+    second: Minotaur_Sheet_1
+  - first:
+      213: 7270939700308617048
+    second: Minotaur_Sheet_2
+  - first:
+      213: 5367613339142289183
+    second: Minotaur_Sheet_3
+  - first:
+      213: 6401963318040257181
+    second: Minotaur_Sheet_4
+  - first:
+      213: 7955156542266079797
+    second: Minotaur_Sheet_5
+  - first:
+      213: -6436401757154268612
+    second: Minotaur_Sheet_6
+  - first:
+      213: -4005823340960329649
+    second: Minotaur_Sheet_7
+  - first:
+      213: -9093151660373450526
+    second: Minotaur_Sheet_8
+  - first:
+      213: 6949597185398606776
+    second: Minotaur_Sheet_9
+  - first:
+      213: -7285723810602065418
+    second: Minotaur_Sheet_10
+  - first:
+      213: -5891932322621538179
+    second: Minotaur_Sheet_11
+  - first:
+      213: -2295805675108729569
+    second: Minotaur_Sheet_12
+  - first:
+      213: 7390680228831229232
+    second: Minotaur_Sheet_13
+  - first:
+      213: -742214498195675600
+    second: Minotaur_Sheet_14
+  - first:
+      213: 1422250084723107475
+    second: Minotaur_Sheet_15
+  - first:
+      213: -2893198229789496845
+    second: Minotaur_Sheet_16
+  - first:
+      213: -7690462732934175254
+    second: Minotaur_Sheet_17
+  - first:
+      213: -7146478045044703228
+    second: Minotaur_Sheet_18
+  - first:
+      213: 8455438323660150217
+    second: Minotaur_Sheet_19
+  - first:
+      213: -5421633446446694765
+    second: Minotaur_Sheet_20
+  - first:
+      213: 6381324540974263859
+    second: Minotaur_Sheet_21
+  - first:
+      213: 7166818025981356835
+    second: Minotaur_Sheet_22
+  - first:
+      213: 5025123454966227923
+    second: Minotaur_Sheet_23
+  - first:
+      213: -9218589900339442579
+    second: Minotaur_Sheet_24
+  - first:
+      213: 3908395473306113451
+    second: Minotaur_Sheet_25
+  - first:
+      213: 2152250460938837485
+    second: Minotaur_Sheet_26
+  - first:
+      213: -8842066081615786964
+    second: Minotaur_Sheet_27
+  - first:
+      213: 8768563357085479809
+    second: Minotaur_Sheet_28
+  - first:
+      213: 7364868377751525023
+    second: Minotaur_Sheet_29
+  - first:
+      213: -8835661234308307325
+    second: Minotaur_Sheet_30
+  - first:
+      213: 2463653635620676599
+    second: Minotaur_Sheet_31
+  - first:
+      213: -8634979644851495572
+    second: Minotaur_Sheet_32
+  - first:
+      213: -8594191136419851739
+    second: Minotaur_Sheet_33
+  - first:
+      213: -7440320679975025242
+    second: Minotaur_Sheet_34
+  - first:
+      213: -3163654839075444168
+    second: Minotaur_Sheet_35
+  - first:
+      213: 2740800349117247326
+    second: Minotaur_Sheet_36
+  - first:
+      213: -2535500809542897644
+    second: Minotaur_Sheet_37
+  - first:
+      213: -830429083759694924
+    second: Minotaur_Sheet_38
+  - first:
+      213: 6833815071158286415
+    second: Minotaur_Sheet_39
+  - first:
+      213: -4977749789932636994
+    second: Minotaur_Sheet_40
+  - first:
+      213: -4356054595859819147
+    second: Minotaur_Sheet_41
+  - first:
+      213: 5730190190283494888
+    second: Minotaur_Sheet_42
+  - first:
+      213: -4750920745945751320
+    second: Minotaur_Sheet_43
+  - first:
+      213: -2851103530129961399
+    second: Minotaur_Sheet_44
+  - first:
+      213: 1211458106662433735
+    second: Minotaur_Sheet_45
+  - first:
+      213: 4677412337686968324
+    second: Minotaur_Sheet_46
+  - first:
+      213: 7334756103757662051
+    second: Minotaur_Sheet_47
+  - first:
+      213: 5878162174349629916
+    second: Minotaur_Sheet_48
+  - first:
+      213: 3069253887794268563
+    second: Minotaur_Sheet_49
+  - first:
+      213: -5294509272276838122
+    second: Minotaur_000
+  - first:
+      213: 2267011084787780993
+    second: Minotaur_001
+  - first:
+      213: 4011287514980737112
+    second: Minotaur_002
+  - first:
+      213: -8738821884582237374
+    second: Minotaur_003
+  - first:
+      213: -1937466614969654099
+    second: Minotaur_004
+  - first:
+      213: -8821422220241747764
+    second: Minotaur_005
+  - first:
+      213: 4645169354770141981
+    second: Minotaur_006
+  - first:
+      213: -294952623341747642
+    second: Minotaur_007
+  - first:
+      213: -7130326196890906844
+    second: Minotaur_008
+  - first:
+      213: -996488035428007577
+    second: Minotaur_009
+  - first:
+      213: -7731181079149169905
+    second: Minotaur_010
+  - first:
+      213: 1626223138547564161
+    second: Minotaur_011
+  - first:
+      213: 6383385277724156251
+    second: Minotaur_012
+  - first:
+      213: 1439683122769931740
+    second: Minotaur_013
+  - first:
+      213: -3066397207489278762
+    second: Minotaur_014
+  - first:
+      213: -794003307443109216
+    second: Minotaur_015
+  - first:
+      213: -8709933408522028438
+    second: Minotaur_016
+  - first:
+      213: -4056001686659195329
+    second: Minotaur_017
+  - first:
+      213: 298361892584927469
+    second: Minotaur_018
+  - first:
+      213: -101694036046165021
+    second: Minotaur_019
+  - first:
+      213: 7979131519023293925
+    second: Minotaur_020
+  - first:
+      213: 2253797416589600697
+    second: Minotaur_021
+  - first:
+      213: -2173372877013807373
+    second: Minotaur_022
+  - first:
+      213: 4929679016401987628
+    second: Minotaur_023
+  - first:
+      213: -5452996308309605470
+    second: Minotaur_024
+  - first:
+      213: 1593025995029087676
+    second: Minotaur_025
+  - first:
+      213: -6581081448872626694
+    second: Minotaur_026
+  - first:
+      213: -9173471937207963517
+    second: Minotaur_027
+  - first:
+      213: -3442329286554194883
+    second: Minotaur_028
+  - first:
+      213: -7108231899028284963
+    second: Minotaur_029
+  - first:
+      213: -3085466307223253047
+    second: Minotaur_030
+  - first:
+      213: -6634669845563493196
+    second: Minotaur_031
+  - first:
+      213: -6054593145143753955
+    second: Minotaur_032
+  - first:
+      213: 8281776198924285718
+    second: Minotaur_033
+  - first:
+      213: -300542073785297487
+    second: Minotaur_034
+  - first:
+      213: -9142721292421016535
+    second: Minotaur_035
+  - first:
+      213: 2121889234675390399
+    second: Minotaur_036
+  - first:
+      213: 6722877265723434372
+    second: Minotaur_037
+  - first:
+      213: 7137187243130820886
+    second: Minotaur_038
+  - first:
+      213: 6776333480963409196
+    second: Minotaur_039
+  - first:
+      213: 4608616160033760224
+    second: Minotaur_040
+  - first:
+      213: 7402741101857268850
+    second: Minotaur_041
+  - first:
+      213: -4137290909610178649
+    second: Minotaur_042
+  - first:
+      213: -7253964399099972798
+    second: Minotaur_043
+  - first:
+      213: 4593717968394150839
+    second: Minotaur_044
+  - first:
+      213: 7424213166372217415
+    second: Minotaur_045
+  - first:
+      213: -5280247450153403297
+    second: Minotaur_046
+  - first:
+      213: -3455683364179275176
+    second: Minotaur_047
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 84
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Minotaur_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6195ded4edf1686b0800000000000000
+      internalID: -5294509272276838122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d06aa029a067f10800000000000000
+      internalID: 2267011084787780993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850e26efdb4faa730800000000000000
+      internalID: 4011287514980737112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24be016dbc779b680800000000000000
+      internalID: -8738821884582237374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da42e8af06cbc15e0800000000000000
+      internalID: -1937466614969654099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0c0c48a33049580800000000000000
+      internalID: -8821422220241747764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_006
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13da90cae4f67040800000000000000
+      internalID: 4645169354770141981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_007
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642452cd62e18ebf0800000000000000
+      internalID: -294952623341747642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_008
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fc7ad1a1efb0d90800000000000000
+      internalID: -7130326196890906844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_009
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76103615963cb22f0800000000000000
+      internalID: -996488035428007577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_010
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03b71325c355b490800000000000000
+      internalID: -7731181079149169905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_011
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ef5a21451819610800000000000000
+      internalID: 1626223138547564161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_012
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51e437e617569850800000000000000
+      internalID: 6383385277724156251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_013
+      rect:
+        serializedVersion: 2
+        x: 3744
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdda3d12c28caf310800000000000000
+      internalID: 1439683122769931740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_014
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc0a5b7cf7f175d0800000000000000
+      internalID: -3066397207489278762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_015
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 320
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a24e5dd2322bf4f0800000000000000
+      internalID: -794003307443109216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6abcbf46b9102780800000000000000
+      internalID: -8709933408522028438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_017
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e1b42a4ff26b7c0800000000000000
+      internalID: -4056001686659195329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_018
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0b90e7f8ef32400800000000000000
+      internalID: 298361892584927469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_019
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb41b120d5b69ef0800000000000000
+      internalID: -101694036046165021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_020
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5a18f57d19bbe60800000000000000
+      internalID: 7979131519023293925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_021
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7248b2fc8174f10800000000000000
+      internalID: 2253797416589600697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_022
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe8f1522e0a6d1e0800000000000000
+      internalID: -2173372877013807373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_023
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28665562fcb96440800000000000000
+      internalID: 4929679016401987628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_024
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a380b1bfb01354b0800000000000000
+      internalID: -5452996308309605470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_025
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb50ca7c3b09b1610800000000000000
+      internalID: 1593025995029087676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_026
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5b8025a4d4ba4a0800000000000000
+      internalID: -6581081448872626694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_027
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38074b150e741b080800000000000000
+      internalID: -9173471937207963517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_028
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c630b80c36a30d0800000000000000
+      internalID: -3442329286554194883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_029
+      rect:
+        serializedVersion: 2
+        x: 3744
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd99155bfbc7a5d90800000000000000
+      internalID: -7108231899028284963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_030
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf8587bdb83e25d0800000000000000
+      internalID: -3085466307223253047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_031
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 160
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4313d6deaece3a0800000000000000
+      internalID: -6634669845563493196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d130134fc93c9fba0800000000000000
+      internalID: -6054593145143753955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_033
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617ba2ef297cee270800000000000000
+      internalID: 8281776198924285718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_034
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5d7f3839244dbf0800000000000000
+      internalID: -300542073785297487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_035
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92458dcbc678e1180800000000000000
+      internalID: -9142721292421016535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_036
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb75d854407727d10800000000000000
+      internalID: 2121889234675390399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_037
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485aefbf0457c4d50800000000000000
+      internalID: 6722877265723434372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_038
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6191342bbf16c0360800000000000000
+      internalID: 7137187243130820886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_039
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25096cf56f5a0e50800000000000000
+      internalID: 6776333480963409196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_040
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3efe4eaf715ff30800000000000000
+      internalID: 4608616160033760224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_041
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274e26c8fc1dbb660800000000000000
+      internalID: 7402741101857268850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_042
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a78b3886d36596c0800000000000000
+      internalID: -4137290909610178649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_043
+      rect:
+        serializedVersion: 2
+        x: 3168
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243f05aefcdb45b90800000000000000
+      internalID: -7253964399099972798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_044
+      rect:
+        serializedVersion: 2
+        x: 3456
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b36678572a20cf30800000000000000
+      internalID: 4593717968394150839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_045
+      rect:
+        serializedVersion: 2
+        x: 3744
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742e4662a8a180760800000000000000
+      internalID: 7424213166372217415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_046
+      rect:
+        serializedVersion: 2
+        x: 4032
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cb1778beac8b6b0800000000000000
+      internalID: -5280247450153403297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Minotaur_047
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 0
+        width: 288
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8521edd0a42fa00d0800000000000000
+      internalID: -3455683364179275176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Minotaur_000: -5294509272276838122
+      Minotaur_001: 2267011084787780993
+      Minotaur_002: 4011287514980737112
+      Minotaur_003: -8738821884582237374
+      Minotaur_004: -1937466614969654099
+      Minotaur_005: -8821422220241747764
+      Minotaur_006: 4645169354770141981
+      Minotaur_007: -294952623341747642
+      Minotaur_008: -7130326196890906844
+      Minotaur_009: -996488035428007577
+      Minotaur_010: -7731181079149169905
+      Minotaur_011: 1626223138547564161
+      Minotaur_012: 6383385277724156251
+      Minotaur_013: 1439683122769931740
+      Minotaur_014: -3066397207489278762
+      Minotaur_015: -794003307443109216
+      Minotaur_016: -8709933408522028438
+      Minotaur_017: -4056001686659195329
+      Minotaur_018: 298361892584927469
+      Minotaur_019: -101694036046165021
+      Minotaur_020: 7979131519023293925
+      Minotaur_021: 2253797416589600697
+      Minotaur_022: -2173372877013807373
+      Minotaur_023: 4929679016401987628
+      Minotaur_024: -5452996308309605470
+      Minotaur_025: 1593025995029087676
+      Minotaur_026: -6581081448872626694
+      Minotaur_027: -9173471937207963517
+      Minotaur_028: -3442329286554194883
+      Minotaur_029: -7108231899028284963
+      Minotaur_030: -3085466307223253047
+      Minotaur_031: -6634669845563493196
+      Minotaur_032: -6054593145143753955
+      Minotaur_033: 8281776198924285718
+      Minotaur_034: -300542073785297487
+      Minotaur_035: -9142721292421016535
+      Minotaur_036: 2121889234675390399
+      Minotaur_037: 6722877265723434372
+      Minotaur_038: 7137187243130820886
+      Minotaur_039: 6776333480963409196
+      Minotaur_040: 4608616160033760224
+      Minotaur_041: 7402741101857268850
+      Minotaur_042: -4137290909610178649
+      Minotaur_043: -7253964399099972798
+      Minotaur_044: 4593717968394150839
+      Minotaur_045: 7424213166372217415
+      Minotaur_046: -5280247450153403297
+      Minotaur_047: -3455683364179275176
+      Minotaur_Sheet_0: -2057161636275723752
+      Minotaur_Sheet_1: -4955772018455108142
+      Minotaur_Sheet_10: -7285723810602065418
+      Minotaur_Sheet_11: -5891932322621538179
+      Minotaur_Sheet_12: -2295805675108729569
+      Minotaur_Sheet_13: 7390680228831229232
+      Minotaur_Sheet_14: -742214498195675600
+      Minotaur_Sheet_15: 1422250084723107475
+      Minotaur_Sheet_16: -2893198229789496845
+      Minotaur_Sheet_17: -7690462732934175254
+      Minotaur_Sheet_18: -7146478045044703228
+      Minotaur_Sheet_19: 8455438323660150217
+      Minotaur_Sheet_2: 7270939700308617048
+      Minotaur_Sheet_20: -5421633446446694765
+      Minotaur_Sheet_21: 6381324540974263859
+      Minotaur_Sheet_22: 7166818025981356835
+      Minotaur_Sheet_23: 5025123454966227923
+      Minotaur_Sheet_24: -9218589900339442579
+      Minotaur_Sheet_25: 3908395473306113451
+      Minotaur_Sheet_26: 2152250460938837485
+      Minotaur_Sheet_27: -8842066081615786964
+      Minotaur_Sheet_28: 8768563357085479809
+      Minotaur_Sheet_29: 7364868377751525023
+      Minotaur_Sheet_3: 5367613339142289183
+      Minotaur_Sheet_30: -8835661234308307325
+      Minotaur_Sheet_31: 2463653635620676599
+      Minotaur_Sheet_32: -8634979644851495572
+      Minotaur_Sheet_33: -8594191136419851739
+      Minotaur_Sheet_34: -7440320679975025242
+      Minotaur_Sheet_35: -3163654839075444168
+      Minotaur_Sheet_36: 2740800349117247326
+      Minotaur_Sheet_37: -2535500809542897644
+      Minotaur_Sheet_38: -830429083759694924
+      Minotaur_Sheet_39: 6833815071158286415
+      Minotaur_Sheet_4: 6401963318040257181
+      Minotaur_Sheet_40: -4977749789932636994
+      Minotaur_Sheet_41: -4356054595859819147
+      Minotaur_Sheet_42: 5730190190283494888
+      Minotaur_Sheet_43: -4750920745945751320
+      Minotaur_Sheet_44: -2851103530129961399
+      Minotaur_Sheet_45: 1211458106662433735
+      Minotaur_Sheet_46: 4677412337686968324
+      Minotaur_Sheet_47: 7334756103757662051
+      Minotaur_Sheet_48: 5878162174349629916
+      Minotaur_Sheet_49: 3069253887794268563
+      Minotaur_Sheet_5: 7955156542266079797
+      Minotaur_Sheet_6: -6436401757154268612
+      Minotaur_Sheet_7: -4005823340960329649
+      Minotaur_Sheet_8: -9093151660373450526
+      Minotaur_Sheet_9: 6949597185398606776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

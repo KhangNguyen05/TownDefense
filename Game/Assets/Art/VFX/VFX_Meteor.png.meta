@@ -1,0 +1,3343 @@
+fileFormatVersion: 2
+guid: d6dfb383e3c3e8645ac5234ff4ac4247
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7194994282486288250
+    second: VFX_Meteor_0
+  - first:
+      213: 7614761967928051882
+    second: VFX_Meteor_1
+  - first:
+      213: -4033822676805721815
+    second: VFX_Meteor_2
+  - first:
+      213: -4463811121776096159
+    second: VFX_Meteor_3
+  - first:
+      213: -8870907307860930617
+    second: VFX_Meteor_4
+  - first:
+      213: 4723656297031263162
+    second: VFX_Meteor_5
+  - first:
+      213: 7231574649964557228
+    second: VFX_Meteor_6
+  - first:
+      213: 7305731044755262568
+    second: VFX_Meteor_7
+  - first:
+      213: 5585619573311400063
+    second: VFX_Meteor_8
+  - first:
+      213: -7036340089493911108
+    second: VFX_Meteor_9
+  - first:
+      213: -2087056466955929718
+    second: VFX_Meteor_10
+  - first:
+      213: -2181032236053757638
+    second: VFX_Meteor_11
+  - first:
+      213: -955692665281959744
+    second: VFX_Meteor_12
+  - first:
+      213: -124104645517437394
+    second: VFX_Meteor_13
+  - first:
+      213: -1870848054018852216
+    second: VFX_Meteor_14
+  - first:
+      213: 3070935242464816517
+    second: VFX_Meteor_15
+  - first:
+      213: -3080755760772893547
+    second: VFX_Meteor_16
+  - first:
+      213: 2279340417646443012
+    second: VFX_Meteor_17
+  - first:
+      213: -6707078524399639877
+    second: VFX_Meteor_18
+  - first:
+      213: 8351940067925348393
+    second: VFX_Meteor_19
+  - first:
+      213: 4557139722718745574
+    second: VFX_Meteor_20
+  - first:
+      213: 7343108699370695180
+    second: VFX_Meteor_21
+  - first:
+      213: -1793756535031320717
+    second: VFX_Meteor_22
+  - first:
+      213: -4860688427199595922
+    second: VFX_Meteor_23
+  - first:
+      213: -2825269638130984856
+    second: VFX_Meteor_24
+  - first:
+      213: 675084442532876609
+    second: VFX_Meteor_25
+  - first:
+      213: -1156984060306992527
+    second: VFX_Meteor_26
+  - first:
+      213: 1183963163426153312
+    second: VFX_Meteor_27
+  - first:
+      213: -4356855555170103753
+    second: VFX_Meteor_28
+  - first:
+      213: 2306948583587625783
+    second: VFX_Meteor_29
+  - first:
+      213: -3800456761075957537
+    second: VFX_Meteor_30
+  - first:
+      213: 6960827712654931989
+    second: VFX_Meteor_31
+  - first:
+      213: 2211207372065896510
+    second: VFX_Meteor_32
+  - first:
+      213: 7225409629419624353
+    second: VFX_Meteor_33
+  - first:
+      213: 8436114597699269709
+    second: VFX_Meteor_34
+  - first:
+      213: -5891455533906898351
+    second: VFX_Meteor_35
+  - first:
+      213: -3670020078216876839
+    second: VFX_Meteor_36
+  - first:
+      213: -6607250480052281290
+    second: VFX_Meteor_37
+  - first:
+      213: -8618240582359625474
+    second: VFX_Meteor_38
+  - first:
+      213: -7097821602883542944
+    second: VFX_Meteor_39
+  - first:
+      213: 4190108513962964551
+    second: VFX_Meteor_40
+  - first:
+      213: 2193982499957524496
+    second: VFX_Meteor_41
+  - first:
+      213: -8215050255417599836
+    second: VFX_Meteor_42
+  - first:
+      213: 8672910501634366092
+    second: VFX_Meteor_43
+  - first:
+      213: -3959936661061444341
+    second: VFX_Meteor_44
+  - first:
+      213: -4969145042783858319
+    second: VFX_Meteor_45
+  - first:
+      213: -961347163560268463
+    second: VFX_Meteor_46
+  - first:
+      213: -6074455896000078162
+    second: VFX_Meteor_47
+  - first:
+      213: -2147910397358924201
+    second: VFX_Meteor_48
+  - first:
+      213: 6516025585781557157
+    second: VFX_Meteor_49
+  - first:
+      213: 244575106446640678
+    second: VFX_Meteor_50
+  - first:
+      213: 9107856463089427919
+    second: VFX_Meteor_51
+  - first:
+      213: -6296981171266732580
+    second: VFX_Meteor_52
+  - first:
+      213: 8289696860849525827
+    second: VFX_Meteor_53
+  - first:
+      213: -7466798891973538172
+    second: VFX_Meteor_54
+  - first:
+      213: -4199041461649772219
+    second: VFX_Meteor_55
+  - first:
+      213: 3238180529384852123
+    second: VFX_Meteor_56
+  - first:
+      213: 117416164603495133
+    second: VFX_Meteor_57
+  - first:
+      213: -5384418086678876009
+    second: VFX_Meteor_58
+  - first:
+      213: -8825198727910783882
+    second: VFX_Meteor_59
+  - first:
+      213: -2635613447635352362
+    second: VFX_Meteor_60
+  - first:
+      213: 7457269546723937258
+    second: VFX_Meteor_61
+  - first:
+      213: -141168745002133491
+    second: VFX_Meteor_62
+  - first:
+      213: -4175115621372132099
+    second: VFX_Meteor_63
+  - first:
+      213: -2129842386229923886
+    second: VFX_Meteor_64
+  - first:
+      213: -8960743492865941065
+    second: VFX_Meteor_65
+  - first:
+      213: -5376977884103038701
+    second: VFX_Meteor_66
+  - first:
+      213: -5175825891316673520
+    second: VFX_Meteor_67
+  - first:
+      213: -4668079367040160555
+    second: VFX_Meteor_68
+  - first:
+      213: -8689303184171068138
+    second: VFX_Meteor_69
+  - first:
+      213: 3340899643986245483
+    second: VFX_Meteor_70
+  - first:
+      213: 5970418978071068694
+    second: VFX_Meteor_71
+  - first:
+      213: 4285021877301371007
+    second: VFX_Meteor_72
+  - first:
+      213: 1262346162226550100
+    second: VFX_Meteor_73
+  - first:
+      213: -4144739974557876170
+    second: VFX_Meteor_74
+  - first:
+      213: 3192400958985835724
+    second: VFX_Meteor_75
+  - first:
+      213: -8591174653398003505
+    second: VFX_Meteor_76
+  - first:
+      213: 2058577192299417068
+    second: VFX_Meteor_77
+  - first:
+      213: 735411634755287919
+    second: VFX_Meteor_78
+  - first:
+      213: -636126503198051687
+    second: VFX_Meteor_79
+  - first:
+      213: -4076669735795759396
+    second: VFX_Meteor_80
+  - first:
+      213: -1756714761441682182
+    second: VFX_Meteor_81
+  - first:
+      213: 5699505007992268802
+    second: VFX_Meteor_82
+  - first:
+      213: -1991689081154666133
+    second: VFX_Meteor_83
+  - first:
+      213: 7633427716543364941
+    second: VFX_Meteor_84
+  - first:
+      213: -6324646829883537127
+    second: VFX_Meteor_85
+  - first:
+      213: 4322067646848703382
+    second: VFX_Meteor_86
+  - first:
+      213: 5034615277252777354
+    second: VFX_Meteor_87
+  - first:
+      213: -3192008709118482372
+    second: VFX_Meteor_88
+  - first:
+      213: 6221366127441455315
+    second: VFX_Meteor_89
+  - first:
+      213: -1308149253208985445
+    second: VFX_Meteor_90
+  - first:
+      213: -8354977827323332488
+    second: VFX_Meteor_91
+  - first:
+      213: 4990274011670614362
+    second: VFX_Meteor_92
+  - first:
+      213: -6010456475942297971
+    second: VFX_Meteor_93
+  - first:
+      213: -5776068795878140792
+    second: VFX_Meteor_94
+  - first:
+      213: -5402908626801288328
+    second: VFX_Meteor_95
+  - first:
+      213: -4969693437675378250
+    second: VFX_Meteor_96
+  - first:
+      213: -8115853706853925566
+    second: VFX_Meteor_97
+  - first:
+      213: -9176528185207365855
+    second: VFX_Meteor_98
+  - first:
+      213: -4478383868905517430
+    second: VFX_Meteor_99
+  - first:
+      213: -6792162561450528012
+    second: VFX_Meteor_100
+  - first:
+      213: -7371185877207561168
+    second: VFX_Meteor_101
+  - first:
+      213: 4089659833686742560
+    second: VFX_Meteor_102
+  - first:
+      213: -1837167461970187456
+    second: VFX_Meteor_103
+  - first:
+      213: 2306433736209613224
+    second: VFX_Meteor_104
+  - first:
+      213: 1843583427677017466
+    second: VFX_Meteor_105
+  - first:
+      213: -1016231266342170014
+    second: VFX_Meteor_106
+  - first:
+      213: 3266797899321305073
+    second: VFX_Meteor_107
+  - first:
+      213: -2837242192990947927
+    second: VFX_Meteor_108
+  - first:
+      213: -712473573940135375
+    second: VFX_Meteor_109
+  - first:
+      213: 6121032708566302538
+    second: VFX_Meteor_110
+  - first:
+      213: -4858384165950022200
+    second: VFX_Meteor_111
+  - first:
+      213: 6740813712284851703
+    second: VFX_Meteor_112
+  - first:
+      213: -6417726757049755502
+    second: VFX_Meteor_113
+  - first:
+      213: 2875708127611673685
+    second: VFX_Meteor_114
+  - first:
+      213: -953740223160744138
+    second: VFX_Meteor_115
+  - first:
+      213: 3403802542396124677
+    second: VFX_Meteor_116
+  - first:
+      213: -1138942546433190928
+    second: VFX_Meteor_117
+  - first:
+      213: 8747485859340661175
+    second: VFX_Meteor_118
+  - first:
+      213: 1221006003663077844
+    second: VFX_Meteor_119
+  - first:
+      213: 4462664208681301211
+    second: VFX_Meteor_120
+  - first:
+      213: 5079534645827168568
+    second: VFX_Meteor_121
+  - first:
+      213: 2823909070455994963
+    second: VFX_Meteor_122
+  - first:
+      213: 7861225700726797207
+    second: VFX_Meteor_123
+  - first:
+      213: 1490009087690718480
+    second: VFX_Meteor_124
+  - first:
+      213: -6299850661065887664
+    second: VFX_Meteor_125
+  - first:
+      213: 8629388827325385245
+    second: VFX_Meteor_126
+  - first:
+      213: -7883383575517551919
+    second: VFX_Meteor_127
+  - first:
+      213: 5250036802990856497
+    second: VFX_Meteor_128
+  - first:
+      213: 8052842773707117501
+    second: VFX_Meteor_129
+  - first:
+      213: -3732527231644723567
+    second: VFX_Meteor_130
+  - first:
+      213: -8800854329015394960
+    second: VFX_Meteor_131
+  - first:
+      213: 4513480025907380226
+    second: VFX_Meteor_132
+  - first:
+      213: -3116934995407483878
+    second: VFX_Meteor_133
+  - first:
+      213: -881995638695234267
+    second: VFX_Meteor_134
+  - first:
+      213: 2878624142091933596
+    second: VFX_Meteor_135
+  - first:
+      213: -6435989871526080783
+    second: VFX_Meteor_136
+  - first:
+      213: -6719815184692335459
+    second: VFX_Meteor_137
+  - first:
+      213: -6834811064687421690
+    second: VFX_Meteor_138
+  - first:
+      213: 7779849539650994699
+    second: VFX_Meteor_139
+  - first:
+      213: -3250010202082807271
+    second: VFX_Meteor_140
+  - first:
+      213: 7614076177465335059
+    second: VFX_Meteor_141
+  - first:
+      213: 191890400692297308
+    second: VFX_Meteor_142
+  - first:
+      213: 2581575828378189923
+    second: VFX_Meteor_143
+  - first:
+      213: 2808655709359488663
+    second: VFX_Meteor_144
+  - first:
+      213: -644245801173680165
+    second: VFX_Meteor_145
+  - first:
+      213: 4625575027781232095
+    second: VFX_Meteor_146
+  - first:
+      213: 2410430926404977504
+    second: VFX_Meteor_147
+  - first:
+      213: 705102496263821945
+    second: VFX_Meteor_148
+  - first:
+      213: -1974210190884038009
+    second: VFX_Meteor_149
+  - first:
+      213: -3028386026474519510
+    second: VFX_Meteor_150
+  - first:
+      213: -897367342488205893
+    second: VFX_Meteor_151
+  - first:
+      213: 8139436227802778006
+    second: VFX_Meteor_152
+  - first:
+      213: 8226270421811105714
+    second: VFX_Meteor_153
+  - first:
+      213: -9109448549182417588
+    second: VFX_Meteor_154
+  - first:
+      213: 8378260741330281897
+    second: VFX_Meteor_155
+  - first:
+      213: 6460985143426652114
+    second: VFX_Meteor_156
+  - first:
+      213: 4689647068984889843
+    second: VFX_Meteor_157
+  - first:
+      213: -751487269060914268
+    second: VFX_Meteor_158
+  - first:
+      213: -1097431731630238233
+    second: VFX_Meteor_159
+  - first:
+      213: 5003112924329667908
+    second: VFX_Meteor_160
+  - first:
+      213: 3068386270449758303
+    second: VFX_Meteor_161
+  - first:
+      213: 2847219576212470314
+    second: VFX_Meteor_162
+  - first:
+      213: -41120534083815303
+    second: VFX_Meteor_163
+  - first:
+      213: 2476782444832507976
+    second: VFX_Meteor_164
+  - first:
+      213: -7296630683980017040
+    second: VFX_Meteor_165
+  - first:
+      213: -7433952036375022847
+    second: VFX_Meteor_166
+  - first:
+      213: -1807538763772670525
+    second: VFX_Meteor_167
+  - first:
+      213: -2186512758339051315
+    second: VFX_Meteor_168
+  - first:
+      213: -1570966744386931881
+    second: VFX_Meteor_169
+  - first:
+      213: -250602383077065261
+    second: VFX_Meteor_170
+  - first:
+      213: -1215536412398945026
+    second: VFX_Meteor_171
+  - first:
+      213: 2536982087520897626
+    second: VFX_Meteor_172
+  - first:
+      213: 4886569169025423310
+    second: VFX_Meteor_173
+  - first:
+      213: -599711846663663502
+    second: VFX_Meteor_174
+  - first:
+      213: 7102788732058423311
+    second: VFX_Meteor_175
+  - first:
+      213: 256742784226113000
+    second: VFX_Meteor_176
+  - first:
+      213: -4575226006044016260
+    second: VFX_Meteor_177
+  - first:
+      213: -2663804127382834246
+    second: VFX_Meteor_178
+  - first:
+      213: 53627348337479986
+    second: VFX_Meteor_179
+  - first:
+      213: -8238958197078488397
+    second: VFX_Meteor_180
+  - first:
+      213: -5693327928174666778
+    second: VFX_Meteor_181
+  - first:
+      213: -4697237100883726541
+    second: VFX_Meteor_182
+  - first:
+      213: -654132634322837945
+    second: VFX_Meteor_183
+  - first:
+      213: 7806982914276815254
+    second: VFX_Meteor_184
+  - first:
+      213: -8055719395735903813
+    second: VFX_Meteor_185
+  - first:
+      213: 1998760689072510585
+    second: VFX_Meteor_186
+  - first:
+      213: -870747009747483146
+    second: VFX_Meteor_187
+  - first:
+      213: -3227272604617503005
+    second: VFX_Meteor_188
+  - first:
+      213: 1860198892862737006
+    second: VFX_Meteor_189
+  - first:
+      213: -7274934065692857353
+    second: VFX_Meteor_190
+  - first:
+      213: 3528841143928524660
+    second: VFX_Meteor_191
+  - first:
+      213: -2194081267226266466
+    second: VFX_Meteor_192
+  - first:
+      213: -2734099316434110177
+    second: VFX_Meteor_193
+  - first:
+      213: 8034949080737727492
+    second: VFX_Meteor_194
+  - first:
+      213: -5586937834712242585
+    second: VFX_Meteor_195
+  - first:
+      213: -813841632535351358
+    second: VFX_Meteor_196
+  - first:
+      213: 5462886842402339824
+    second: VFX_Meteor_197
+  - first:
+      213: -6857332660803902863
+    second: VFX_Meteor_198
+  - first:
+      213: 1761209540322073962
+    second: VFX_Meteor_199
+  - first:
+      213: 7999443295358713946
+    second: VFX_Meteor_200
+  - first:
+      213: -2892510530820752344
+    second: VFX_Meteor_201
+  - first:
+      213: 6732447399651931613
+    second: VFX_Meteor_202
+  - first:
+      213: 8190869332499642591
+    second: VFX_Meteor_203
+  - first:
+      213: 4903629569392271275
+    second: VFX_Meteor_204
+  - first:
+      213: 3403853843291702802
+    second: VFX_Meteor_205
+  - first:
+      213: -4262619040712906917
+    second: VFX_Meteor_206
+  - first:
+      213: 5591194474705290952
+    second: VFX_Meteor_207
+  - first:
+      213: 8270336095498830602
+    second: VFX_Meteor_208
+  - first:
+      213: -3569706874151553717
+    second: VFX_Meteor_209
+  - first:
+      213: 1254473746076638078
+    second: VFX_Meteor_210
+  - first:
+      213: -6146447640190107758
+    second: VFX_Meteor_211
+  - first:
+      213: -2753650843812331429
+    second: VFX_Meteor_212
+  - first:
+      213: -463455906418141750
+    second: VFX_Meteor_213
+  - first:
+      213: 7753701243149363949
+    second: VFX_Meteor_214
+  - first:
+      213: -7346445119744138566
+    second: VFX_Meteor_215
+  - first:
+      213: 8508193596105285003
+    second: VFX_Meteor_216
+  - first:
+      213: 8034631612828105306
+    second: VFX_Meteor_217
+  - first:
+      213: 4680171039381028054
+    second: VFX_Meteor_218
+  - first:
+      213: -1396000101333998590
+    second: VFX_Meteor_219
+  - first:
+      213: -6849442038501885378
+    second: VFX_Meteor_220
+  - first:
+      213: 3622637351465000416
+    second: VFX_Meteor_221
+  - first:
+      213: 5690298765868477013
+    second: VFX_Meteor_222
+  - first:
+      213: -934933155626924652
+    second: VFX_Meteor_223
+  - first:
+      213: -1378314707777288134
+    second: VFX_Meteor_224
+  - first:
+      213: -2707889912679109028
+    second: VFX_Meteor_225
+  - first:
+      213: -2743944510505508098
+    second: VFX_Meteor_226
+  - first:
+      213: -3251663322251179018
+    second: VFX_Meteor_227
+  - first:
+      213: -8924284287684498539
+    second: VFX_Meteor_228
+  - first:
+      213: 1191893763177910095
+    second: VFX_Meteor_229
+  - first:
+      213: -2419345278004134859
+    second: VFX_Meteor_230
+  - first:
+      213: 7944542891211629212
+    second: VFX_Meteor_231
+  - first:
+      213: 6474351078023091427
+    second: VFX_Meteor_232
+  - first:
+      213: 2893947342419930958
+    second: VFX_Meteor_233
+  - first:
+      213: -6364159421810384521
+    second: VFX_Meteor_234
+  - first:
+      213: 850323960954205595
+    second: VFX_Meteor_235
+  - first:
+      213: 8033945053406138086
+    second: VFX_Meteor_236
+  - first:
+      213: -4188569896393664992
+    second: VFX_Meteor_237
+  - first:
+      213: -4606606897887039426
+    second: VFX_Meteor_238
+  - first:
+      213: 7576906506176591298
+    second: VFX_Meteor_239
+  - first:
+      213: 926873940398524533
+    second: VFX_Meteor_240
+  - first:
+      213: -8887162876689793326
+    second: VFX_Meteor_241
+  - first:
+      213: 5322699737879076484
+    second: VFX_Meteor_242
+  - first:
+      213: -7757563554222020287
+    second: VFX_Meteor_243
+  - first:
+      213: 5153358780577952033
+    second: VFX_Meteor_244
+  - first:
+      213: 7593509252770989474
+    second: VFX_Meteor_245
+  - first:
+      213: 576203400710197832
+    second: VFX_Meteor_246
+  - first:
+      213: -8554501148139007470
+    second: VFX_Meteor_247
+  - first:
+      213: -1665613349679721825
+    second: VFX_Meteor_248
+  - first:
+      213: -4666650965116580452
+    second: VFX_Meteor_249
+  - first:
+      213: -7314707043548267429
+    second: VFX_Meteor_250
+  - first:
+      213: 7451999009628185171
+    second: VFX_Meteor_251
+  - first:
+      213: 1108897350689719482
+    second: VFX_Meteor_252
+  - first:
+      213: 8510817768685473366
+    second: VFX_Meteor_253
+  - first:
+      213: 6660456233043979329
+    second: VFX_Meteor_254
+  - first:
+      213: 5083636375943482520
+    second: VFX_Meteor_255
+  - first:
+      213: 5902130520830379785
+    second: VFX_Meteor_256
+  - first:
+      213: -2415747947131820489
+    second: VFX_Meteor_257
+  - first:
+      213: -1461554789545613543
+    second: VFX_Meteor_258
+  - first:
+      213: -6107177686606242227
+    second: VFX_Meteor_259
+  - first:
+      213: 3426899092058234748
+    second: VFX_Meteor_260
+  - first:
+      213: 7696461019340357896
+    second: VFX_Meteor_261
+  - first:
+      213: 4503784554486698782
+    second: VFX_Meteor_262
+  - first:
+      213: -2081984981915896601
+    second: VFX_Meteor_263
+  - first:
+      213: 7357519996679544229
+    second: VFX_Meteor_264
+  - first:
+      213: -796792215464488486
+    second: VFX_Meteor_265
+  - first:
+      213: 4687906051951463005
+    second: VFX_Meteor_266
+  - first:
+      213: 7018040966877737334
+    second: VFX_Meteor_267
+  - first:
+      213: 4343040751582731148
+    second: VFX_Meteor_268
+  - first:
+      213: -466399096609118779
+    second: VFX_Meteor_269
+  - first:
+      213: 7551454931969183159
+    second: VFX_Meteor_270
+  - first:
+      213: -4143819733446973431
+    second: VFX_Meteor_271
+  - first:
+      213: 9038975528604058892
+    second: VFX_Meteor_272
+  - first:
+      213: -4689742473978178785
+    second: VFX_Meteor_273
+  - first:
+      213: -4041790104183993616
+    second: VFX_Meteor_274
+  - first:
+      213: 5682570286272484971
+    second: VFX_Meteor_275
+  - first:
+      213: 6225081239377892149
+    second: VFX_Meteor_276
+  - first:
+      213: -2307977612237887759
+    second: VFX_Meteor_277
+  - first:
+      213: -5318115858665139449
+    second: VFX_Meteor_278
+  - first:
+      213: 7083865459103841929
+    second: VFX_Meteor_279
+  - first:
+      213: -6850278463264909142
+    second: VFX_Meteor_280
+  - first:
+      213: 7941699745887805668
+    second: VFX_Meteor_281
+  - first:
+      213: 7527083274805734467
+    second: VFX_Meteor_282
+  - first:
+      213: 2109826729541831688
+    second: VFX_Meteor_283
+  - first:
+      213: -5403652885571471779
+    second: VFX_Meteor_284
+  - first:
+      213: -3251960122835363424
+    second: VFX_Meteor_285
+  - first:
+      213: -3509365123483182638
+    second: VFX_Meteor_286
+  - first:
+      213: -1955022577699933022
+    second: VFX_Meteor_287
+  - first:
+      213: 5617703908142807006
+    second: VFX_Meteor_288
+  - first:
+      213: -5000172399222339358
+    second: VFX_Meteor_289
+  - first:
+      213: -7306645324883949564
+    second: VFX_Meteor_290
+  - first:
+      213: -8093178692604363190
+    second: VFX_Meteor_291
+  - first:
+      213: -7398533390566295829
+    second: VFX_Meteor_292
+  - first:
+      213: 5992425492044828304
+    second: VFX_Meteor_293
+  - first:
+      213: -2828761988299113028
+    second: VFX_Meteor_294
+  - first:
+      213: 7831824709924185709
+    second: VFX_Meteor_295
+  - first:
+      213: 3511403082738426162
+    second: VFX_Meteor_296
+  - first:
+      213: 9002619457443138029
+    second: VFX_Meteor_297
+  - first:
+      213: -4312258127688701669
+    second: VFX_Meteor_298
+  - first:
+      213: -4897792900817237006
+    second: VFX_Meteor_299
+  - first:
+      213: -8336475156868766536
+    second: VFX_Meteor_300
+  - first:
+      213: -5351817631103725752
+    second: VFX_Meteor_301
+  - first:
+      213: -7006963389480406132
+    second: VFX_Meteor_302
+  - first:
+      213: -6006898096223986047
+    second: VFX_Meteor_303
+  - first:
+      213: 841300411320910
+    second: VFX_Meteor_304
+  - first:
+      213: -6366139559230574027
+    second: VFX_Meteor_305
+  - first:
+      213: 7113548679762074977
+    second: VFX_Meteor_306
+  - first:
+      213: -4805074234081924107
+    second: VFX_Meteor_307
+  - first:
+      213: 1902380659427590764
+    second: VFX_Meteor_308
+  - first:
+      213: 8694622572677895661
+    second: VFX_Meteor_309
+  - first:
+      213: -2874468385916399442
+    second: VFX_Meteor_310
+  - first:
+      213: -4483006002015962080
+    second: VFX_Meteor_311
+  - first:
+      213: -1926476017935493636
+    second: VFX_Meteor_312
+  - first:
+      213: 1670397214726004542
+    second: VFX_Meteor_313
+  - first:
+      213: 5755335044301590408
+    second: VFX_Meteor_314
+  - first:
+      213: 7116425122104651777
+    second: VFX_Meteor_315
+  - first:
+      213: 6249071494073027761
+    second: VFX_Meteor_316
+  - first:
+      213: 3244162884346589390
+    second: VFX_Meteor_317
+  - first:
+      213: -5049388586962244622
+    second: VFX_Meteor_318
+  - first:
+      213: 2520298318994405103
+    second: VFX_Meteor_319
+  - first:
+      213: -1431258101014377576
+    second: VFX_Meteor_320
+  - first:
+      213: -3594940190738361164
+    second: VFX_Meteor_321
+  - first:
+      213: 6088281432109859364
+    second: VFX_Meteor_322
+  - first:
+      213: -8390111440180909416
+    second: VFX_Meteor_323
+  - first:
+      213: -1487045769337788126
+    second: VFX_Meteor_324
+  - first:
+      213: 6842758804009297102
+    second: VFX_Meteor_325
+  - first:
+      213: -5993094135223785796
+    second: VFX_Meteor_326
+  - first:
+      213: -2107674380679286205
+    second: VFX_Meteor_327
+  - first:
+      213: -4901429449894877376
+    second: VFX_Meteor_328
+  - first:
+      213: 7333047239572280598
+    second: VFX_Meteor_329
+  - first:
+      213: -7199975858931852471
+    second: VFX_Meteor_330
+  - first:
+      213: -8733986910116265314
+    second: VFX_Meteor_331
+  - first:
+      213: 1433574329779148743
+    second: VFX_Meteor_332
+  - first:
+      213: 7850822739609426759
+    second: VFX_Meteor_333
+  - first:
+      213: -7103144680038237701
+    second: VFX_Meteor_334
+  - first:
+      213: -2626735958690351734
+    second: VFX_Meteor_335
+  - first:
+      213: -2274881124553723526
+    second: VFX_Meteor_336
+  - first:
+      213: 3334777417048442635
+    second: VFX_Meteor_337
+  - first:
+      213: 3754678137769647948
+    second: VFX_Meteor_338
+  - first:
+      213: 4382041183306932886
+    second: VFX_Meteor_339
+  - first:
+      213: 218559414250526478
+    second: VFX_Meteor_340
+  - first:
+      213: -6777781852302562059
+    second: VFX_Meteor_341
+  - first:
+      213: 7024445137549920464
+    second: VFX_Meteor_342
+  - first:
+      213: -4296752678731997084
+    second: VFX_Meteor_343
+  - first:
+      213: -8037345373482587761
+    second: VFX_Meteor_344
+  - first:
+      213: -6682421693388201583
+    second: VFX_Meteor_345
+  - first:
+      213: -8143794497492707204
+    second: VFX_Meteor_346
+  - first:
+      213: -7309641169527073959
+    second: VFX_Meteor_347
+  - first:
+      213: 9097507023732805772
+    second: VFX_Meteor_348
+  - first:
+      213: -785082649709690147
+    second: VFX_Meteor_349
+  - first:
+      213: 7827870384848531755
+    second: VFX_Meteor_350
+  - first:
+      213: 6312163751900677889
+    second: VFX_Meteor_351
+  - first:
+      213: -8935615522806023590
+    second: VFX_Meteor_352
+  - first:
+      213: 3598334808172535077
+    second: VFX_Meteor_353
+  - first:
+      213: -7574121716964111571
+    second: VFX_Meteor_354
+  - first:
+      213: -4333072322403570834
+    second: VFX_Meteor_355
+  - first:
+      213: -9077780360967957154
+    second: VFX_Meteor_356
+  - first:
+      213: 8039061739565294658
+    second: VFX_Meteor_357
+  - first:
+      213: -5487157715884321120
+    second: VFX_Meteor_358
+  - first:
+      213: -1749838371642691446
+    second: VFX_Meteor_359
+  - first:
+      213: -2799897462522824734
+    second: VFX_Meteor_360
+  - first:
+      213: -8964435689103186059
+    second: VFX_Meteor_361
+  - first:
+      213: -7072914219662033296
+    second: VFX_Meteor_362
+  - first:
+      213: -7872694089158559370
+    second: VFX_Meteor_363
+  - first:
+      213: 1221969868428496872
+    second: VFX_Meteor_364
+  - first:
+      213: -2363044665162681356
+    second: VFX_Meteor_365
+  - first:
+      213: 5796418525298579674
+    second: VFX_Meteor_366
+  - first:
+      213: 1007340573711720457
+    second: VFX_Meteor_367
+  - first:
+      213: 7317218261223688597
+    second: VFX_Meteor_368
+  - first:
+      213: 1661276476757168056
+    second: VFX_Meteor_369
+  - first:
+      213: -2568455068338125574
+    second: VFX_Meteor_370
+  - first:
+      213: -3134928249813537196
+    second: VFX_Meteor_371
+  - first:
+      213: 3668927151681133686
+    second: VFX_Meteor_372
+  - first:
+      213: 7653786350218440826
+    second: VFX_Meteor_373
+  - first:
+      213: 4104261008601479890
+    second: VFX_Meteor_374
+  - first:
+      213: -4797497511742403295
+    second: VFX_Meteor_375
+  - first:
+      213: 6067017049049605060
+    second: VFX_Meteor_376
+  - first:
+      213: -2265904688264059849
+    second: VFX_Meteor_377
+  - first:
+      213: -4439543462970893308
+    second: VFX_Meteor_378
+  - first:
+      213: -8138927082797567033
+    second: VFX_Meteor_379
+  - first:
+      213: -5203023378829825870
+    second: VFX_Meteor_380
+  - first:
+      213: 6945219058942903365
+    second: VFX_Meteor_381
+  - first:
+      213: -803269977185842475
+    second: VFX_Meteor_382
+  - first:
+      213: -957017605989809223
+    second: VFX_Meteor_383
+  - first:
+      213: -126432607176080993
+    second: VFX_Meteor_384
+  - first:
+      213: 3667345651070976237
+    second: VFX_Meteor_385
+  - first:
+      213: 234712222297168146
+    second: VFX_Meteor_386
+  - first:
+      213: 3752082587929779121
+    second: VFX_Meteor_387
+  - first:
+      213: -2828695514890826663
+    second: VFX_Meteor_388
+  - first:
+      213: 1883038500897348837
+    second: VFX_Meteor_389
+  - first:
+      213: 1342997635154900375
+    second: VFX_Meteor_390
+  - first:
+      213: -3382242144195505020
+    second: VFX_Meteor_391
+  - first:
+      213: 9186184561680323582
+    second: VFX_Meteor_392
+  - first:
+      213: -5715617745735079497
+    second: VFX_Meteor_393
+  - first:
+      213: 1920130633227275418
+    second: VFX_Meteor_394
+  - first:
+      213: 2250111576362912459
+    second: VFX_Meteor_395
+  - first:
+      213: 3590134124385964661
+    second: VFX_Meteor_396
+  - first:
+      213: -5174616736495513752
+    second: VFX_Meteor_397
+  - first:
+      213: -6691124309508444162
+    second: VFX_Meteor_398
+  - first:
+      213: 579369861264198129
+    second: VFX_Meteor_399
+  - first:
+      213: -6277061616487533521
+    second: VFX_Meteor_400
+  - first:
+      213: -6004764599166854809
+    second: VFX_Meteor_401
+  - first:
+      213: -7889822529654104398
+    second: VFX_Meteor_402
+  - first:
+      213: 4173008201984236217
+    second: VFX_Meteor_403
+  - first:
+      213: 7438259243620682479
+    second: VFX_Meteor_404
+  - first:
+      213: 4786795633721711879
+    second: VFX_Meteor_405
+  - first:
+      213: 4179359311209008902
+    second: VFX_Meteor_406
+  - first:
+      213: 1668682164343186074
+    second: VFX_Meteor_407
+  - first:
+      213: 6278137421540385393
+    second: VFX_Meteor_408
+  - first:
+      213: 1938561651461623967
+    second: VFX_Meteor_409
+  - first:
+      213: 30722612776573424
+    second: VFX_Meteor_410
+  - first:
+      213: 2743121677282739301
+    second: VFX_Meteor_411
+  - first:
+      213: 1792060464133308004
+    second: VFX_Meteor_412
+  - first:
+      213: -6776697869857753940
+    second: VFX_Meteor_413
+  - first:
+      213: -5448434408233899874
+    second: VFX_Meteor_414
+  - first:
+      213: -474949858027442565
+    second: VFX_Meteor_415
+  - first:
+      213: -7594161043471144085
+    second: VFX_Meteor_416
+  - first:
+      213: 4359192949215849152
+    second: VFX_Meteor_417
+  - first:
+      213: -4577377471139047545
+    second: VFX_Meteor_418
+  - first:
+      213: 7179051315438222116
+    second: VFX_Meteor_419
+  - first:
+      213: 5953041795363049739
+    second: VFX_Meteor_420
+  - first:
+      213: 5509541785740490280
+    second: VFX_Meteor_421
+  - first:
+      213: 6172329823762525783
+    second: VFX_Meteor_422
+  - first:
+      213: -3006001521465592081
+    second: VFX_Meteor_423
+  - first:
+      213: 1198876403821502468
+    second: VFX_Meteor_424
+  - first:
+      213: -111762540177132173
+    second: VFX_Meteor_425
+  - first:
+      213: 7185321942680638074
+    second: VFX_Meteor_426
+  - first:
+      213: -3350615217872198743
+    second: VFX_Meteor_427
+  - first:
+      213: 5818485250779286170
+    second: VFX_Meteor_428
+  - first:
+      213: 2924832130650924463
+    second: VFX_Meteor_429
+  - first:
+      213: -663763210253941667
+    second: VFX_Meteor_430
+  - first:
+      213: 9128920191319845682
+    second: VFX_Meteor_431
+  - first:
+      213: -5102767506481756757
+    second: VFX_Meteor_432
+  - first:
+      213: -4551183583907228669
+    second: VFX_Meteor_433
+  - first:
+      213: 5191970601256317550
+    second: VFX_Meteor_434
+  - first:
+      213: -2088179163666109553
+    second: VFX_Meteor_435
+  - first:
+      213: -5152537544178063358
+    second: VFX_Meteor_436
+  - first:
+      213: -7818783035165033035
+    second: VFX_Meteor_437
+  - first:
+      213: -9173814307754610457
+    second: VFX_Meteor_438
+  - first:
+      213: 803850850779047390
+    second: VFX_Meteor_439
+  - first:
+      213: 4686240630961386075
+    second: VFX_Meteor_440
+  - first:
+      213: -4876921313222676621
+    second: VFX_Meteor_441
+  - first:
+      213: -968056424355034878
+    second: VFX_Meteor_442
+  - first:
+      213: 1562162302830263383
+    second: VFX_Meteor_443
+  - first:
+      213: 4080767700565433020
+    second: VFX_Meteor_444
+  - first:
+      213: 4322267051598902924
+    second: VFX_Meteor_445
+  - first:
+      213: 368057224289094271
+    second: VFX_Meteor_446
+  - first:
+      213: 2306950703504920952
+    second: VFX_Meteor_447
+  - first:
+      213: -4491442517578681861
+    second: VFX_Meteor_448
+  - first:
+      213: 1192221337231294562
+    second: VFX_Meteor_449
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Meteor_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db9f5e203310844c82de76447616b0f
+      internalID: -865663516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_001
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b2e200180c7c9449fd725e6ca195f7
+      internalID: 9781982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_002
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 784b08c40c1afa94bbf8b50af92ef40a
+      internalID: 1034346802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_003
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 053d6f8083d7de748befb767381c9406
+      internalID: 1825980802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_004
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff74db09235a5a4bae06614d6701016
+      internalID: 1167133361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_005
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5c0f9fe6eb01844b5a415bd19b1b0d
+      internalID: -1725390851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_006
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9039078ab1114b747895621012e58d8b
+      internalID: 1838198387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_007
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0658014da02f486468883385d5e9ec72
+      internalID: 759197648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_008
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 1856
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a648a83b38fb14e49b175a91a5f512db
+      internalID: -340725412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da7a10cb51f2b44981576f8e02675d3
+      internalID: -1018524197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_010
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35ae9af6617fc8e4cadae7b5ef7283c0
+      internalID: -1130454773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_011
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d71a12bb5bdf9074d80ded2f7b963551
+      internalID: -1342434764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_012
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b4e70a4c73fa445be249376dbd5c26
+      internalID: -958616640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_013
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b640e86847424d942a461acbd6dc6f65
+      internalID: -1109235889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_014
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb6cfab6ee1bdad4b8d71cc703ecc39e
+      internalID: 383739205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_015
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 168139bdee911aa45ac923a5a4b951be
+      internalID: 345934466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_016
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63118cbb6c6097c4b9b635086aac400d
+      internalID: -1423245269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_017
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 1624
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3614fffcb76a274dbf1a2954477d427
+      internalID: -363330200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e09ddc320d7027a41bc2eecfff44c80d
+      internalID: 1476604264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_019
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0126605147c6117449bcc6543998f717
+      internalID: -1025758702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_020
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b347c783c169524c804c50fea7edd05
+      internalID: -462137397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_021
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715c9ec9e10a6ea4a97efabe8780f276
+      internalID: -392583623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_022
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd62c030787d72346a7a8b7f898e8615
+      internalID: 2044548709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_023
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f1888d3611de9640bcf9d7a9eed32b7
+      internalID: 934132572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_024
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94846d23284f90d4292ddabc8f9bb22b
+      internalID: 1832807209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_025
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07040ccc1c21a404da6ab3a073cc672c
+      internalID: -855693716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_026
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 1392
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 578bcf9d4abb6734fa64474c6b6a8b12
+      internalID: 1307873439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 106ec27c2c1eca2438630c47bbfddd86
+      internalID: -1909231252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_028
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8464fbd61eec6746be955755798f854
+      internalID: -309042473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_029
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98abe7a71aa7f7a4ba4f3fee71f5dcf9
+      internalID: -2109184466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_030
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e122b96ab647cb6408b28c3dd7117c96
+      internalID: -2076432685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_031
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cba98391e352864cbcce80364c24ca0
+      internalID: -187335127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_032
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d843aa1249e38743855bd1727823bd0
+      internalID: -1093935225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_033
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d706d1c283cd14a90cc169d0e6a78c
+      internalID: 265368457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_034
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c961757c43d044e4085e73e548c4a0a3
+      internalID: -64878964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_035
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 1160
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2702eea6aed63f44e8746476739ae37a
+      internalID: -1265263238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2535f76cd0beb59409f1b690b6e20b55
+      internalID: 1927545687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_037
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ffc7a6a56f4104c9dd3f7110cd15ec
+      internalID: -1156065336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_038
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdff16caeb1f9694da07fbb661ceb26e
+      internalID: 1948696231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_039
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558a9a6d175e78545a19b125690cfa8c
+      internalID: 981615879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_040
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abf6bd111dc88ec45a658a5f83916e6d
+      internalID: -1618157692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_041
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2438234a6a0f7734f8321ffe4c9c9fc6
+      internalID: 212699401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_042
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79ad86ffe19a334f806aeea4f41d860
+      internalID: 374040762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_043
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d6ace937aa5a6e449832f4cc1d0f5b7
+      internalID: 991250280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_044
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 928
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666efeae847347b4bbe2f42d0b32479b
+      internalID: -1945817550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3165e9161a4ed541a277884110b3c7c
+      internalID: 1054800527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_046
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbbfe74536e159a4a932469c09455dc2
+      internalID: 995268272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_047
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add6dcb4108855246bedd58825c13818
+      internalID: 407901636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_048
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0e4fc70dedc8b54ca5bd571b3639a13
+      internalID: 1418879034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_049
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9d5e3467c360844aff24112dda47e8
+      internalID: 1301023149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_050
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0635e265b3ec1484e921887a92401d95
+      internalID: -544840509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_051
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b253d7d21fc8cf34484af94a25aec45b
+      internalID: 754202330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_052
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ddcc6ad4d6ccfe48be003b16f16ce93
+      internalID: -1138088241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_053
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 696
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c2880d9fb1114144b46e9b02d4e7453
+      internalID: 1862464981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b124bbb9860920468897d4acd95ae66
+      internalID: -998369941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_055
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4ee10f3d1124ca49beb50026cd92e15
+      internalID: 1381795392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_056
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ce484f8712232409d05101fdcdf7f7
+      internalID: -1156702397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_057
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58f9b02e450c49408f9b41b7d5e7fe0
+      internalID: 393769368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_058
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff9abb96f080a404b8b56e178b6bd6aa
+      internalID: 1771076498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_059
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d0de2f646a2bc24483acd18e2eec35e
+      internalID: -158787081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_060
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44fe8605e5b57a5489a310256208ab61
+      internalID: -1088949414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_061
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5096f2dae7df0574aa92eb3531e00c7b
+      internalID: -629841461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_062
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 464
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ec85f29ebd578e48b5f86f652350df3
+      internalID: -1108620811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab9e31dacd6aaf14ba3565f8411324a6
+      internalID: 1521411327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_064
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc22eed31841c14fb80e7f5964b249c
+      internalID: 229819690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_065
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caae7274e6641e543872e1c8e624d271
+      internalID: -1139201969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_066
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c96d7ba6c2779c549a269120130554b2
+      internalID: 1474716088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_067
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d46805a244ab27449df837f6e9470b3
+      internalID: -1388838483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_068
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ca0dc3baa7c5e438d0a3449859a44b
+      internalID: -1322830166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_069
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e9a37a7cb202b6499c2c09923f6c6f1
+      internalID: 1747783366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_070
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb30260e3e8e1c34aace6e556a2b5cee
+      internalID: 2666880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_071
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 232
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c4564e80a061744db6f60bb3b31ea7d
+      internalID: 1343981885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c7113347e383a4b8baca7e6fbb5d01
+      internalID: 762819984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_073
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f4901e4a418e746a1758004905ad12
+      internalID: -2080109941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_074
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b67a7be37c4a1445a0468a267b47bf3
+      internalID: -1895525875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_075
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8523694fcf8cc44ae54c7d62a0be45
+      internalID: 1732255698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_076
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b62b13222f294d1418ceae6dd625474f
+      internalID: -147391283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_077
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97f67cacb6d77944b66694bd30ee795
+      internalID: 488339554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_078
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d0a145b50ae7943928dfff653bb3d1
+      internalID: -1375298842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_079
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f172cd82e20b15e47be05ffca253d519
+      internalID: -471102559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Meteor_080
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 0
+        width: 272
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa4dee087fbe174baec4d162c30991f
+      internalID: -768735180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7cb23311998d24b40935bfe08600b0d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Meteor_000: -865663516
+      Meteor_001: 9781982
+      Meteor_002: 1034346802
+      Meteor_003: 1825980802
+      Meteor_004: 1167133361
+      Meteor_005: -1725390851
+      Meteor_006: 1838198387
+      Meteor_007: 759197648
+      Meteor_008: -340725412
+      Meteor_009: -1018524197
+      Meteor_010: -1130454773
+      Meteor_011: -1342434764
+      Meteor_012: -958616640
+      Meteor_013: -1109235889
+      Meteor_014: 383739205
+      Meteor_015: 345934466
+      Meteor_016: -1423245269
+      Meteor_017: -363330200
+      Meteor_018: 1476604264
+      Meteor_019: -1025758702
+      Meteor_020: -462137397
+      Meteor_021: -392583623
+      Meteor_022: 2044548709
+      Meteor_023: 934132572
+      Meteor_024: 1832807209
+      Meteor_025: -855693716
+      Meteor_026: 1307873439
+      Meteor_027: -1909231252
+      Meteor_028: -309042473
+      Meteor_029: -2109184466
+      Meteor_030: -2076432685
+      Meteor_031: -187335127
+      Meteor_032: -1093935225
+      Meteor_033: 265368457
+      Meteor_034: -64878964
+      Meteor_035: -1265263238
+      Meteor_036: 1927545687
+      Meteor_037: -1156065336
+      Meteor_038: 1948696231
+      Meteor_039: 981615879
+      Meteor_040: -1618157692
+      Meteor_041: 212699401
+      Meteor_042: 374040762
+      Meteor_043: 991250280
+      Meteor_044: -1945817550
+      Meteor_045: 1054800527
+      Meteor_046: 995268272
+      Meteor_047: 407901636
+      Meteor_048: 1418879034
+      Meteor_049: 1301023149
+      Meteor_050: -544840509
+      Meteor_051: 754202330
+      Meteor_052: -1138088241
+      Meteor_053: 1862464981
+      Meteor_054: -998369941
+      Meteor_055: 1381795392
+      Meteor_056: -1156702397
+      Meteor_057: 393769368
+      Meteor_058: 1771076498
+      Meteor_059: -158787081
+      Meteor_060: -1088949414
+      Meteor_061: -629841461
+      Meteor_062: -1108620811
+      Meteor_063: 1521411327
+      Meteor_064: 229819690
+      Meteor_065: -1139201969
+      Meteor_066: 1474716088
+      Meteor_067: -1388838483
+      Meteor_068: -1322830166
+      Meteor_069: 1747783366
+      Meteor_070: 2666880
+      Meteor_071: 1343981885
+      Meteor_072: 762819984
+      Meteor_073: -2080109941
+      Meteor_074: -1895525875
+      Meteor_075: 1732255698
+      Meteor_076: -147391283
+      Meteor_077: 488339554
+      Meteor_078: -1375298842
+      Meteor_079: -471102559
+      Meteor_080: -768735180
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

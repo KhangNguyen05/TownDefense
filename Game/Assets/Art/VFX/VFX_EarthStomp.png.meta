@@ -1,0 +1,2032 @@
+fileFormatVersion: 2
+guid: 8c76819d7d3ea0b47b8a2c9e879b4b05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5190550648034948343
+    second: VFX_EarthStomp_0
+  - first:
+      213: 4491253251845663786
+    second: VFX_EarthStomp_1
+  - first:
+      213: -7393804785838828968
+    second: VFX_EarthStomp_2
+  - first:
+      213: -7377394665342325468
+    second: VFX_EarthStomp_3
+  - first:
+      213: -632004631132867389
+    second: VFX_EarthStomp_4
+  - first:
+      213: 4602418898322378544
+    second: VFX_EarthStomp_5
+  - first:
+      213: -5585379316631256599
+    second: VFX_EarthStomp_6
+  - first:
+      213: 4436579016247059889
+    second: VFX_EarthStomp_7
+  - first:
+      213: 4849926992799808518
+    second: VFX_EarthStomp_8
+  - first:
+      213: 4189411185448397924
+    second: VFX_EarthStomp_9
+  - first:
+      213: 1547067579204724634
+    second: VFX_EarthStomp_10
+  - first:
+      213: -6415015511009696329
+    second: VFX_EarthStomp_11
+  - first:
+      213: 5678565710341034812
+    second: VFX_EarthStomp_12
+  - first:
+      213: 2499257055660055568
+    second: VFX_EarthStomp_13
+  - first:
+      213: -7198344156920179196
+    second: VFX_EarthStomp_14
+  - first:
+      213: 4262991682983601591
+    second: VFX_EarthStomp_15
+  - first:
+      213: 1187137426641982286
+    second: VFX_EarthStomp_16
+  - first:
+      213: -6441883386627390451
+    second: VFX_EarthStomp_17
+  - first:
+      213: 5972605101612066131
+    second: VFX_EarthStomp_18
+  - first:
+      213: -8970704536019315623
+    second: VFX_EarthStomp_19
+  - first:
+      213: 7349419224492971774
+    second: VFX_EarthStomp_20
+  - first:
+      213: -8881522616777352920
+    second: VFX_EarthStomp_21
+  - first:
+      213: 3550222039641291414
+    second: VFX_EarthStomp_22
+  - first:
+      213: -9052750634324640444
+    second: VFX_EarthStomp_23
+  - first:
+      213: -3524844827975382252
+    second: VFX_EarthStomp_24
+  - first:
+      213: 4906514931527955881
+    second: VFX_EarthStomp_25
+  - first:
+      213: -9154374591859499666
+    second: VFX_EarthStomp_26
+  - first:
+      213: 4956548498241140843
+    second: VFX_EarthStomp_27
+  - first:
+      213: 4924231806300074240
+    second: VFX_EarthStomp_28
+  - first:
+      213: -3109753354109758539
+    second: VFX_EarthStomp_29
+  - first:
+      213: 7121832200380910030
+    second: VFX_EarthStomp_30
+  - first:
+      213: -5645591972052986659
+    second: VFX_EarthStomp_31
+  - first:
+      213: -7998671385470956580
+    second: VFX_EarthStomp_32
+  - first:
+      213: -262130150062750163
+    second: VFX_EarthStomp_33
+  - first:
+      213: 9119078601309927477
+    second: VFX_EarthStomp_34
+  - first:
+      213: 7229064906103071634
+    second: VFX_EarthStomp_35
+  - first:
+      213: 6406814046130663408
+    second: VFX_EarthStomp_36
+  - first:
+      213: -1252267501056897171
+    second: VFX_EarthStomp_37
+  - first:
+      213: 370389825162204892
+    second: VFX_EarthStomp_38
+  - first:
+      213: -1357156843050090328
+    second: VFX_EarthStomp_39
+  - first:
+      213: 184576952566134499
+    second: VFX_EarthStomp_40
+  - first:
+      213: 7507446770869723079
+    second: VFX_EarthStomp_41
+  - first:
+      213: -2353415735134713976
+    second: VFX_EarthStomp_42
+  - first:
+      213: -5480221725898525331
+    second: VFX_EarthStomp_43
+  - first:
+      213: -1215012026768677772
+    second: VFX_EarthStomp_44
+  - first:
+      213: -335537947358421469
+    second: VFX_EarthStomp_45
+  - first:
+      213: -8386933121122346689
+    second: VFX_EarthStomp_46
+  - first:
+      213: 9078894919287451883
+    second: VFX_EarthStomp_47
+  - first:
+      213: -3937242463155060987
+    second: VFX_EarthStomp_48
+  - first:
+      213: -3352757756342354677
+    second: VFX_EarthStomp_49
+  - first:
+      213: 1395998146619365500
+    second: VFX_EarthStomp_50
+  - first:
+      213: -7993798798914901753
+    second: VFX_EarthStomp_51
+  - first:
+      213: -5270140123477986512
+    second: VFX_EarthStomp_52
+  - first:
+      213: 3356382934804017216
+    second: VFX_EarthStomp_53
+  - first:
+      213: 1473394633020847812
+    second: VFX_EarthStomp_54
+  - first:
+      213: -4088905926172306992
+    second: VFX_EarthStomp_55
+  - first:
+      213: 2792867981746249314
+    second: VFX_EarthStomp_56
+  - first:
+      213: -520317746316703808
+    second: VFX_EarthStomp_57
+  - first:
+      213: -598035506888541878
+    second: VFX_EarthStomp_58
+  - first:
+      213: 7947217737562655710
+    second: VFX_EarthStomp_59
+  - first:
+      213: -524094740488056503
+    second: VFX_EarthStomp_60
+  - first:
+      213: 3371885217903456058
+    second: VFX_EarthStomp_61
+  - first:
+      213: -3986651252220906735
+    second: VFX_EarthStomp_62
+  - first:
+      213: -8881921083238524084
+    second: VFX_EarthStomp_63
+  - first:
+      213: 4796644271697824424
+    second: VFX_EarthStomp_64
+  - first:
+      213: -8636491901811584654
+    second: VFX_EarthStomp_65
+  - first:
+      213: 4654213165652762713
+    second: VFX_EarthStomp_66
+  - first:
+      213: 9105161416590446920
+    second: VFX_EarthStomp_67
+  - first:
+      213: -4905878233213750436
+    second: VFX_EarthStomp_68
+  - first:
+      213: -3644096467995701859
+    second: VFX_EarthStomp_69
+  - first:
+      213: 5466801704623556818
+    second: VFX_EarthStomp_70
+  - first:
+      213: 5750820098696952915
+    second: VFX_EarthStomp_71
+  - first:
+      213: 3642384983025285066
+    second: VFX_EarthStomp_72
+  - first:
+      213: -8136762445791967296
+    second: VFX_EarthStomp_73
+  - first:
+      213: 4336629803175991912
+    second: VFX_EarthStomp_74
+  - first:
+      213: -4732822625731877058
+    second: VFX_EarthStomp_75
+  - first:
+      213: 274912200571543584
+    second: VFX_EarthStomp_76
+  - first:
+      213: 168029200905175261
+    second: VFX_EarthStomp_77
+  - first:
+      213: 2157827314076786603
+    second: VFX_EarthStomp_78
+  - first:
+      213: 2112694996786772356
+    second: VFX_EarthStomp_79
+  - first:
+      213: -297906536475730119
+    second: VFX_EarthStomp_80
+  - first:
+      213: -8803749580075239968
+    second: VFX_EarthStomp_81
+  - first:
+      213: 7876018802916827502
+    second: VFX_EarthStomp_82
+  - first:
+      213: -3104214474169413539
+    second: VFX_EarthStomp_83
+  - first:
+      213: 2568515777055171580
+    second: VFX_EarthStomp_84
+  - first:
+      213: -8092264868104104331
+    second: VFX_EarthStomp_85
+  - first:
+      213: -8080570195818189190
+    second: VFX_EarthStomp_86
+  - first:
+      213: -8254345712958045915
+    second: VFX_EarthStomp_87
+  - first:
+      213: -3280339041275195695
+    second: VFX_EarthStomp_88
+  - first:
+      213: -1789436223051173044
+    second: VFX_EarthStomp_89
+  - first:
+      213: 5155646361960333442
+    second: VFX_EarthStomp_90
+  - first:
+      213: -6892700848198325263
+    second: VFX_EarthStomp_91
+  - first:
+      213: -8188441243903672895
+    second: VFX_EarthStomp_92
+  - first:
+      213: -1873515591255959734
+    second: VFX_EarthStomp_93
+  - first:
+      213: 3775787485534317366
+    second: VFX_EarthStomp_94
+  - first:
+      213: -1934503894325693112
+    second: VFX_EarthStomp_95
+  - first:
+      213: -5412803005709367441
+    second: VFX_EarthStomp_96
+  - first:
+      213: -8895710701966441739
+    second: VFX_EarthStomp_97
+  - first:
+      213: -2448780805655954782
+    second: VFX_EarthStomp_98
+  - first:
+      213: -3333764770916454798
+    second: VFX_EarthStomp_99
+  - first:
+      213: 3081869200722429260
+    second: VFX_EarthStomp_100
+  - first:
+      213: 8985514364161033945
+    second: VFX_EarthStomp_101
+  - first:
+      213: 7458897055415980903
+    second: VFX_EarthStomp_102
+  - first:
+      213: -7227888209015000030
+    second: VFX_EarthStomp_103
+  - first:
+      213: -338719716164621946
+    second: VFX_EarthStomp_104
+  - first:
+      213: 445475428615117232
+    second: VFX_EarthStomp_105
+  - first:
+      213: 5846223556094653246
+    second: VFX_EarthStomp_106
+  - first:
+      213: -7377839760312887398
+    second: VFX_EarthStomp_107
+  - first:
+      213: -1343201743309661087
+    second: VFX_EarthStomp_108
+  - first:
+      213: -5163723823542548619
+    second: VFX_EarthStomp_109
+  - first:
+      213: -2019670946215212389
+    second: VFX_EarthStomp_110
+  - first:
+      213: 4578502193396324091
+    second: VFX_EarthStomp_111
+  - first:
+      213: 9052748806640104160
+    second: VFX_EarthStomp_112
+  - first:
+      213: 6482929863947241789
+    second: VFX_EarthStomp_113
+  - first:
+      213: -639922760653275290
+    second: VFX_EarthStomp_114
+  - first:
+      213: -5874332673547975442
+    second: VFX_EarthStomp_115
+  - first:
+      213: 1989805774457450252
+    second: VFX_EarthStomp_116
+  - first:
+      213: -8577235865226369082
+    second: VFX_EarthStomp_117
+  - first:
+      213: -7537340280906970733
+    second: VFX_EarthStomp_118
+  - first:
+      213: 881523740657532069
+    second: VFX_EarthStomp_119
+  - first:
+      213: 1117439121427273786
+    second: VFX_EarthStomp_120
+  - first:
+      213: 4023455602630909692
+    second: VFX_EarthStomp_121
+  - first:
+      213: -4367399379220310058
+    second: VFX_EarthStomp_122
+  - first:
+      213: -5294696646504131523
+    second: VFX_EarthStomp_123
+  - first:
+      213: 1685562154352339061
+    second: VFX_EarthStomp_124
+  - first:
+      213: -594101795191802072
+    second: VFX_EarthStomp_125
+  - first:
+      213: -2933670076837067764
+    second: VFX_EarthStomp_126
+  - first:
+      213: 4665448122539708489
+    second: VFX_EarthStomp_127
+  - first:
+      213: 7149118973890335870
+    second: VFX_EarthStomp_128
+  - first:
+      213: 6402034781322121500
+    second: VFX_EarthStomp_129
+  - first:
+      213: -7085486384335490570
+    second: VFX_EarthStomp_130
+  - first:
+      213: 6913563635701333796
+    second: VFX_EarthStomp_131
+  - first:
+      213: 911444486540093311
+    second: VFX_EarthStomp_132
+  - first:
+      213: 6792800722823047531
+    second: VFX_EarthStomp_133
+  - first:
+      213: -54922058930811664
+    second: VFX_EarthStomp_134
+  - first:
+      213: -5893755684351222265
+    second: VFX_EarthStomp_135
+  - first:
+      213: -5821372783915724054
+    second: VFX_EarthStomp_136
+  - first:
+      213: -2176766893901232573
+    second: VFX_EarthStomp_137
+  - first:
+      213: -3097803420252462349
+    second: VFX_EarthStomp_138
+  - first:
+      213: 5910966077113307845
+    second: VFX_EarthStomp_139
+  - first:
+      213: 7812346689408056791
+    second: VFX_EarthStomp_140
+  - first:
+      213: -3020150691727860730
+    second: VFX_EarthStomp_141
+  - first:
+      213: 1011636190456397462
+    second: VFX_EarthStomp_142
+  - first:
+      213: 685552522855173685
+    second: VFX_EarthStomp_143
+  - first:
+      213: -6764444462239494276
+    second: VFX_EarthStomp_144
+  - first:
+      213: -4452067893599097951
+    second: VFX_EarthStomp_145
+  - first:
+      213: 847642403459135033
+    second: VFX_EarthStomp_146
+  - first:
+      213: 948453029757848104
+    second: VFX_EarthStomp_147
+  - first:
+      213: 3149462588433479777
+    second: VFX_EarthStomp_148
+  - first:
+      213: 4806747349430921199
+    second: VFX_EarthStomp_149
+  - first:
+      213: -9066379178536520321
+    second: VFX_EarthStomp_150
+  - first:
+      213: 5669205243948284150
+    second: VFX_EarthStomp_151
+  - first:
+      213: 3056338095424143870
+    second: VFX_EarthStomp_152
+  - first:
+      213: -7326188171576738047
+    second: VFX_EarthStomp_153
+  - first:
+      213: -1619252712512894185
+    second: VFX_EarthStomp_154
+  - first:
+      213: -2623949944240207861
+    second: VFX_EarthStomp_155
+  - first:
+      213: 6553681850037404473
+    second: VFX_EarthStomp_156
+  - first:
+      213: -5569364026942544434
+    second: VFX_EarthStomp_157
+  - first:
+      213: -230853182483309629
+    second: VFX_EarthStomp_158
+  - first:
+      213: -1619764661064007231
+    second: VFX_EarthStomp_159
+  - first:
+      213: -6032449929956256746
+    second: VFX_EarthStomp_160
+  - first:
+      213: 7979221006429339047
+    second: VFX_EarthStomp_161
+  - first:
+      213: 5460579045197694816
+    second: VFX_EarthStomp_162
+  - first:
+      213: -4217568811653072996
+    second: VFX_EarthStomp_163
+  - first:
+      213: 6040243970041545189
+    second: VFX_EarthStomp_164
+  - first:
+      213: -1662041166796616366
+    second: VFX_EarthStomp_165
+  - first:
+      213: 928129184082148080
+    second: VFX_EarthStomp_166
+  - first:
+      213: 4963317053500073330
+    second: VFX_EarthStomp_167
+  - first:
+      213: 6372680621328543661
+    second: VFX_EarthStomp_168
+  - first:
+      213: 5455191488395593670
+    second: VFX_EarthStomp_169
+  - first:
+      213: -460449676387712340
+    second: VFX_EarthStomp_170
+  - first:
+      213: 1036801437629493064
+    second: VFX_EarthStomp_171
+  - first:
+      213: 6992225986365959846
+    second: VFX_EarthStomp_172
+  - first:
+      213: -6827939201077198017
+    second: VFX_EarthStomp_173
+  - first:
+      213: -6308700440311546233
+    second: VFX_EarthStomp_174
+  - first:
+      213: -3558783955767865511
+    second: VFX_EarthStomp_175
+  - first:
+      213: -7587947072946936799
+    second: VFX_EarthStomp_176
+  - first:
+      213: 4092284191738256736
+    second: VFX_EarthStomp_177
+  - first:
+      213: -6023279164865554481
+    second: VFX_EarthStomp_178
+  - first:
+      213: 626432053387298719
+    second: VFX_EarthStomp_179
+  - first:
+      213: 8432357084372134015
+    second: VFX_EarthStomp_180
+  - first:
+      213: -255400810171954225
+    second: VFX_EarthStomp_181
+  - first:
+      213: -7971973675974405845
+    second: VFX_EarthStomp_182
+  - first:
+      213: 8171541851947536391
+    second: VFX_EarthStomp_183
+  - first:
+      213: 1926409318947139949
+    second: VFX_EarthStomp_184
+  - first:
+      213: -4306420305723845097
+    second: VFX_EarthStomp_185
+  - first:
+      213: 6953433722798532842
+    second: VFX_EarthStomp_186
+  - first:
+      213: -5555050446258991121
+    second: VFX_EarthStomp_187
+  - first:
+      213: 8816406845215868059
+    second: VFX_EarthStomp_188
+  - first:
+      213: -4682057294440029605
+    second: VFX_EarthStomp_189
+  - first:
+      213: 1651833541840116203
+    second: VFX_EarthStomp_190
+  - first:
+      213: -1234208454946844232
+    second: VFX_EarthStomp_191
+  - first:
+      213: 5884259655025627150
+    second: VFX_EarthStomp_192
+  - first:
+      213: 8858400818622977865
+    second: VFX_EarthStomp_193
+  - first:
+      213: -9170085650677751127
+    second: VFX_EarthStomp_194
+  - first:
+      213: -8283176109534720391
+    second: VFX_EarthStomp_195
+  - first:
+      213: -1443486241248450270
+    second: VFX_EarthStomp_196
+  - first:
+      213: 7754014582505338996
+    second: VFX_EarthStomp_197
+  - first:
+      213: 7371448810453814258
+    second: VFX_EarthStomp_198
+  - first:
+      213: 5955236512546030488
+    second: VFX_EarthStomp_199
+  - first:
+      213: 7499533414606660881
+    second: VFX_EarthStomp_200
+  - first:
+      213: -2099178123118375055
+    second: VFX_EarthStomp_201
+  - first:
+      213: 6726844583979630468
+    second: VFX_EarthStomp_202
+  - first:
+      213: 429339384401280002
+    second: VFX_EarthStomp_203
+  - first:
+      213: -6768021555212746546
+    second: VFX_EarthStomp_204
+  - first:
+      213: -1070658247904809466
+    second: VFX_EarthStomp_205
+  - first:
+      213: -6021155172976242971
+    second: VFX_EarthStomp_206
+  - first:
+      213: -7205935472891757600
+    second: VFX_EarthStomp_207
+  - first:
+      213: -380151639761509746
+    second: VFX_EarthStomp_208
+  - first:
+      213: -2314021652346831824
+    second: VFX_EarthStomp_209
+  - first:
+      213: 7467045682967975136
+    second: VFX_EarthStomp_210
+  - first:
+      213: -174919644786306422
+    second: VFX_EarthStomp_211
+  - first:
+      213: 1016085015839975937
+    second: VFX_EarthStomp_212
+  - first:
+      213: -5353014862321727358
+    second: VFX_EarthStomp_213
+  - first:
+      213: -4733813636487532520
+    second: VFX_EarthStomp_214
+  - first:
+      213: 8069019810756693913
+    second: VFX_EarthStomp_215
+  - first:
+      213: 6267408974793886907
+    second: VFX_EarthStomp_216
+  - first:
+      213: 931823847536148430
+    second: VFX_EarthStomp_217
+  - first:
+      213: -5528899623299903477
+    second: VFX_EarthStomp_218
+  - first:
+      213: -8142157144286895029
+    second: VFX_EarthStomp_219
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EarthStomp_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1136
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27bbbb4df1aa973469f1f1a74baa0d5e
+      internalID: -356874209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_001
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1136
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24c0b0023c917cd49ac30ada543a5d80
+      internalID: -1865521008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_002
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1136
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29212b922376634b958256922334b5a
+      internalID: -1850133789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_003
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1136
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0daab19958c2e6d4eb53de1512d3281a
+      internalID: 2065666733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_004
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1136
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01b76408de4085c4e8a2b6daff0772e2
+      internalID: -774826369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_005
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 1136
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15424c1c3609c4f4fb8097b6cb9adba1
+      internalID: -942145086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 994
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ddad432fe50cf4694cdd643c4e3e27
+      internalID: -1920933049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_007
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 994
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85cd29bdb5b2adf499394f49730fd62d
+      internalID: 1248962007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_008
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 994
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535f76eef4c1c654582c0af265a99679
+      internalID: 1370629241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_009
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 994
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ef5c86a8ff13a44881be58e13a8312
+      internalID: 1515938877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_010
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 994
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2416bc32fd3270647b65e780d4582f05
+      internalID: 1924164184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_011
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 994
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4dcd04989f58244aae3ba8098cb1afe
+      internalID: 772937541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 852
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a450f7333aa10b4285912bef1e80b02
+      internalID: -152826853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_013
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 852
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b2e916706ac33146abec1c07e2a497b
+      internalID: 548533277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_014
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 852
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b532b9eb297d7d649baf089609a48f0e
+      internalID: -2047247621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_015
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 852
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 807386c67ec238d41984f5319bb7b065
+      internalID: -1026081576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_016
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 852
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c0c366f1047f44bafd13a6c22d1366
+      internalID: 1629676755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_017
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 852
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1528ed1204955134eab4179dfc52731e
+      internalID: 1823977526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 710
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd762f8fad3dc3a4d8debeb74b2df531
+      internalID: 306044144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_019
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 710
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef07e7bfa58c744d89ec0067e44dbd6
+      internalID: 1836913790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_020
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 710
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bba6a06e3c5afc4591100e3a032daa1
+      internalID: -618700221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_021
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 710
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 435cd6e797d324449b90b8d3d38bbf55
+      internalID: 999332372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_022
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 710
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0fb10384365e3b4b80f9117b8c5c7fd
+      internalID: -966336365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_023
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 710
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88aa9bd122e49854cb58162b9d35ceac
+      internalID: -1020615505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 568
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a58ee55e2e759459798d7870cf67e4
+      internalID: -2134146998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_025
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 568
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ab9d76fe2c2214a9492155a45c967c
+      internalID: 587672562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_026
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 568
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 614d35bab8331fb4cbf69c4df7ee2954
+      internalID: 141062043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_027
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 568
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f57b09b824dde40a140b3a9a8b655d
+      internalID: 443462257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_028
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 568
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53152844c43e0e48839f04deb954a0f
+      internalID: -197561887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_029
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 568
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcc37c8af259499429c61f5ec41adf56
+      internalID: 492467536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 426
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d55187e37b2f1541a4b8299754b4675
+      internalID: -522428799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_031
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 426
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04976b61bd46da649a619649f31d0034
+      internalID: 53070848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_032
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 426
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95303064f74922b4e958e7d44a30d1ef
+      internalID: 1038270301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_033
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 426
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c1bf32c08a7c344488e6d386db47af8
+      internalID: -710374004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_034
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 426
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b6cbdfbcb16f24da052b70c15d9611
+      internalID: -1807488477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_035
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 426
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aebb632af88de2149b3b02868923d427
+      internalID: 662623550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 284
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f302ebae6a1bd6741a86ba8c11bb732c
+      internalID: -1301068030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_037
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 284
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527d6177fd8a413429656897f4251d48
+      internalID: -1520095989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_038
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 284
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9780a1e3837f7046bfc30d333e563d4
+      internalID: -1109223917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_039
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 284
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f58e4c7f0993a92448d7a515df3cd172
+      internalID: -23487313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_040
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 284
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5e4f3d43b218644689c21c320fd7cd8
+      internalID: 920371606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_041
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 284
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54afe98a9bbf64046950791a3a64fdba
+      internalID: 1391404555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d30f7b275d0e184e96c53ffcc62e98f
+      internalID: 1754790753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_043
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 142
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e182674ad94b84a44980d67e2616c5bc
+      internalID: 1276661403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_044
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 142
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65c67563ad526ff4a8067a3264e6dd64
+      internalID: -220012498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_045
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 142
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f00e5886149f64ca2d668254e11ce3
+      internalID: -124010307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_046
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 142
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba90b5bbdf7aed444a70c45850317845
+      internalID: 2022288325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_047
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 142
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86c00261f100bfa46af70df483bcf42e
+      internalID: -1244744908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa51b9a83646676449bad4ebce13c2e5
+      internalID: -1829198024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_049
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 0
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c11b79de6b93e846b0e289db7cbc372
+      internalID: 1688720897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_050
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 0
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7df5fb19b29c04fbd078fa94c6c07e
+      internalID: 820239068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_051
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 0
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8847b9643d4fea498d816b4b56c94e6
+      internalID: -1953032054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_052
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 0
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b27a13fd5a6de46bfb1f97ef31b03d
+      internalID: 2051289368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EarthStomp_053
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 0
+        width: 290
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 029496251d5a9a2438d931f1eb8d851c
+      internalID: -1349000681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 530b37479b24e8942af6928b4fd9780d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EarthStomp_000: -356874209
+      EarthStomp_001: -1865521008
+      EarthStomp_002: -1850133789
+      EarthStomp_003: 2065666733
+      EarthStomp_004: -774826369
+      EarthStomp_005: -942145086
+      EarthStomp_006: -1920933049
+      EarthStomp_007: 1248962007
+      EarthStomp_008: 1370629241
+      EarthStomp_009: 1515938877
+      EarthStomp_010: 1924164184
+      EarthStomp_011: 772937541
+      EarthStomp_012: -152826853
+      EarthStomp_013: 548533277
+      EarthStomp_014: -2047247621
+      EarthStomp_015: -1026081576
+      EarthStomp_016: 1629676755
+      EarthStomp_017: 1823977526
+      EarthStomp_018: 306044144
+      EarthStomp_019: 1836913790
+      EarthStomp_020: -618700221
+      EarthStomp_021: 999332372
+      EarthStomp_022: -966336365
+      EarthStomp_023: -1020615505
+      EarthStomp_024: -2134146998
+      EarthStomp_025: 587672562
+      EarthStomp_026: 141062043
+      EarthStomp_027: 443462257
+      EarthStomp_028: -197561887
+      EarthStomp_029: 492467536
+      EarthStomp_030: -522428799
+      EarthStomp_031: 53070848
+      EarthStomp_032: 1038270301
+      EarthStomp_033: -710374004
+      EarthStomp_034: -1807488477
+      EarthStomp_035: 662623550
+      EarthStomp_036: -1301068030
+      EarthStomp_037: -1520095989
+      EarthStomp_038: -1109223917
+      EarthStomp_039: -23487313
+      EarthStomp_040: 920371606
+      EarthStomp_041: 1391404555
+      EarthStomp_042: 1754790753
+      EarthStomp_043: 1276661403
+      EarthStomp_044: -220012498
+      EarthStomp_045: -124010307
+      EarthStomp_046: 2022288325
+      EarthStomp_047: -1244744908
+      EarthStomp_048: -1829198024
+      EarthStomp_049: 1688720897
+      EarthStomp_050: 820239068
+      EarthStomp_051: -1953032054
+      EarthStomp_052: 2051289368
+      EarthStomp_053: -1349000681
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+# Only the Unity project, backend, ML and docs are versioned.
+/Builds/
+/Downloads/
+/RawAssets/
+/Pipoya RPG Tileset 32x32/
+/*.zip
+Game/[Ll]ibrary/
+Game/[Tt]emp/
+Game/[Oo]bj/
+Game/[Bb]uild/
+Game/[Bb]uilds/
+Game/[Ll]ogs/
+Game/[Uu]ser[Ss]ettings/
+Game/*.csproj
+Game/*.sln
+Game/.vs/
+*.apk
+*.aab
+backend/node_modules/
+backend/.env
+__pycache__/
+Game/.utmp/

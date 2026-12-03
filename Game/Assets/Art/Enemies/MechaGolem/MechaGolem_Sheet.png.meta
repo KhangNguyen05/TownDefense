@@ -1,0 +1,3022 @@
+fileFormatVersion: 2
+guid: 1291334855472b94a855d6873f7fb080
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5801180595044949964
+    second: MechaGolem_Sheet_0
+  - first:
+      213: -8094071003089573208
+    second: MechaGolem_Sheet_1
+  - first:
+      213: 7799545298566995769
+    second: MechaGolem_Sheet_2
+  - first:
+      213: -4263502001891131670
+    second: MechaGolem_Sheet_3
+  - first:
+      213: -1404088176920813400
+    second: MechaGolem_Sheet_4
+  - first:
+      213: 5305622634821927265
+    second: MechaGolem_Sheet_5
+  - first:
+      213: 5786733880778739844
+    second: MechaGolem_Sheet_6
+  - first:
+      213: 6684566040517097062
+    second: MechaGolem_Sheet_7
+  - first:
+      213: -8765732824586461045
+    second: MechaGolem_Sheet_8
+  - first:
+      213: 7074435166209743801
+    second: MechaGolem_Sheet_9
+  - first:
+      213: 8807876240468439771
+    second: MechaGolem_Sheet_10
+  - first:
+      213: 8888616220663235323
+    second: MechaGolem_Sheet_11
+  - first:
+      213: 7660913579939669174
+    second: MechaGolem_Sheet_12
+  - first:
+      213: -5286999866668058944
+    second: MechaGolem_Sheet_13
+  - first:
+      213: 8325715042507681081
+    second: MechaGolem_Sheet_14
+  - first:
+      213: -788166438386201397
+    second: MechaGolem_Sheet_15
+  - first:
+      213: -7199281628255636386
+    second: MechaGolem_Sheet_16
+  - first:
+      213: 5316535863380368548
+    second: MechaGolem_Sheet_17
+  - first:
+      213: -1763471127066669544
+    second: MechaGolem_Sheet_18
+  - first:
+      213: -1681716417230079436
+    second: MechaGolem_Sheet_19
+  - first:
+      213: 844489700566797204
+    second: MechaGolem_Sheet_20
+  - first:
+      213: -5878545050552611327
+    second: MechaGolem_Sheet_21
+  - first:
+      213: 8155113726685727633
+    second: MechaGolem_Sheet_22
+  - first:
+      213: 2758108192995228099
+    second: MechaGolem_Sheet_23
+  - first:
+      213: -4651298926526894884
+    second: MechaGolem_Sheet_24
+  - first:
+      213: 2987768200153233923
+    second: MechaGolem_Sheet_25
+  - first:
+      213: -7204258286868325275
+    second: MechaGolem_Sheet_26
+  - first:
+      213: -7904855326992312658
+    second: MechaGolem_Sheet_27
+  - first:
+      213: -2995946331134232782
+    second: MechaGolem_Sheet_28
+  - first:
+      213: 621281276931588447
+    second: MechaGolem_Sheet_29
+  - first:
+      213: -5000384067406886024
+    second: MechaGolem_Sheet_30
+  - first:
+      213: 9084805339585378525
+    second: MechaGolem_Sheet_31
+  - first:
+      213: 4250209453215202575
+    second: MechaGolem_Sheet_32
+  - first:
+      213: 1808874565730675130
+    second: MechaGolem_Sheet_33
+  - first:
+      213: 3013591807933145352
+    second: MechaGolem_Sheet_34
+  - first:
+      213: 7627917394155861795
+    second: MechaGolem_Sheet_35
+  - first:
+      213: 3133693138251474296
+    second: MechaGolem_Sheet_36
+  - first:
+      213: 8298565313600826267
+    second: MechaGolem_Sheet_37
+  - first:
+      213: -6900310864983570800
+    second: MechaGolem_Sheet_38
+  - first:
+      213: -7060342845958450844
+    second: MechaGolem_Sheet_39
+  - first:
+      213: -6598669155434418502
+    second: MechaGolem_Sheet_40
+  - first:
+      213: -514496420434933061
+    second: MechaGolem_Sheet_41
+  - first:
+      213: 4271176298923658582
+    second: MechaGolem_Sheet_42
+  - first:
+      213: 1326425537780308561
+    second: MechaGolem_Sheet_43
+  - first:
+      213: 7013818927887589690
+    second: MechaGolem_Sheet_44
+  - first:
+      213: 5277312236939326736
+    second: MechaGolem_Sheet_45
+  - first:
+      213: 5209966738157842756
+    second: MechaGolem_Sheet_46
+  - first:
+      213: -8814554444736562583
+    second: MechaGolem_Sheet_47
+  - first:
+      213: -7988582250374535429
+    second: MechaGolem_Sheet_48
+  - first:
+      213: -6451470896097451448
+    second: MechaGolem_Sheet_49
+  - first:
+      213: 254658497051552620
+    second: MechaGolem_Sheet_50
+  - first:
+      213: -8241646467959307533
+    second: MechaGolem_Sheet_51
+  - first:
+      213: 1446489879940456786
+    second: MechaGolem_Sheet_52
+  - first:
+      213: -1375884902562726857
+    second: MechaGolem_Sheet_53
+  - first:
+      213: 2204500841785196251
+    second: MechaGolem_Sheet_54
+  - first:
+      213: 3761078264207424545
+    second: MechaGolem_Sheet_55
+  - first:
+      213: 3357778599940702042
+    second: MechaGolem_Sheet_56
+  - first:
+      213: 9185350413670416630
+    second: MechaGolem_Sheet_57
+  - first:
+      213: -6456209827494993107
+    second: MechaGolem_Sheet_58
+  - first:
+      213: -927320833417300308
+    second: MechaGolem_Sheet_59
+  - first:
+      213: -7850835619952186487
+    second: MechaGolem_Sheet_60
+  - first:
+      213: -3440359236042703465
+    second: MechaGolem_Sheet_61
+  - first:
+      213: 3461053848234333300
+    second: MechaGolem_Sheet_62
+  - first:
+      213: -3353022328573821670
+    second: MechaGolem_Sheet_63
+  - first:
+      213: 6810221995540230783
+    second: MechaGolem_Sheet_64
+  - first:
+      213: -2125368345577321488
+    second: MechaGolem_Sheet_65
+  - first:
+      213: -6654375407196299950
+    second: MechaGolem_Sheet_66
+  - first:
+      213: 6631538302209941128
+    second: MechaGolem_Sheet_67
+  - first:
+      213: -142046107133669212
+    second: MechaGolem_Sheet_68
+  - first:
+      213: 5942579498465864067
+    second: MechaGolem_Sheet_69
+  - first:
+      213: -2645272405843019270
+    second: MechaGolem_Sheet_70
+  - first:
+      213: 8740171754544391100
+    second: MechaGolem_Sheet_71
+  - first:
+      213: -1241580868147453296
+    second: MechaGolem_Sheet_72
+  - first:
+      213: -2788971572643064044
+    second: MechaGolem_000
+  - first:
+      213: 3702582414297395508
+    second: MechaGolem_001
+  - first:
+      213: 6206767101026684215
+    second: MechaGolem_002
+  - first:
+      213: -1255099339794723242
+    second: MechaGolem_003
+  - first:
+      213: 6360311188012323626
+    second: MechaGolem_004
+  - first:
+      213: -8455984170682758620
+    second: MechaGolem_005
+  - first:
+      213: 4937715306819213586
+    second: MechaGolem_006
+  - first:
+      213: -300107505619415389
+    second: MechaGolem_007
+  - first:
+      213: 2232525682718404492
+    second: MechaGolem_008
+  - first:
+      213: -8655071446954910024
+    second: MechaGolem_009
+  - first:
+      213: -2552161056044594797
+    second: MechaGolem_010
+  - first:
+      213: -8661955507416858093
+    second: MechaGolem_011
+  - first:
+      213: -7828811065624701167
+    second: MechaGolem_012
+  - first:
+      213: 7750128131930776457
+    second: MechaGolem_013
+  - first:
+      213: 4837103525558790359
+    second: MechaGolem_014
+  - first:
+      213: -5171485722641474894
+    second: MechaGolem_015
+  - first:
+      213: 4250965403285797365
+    second: MechaGolem_016
+  - first:
+      213: 4741199727050462179
+    second: MechaGolem_017
+  - first:
+      213: -6957194169108377585
+    second: MechaGolem_018
+  - first:
+      213: 30410048142430716
+    second: MechaGolem_019
+  - first:
+      213: 4133128831818904832
+    second: MechaGolem_020
+  - first:
+      213: 6815129006464059669
+    second: MechaGolem_021
+  - first:
+      213: -227577409279845579
+    second: MechaGolem_022
+  - first:
+      213: -1892997902867439170
+    second: MechaGolem_023
+  - first:
+      213: 1771554601213145999
+    second: MechaGolem_024
+  - first:
+      213: -7864517120312704509
+    second: MechaGolem_025
+  - first:
+      213: -1258675421095357452
+    second: MechaGolem_026
+  - first:
+      213: 6794347967480013815
+    second: MechaGolem_027
+  - first:
+      213: -7700588114220043101
+    second: MechaGolem_028
+  - first:
+      213: -4745463813317185205
+    second: MechaGolem_029
+  - first:
+      213: 284905955879664777
+    second: MechaGolem_030
+  - first:
+      213: 9150322170269753769
+    second: MechaGolem_031
+  - first:
+      213: 3385354483620735495
+    second: MechaGolem_032
+  - first:
+      213: 588307958246877668
+    second: MechaGolem_033
+  - first:
+      213: -8097350077864551760
+    second: MechaGolem_034
+  - first:
+      213: 6165961245934075375
+    second: MechaGolem_035
+  - first:
+      213: -7120889687478764349
+    second: MechaGolem_036
+  - first:
+      213: -3373351278120850918
+    second: MechaGolem_037
+  - first:
+      213: 849940225667528919
+    second: MechaGolem_038
+  - first:
+      213: -1800204892460647224
+    second: MechaGolem_039
+  - first:
+      213: -6286083817176599427
+    second: MechaGolem_040
+  - first:
+      213: 3335499804299832263
+    second: MechaGolem_041
+  - first:
+      213: 547248962669739951
+    second: MechaGolem_042
+  - first:
+      213: 5017058046466317792
+    second: MechaGolem_043
+  - first:
+      213: -321996985490545667
+    second: MechaGolem_044
+  - first:
+      213: 3909955668335642437
+    second: MechaGolem_045
+  - first:
+      213: -4659717054051684245
+    second: MechaGolem_046
+  - first:
+      213: 5724469993820595837
+    second: MechaGolem_047
+  - first:
+      213: -7729218794648413405
+    second: MechaGolem_048
+  - first:
+      213: -3780335195886457568
+    second: MechaGolem_049
+  - first:
+      213: 4600784056743152256
+    second: MechaGolem_050
+  - first:
+      213: -3365569366631773355
+    second: MechaGolem_051
+  - first:
+      213: -3433761579462503649
+    second: MechaGolem_052
+  - first:
+      213: 1771372956138105489
+    second: MechaGolem_053
+  - first:
+      213: -1566479577202007137
+    second: MechaGolem_054
+  - first:
+      213: 7126261771901241539
+    second: MechaGolem_055
+  - first:
+      213: 3352136830120390016
+    second: MechaGolem_056
+  - first:
+      213: -3881687983327031392
+    second: MechaGolem_057
+  - first:
+      213: -5850774294486089000
+    second: MechaGolem_058
+  - first:
+      213: 6240830671169784814
+    second: MechaGolem_059
+  - first:
+      213: 8816497818825793652
+    second: MechaGolem_060
+  - first:
+      213: 1030123123338198077
+    second: MechaGolem_061
+  - first:
+      213: -2970903639302083958
+    second: MechaGolem_062
+  - first:
+      213: 4750613691434343550
+    second: MechaGolem_063
+  - first:
+      213: -4053741813338937519
+    second: MechaGolem_064
+  - first:
+      213: -4420420972160971359
+    second: MechaGolem_065
+  - first:
+      213: 6021596695796627022
+    second: MechaGolem_066
+  - first:
+      213: 1638139356617762379
+    second: MechaGolem_067
+  - first:
+      213: -1966400592047857703
+    second: MechaGolem_068
+  - first:
+      213: 1349101486963828246
+    second: MechaGolem_069
+  - first:
+      213: 8368330589856927113
+    second: MechaGolem_070
+  - first:
+      213: 1541666861767051944
+    second: MechaGolem_071
+  - first:
+      213: -544356492500019849
+    second: MechaGolem_072
+  - first:
+      213: 3631242154471804101
+    second: MechaGolem_073
+  - first:
+      213: 7926386395470067428
+    second: MechaGolem_074
+  - first:
+      213: 5022501741494026522
+    second: MechaGolem_075
+  - first:
+      213: -5701008006560550443
+    second: MechaGolem_076
+  - first:
+      213: 8284785933304370591
+    second: MechaGolem_077
+  - first:
+      213: -6541725376311034180
+    second: MechaGolem_078
+  - first:
+      213: -3785461846725598491
+    second: MechaGolem_079
+  - first:
+      213: 2690630157011153286
+    second: MechaGolem_080
+  - first:
+      213: -229689019183942500
+    second: MechaGolem_081
+  - first:
+      213: 2702355033764752636
+    second: MechaGolem_082
+  - first:
+      213: -320130016243767514
+    second: MechaGolem_083
+  - first:
+      213: -5418099196333423585
+    second: MechaGolem_084
+  - first:
+      213: 6191224039895304059
+    second: MechaGolem_085
+  - first:
+      213: -8107057202122982934
+    second: MechaGolem_086
+  - first:
+      213: 5825946685908577148
+    second: MechaGolem_087
+  - first:
+      213: 8110611307975193906
+    second: MechaGolem_088
+  - first:
+      213: 800490755103685815
+    second: MechaGolem_089
+  - first:
+      213: 5336590216818347518
+    second: MechaGolem_090
+  - first:
+      213: 2445770114896182156
+    second: MechaGolem_091
+  - first:
+      213: 8994991975714426859
+    second: MechaGolem_092
+  - first:
+      213: 8168438210051797335
+    second: MechaGolem_093
+  - first:
+      213: -5620930238490636884
+    second: MechaGolem_094
+  - first:
+      213: -7597259065878998618
+    second: MechaGolem_095
+  - first:
+      213: -2626490685201170804
+    second: MechaGolem_096
+  - first:
+      213: -8980803528737734044
+    second: MechaGolem_097
+  - first:
+      213: 2005527045227454838
+    second: MechaGolem_098
+  - first:
+      213: 2488542811443331856
+    second: MechaGolem_099
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MechaGolem_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41792fb91259b49d0800000000000000
+      internalID: -2788971572643064044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_001
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431fdc3b617326330800000000000000
+      internalID: 3702582414297395508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_002
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dc6442bcdd22650800000000000000
+      internalID: 6206767101026684215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_003
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e45bddccdf49ee0800000000000000
+      internalID: -1255099339794723242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_004
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23da6eb35d544850800000000000000
+      internalID: 6360311188012323626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_005
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ac020d23f46aa80800000000000000
+      internalID: -8455984170682758620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_006
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219d7f019e9468440800000000000000
+      internalID: 4937715306819213586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_007
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae402d40ddc5dbf0800000000000000
+      internalID: -300107505619415389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_008
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fed5ea7468bfe10800000000000000
+      internalID: 2232525682718404492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_009
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 900
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be50a2206203e780800000000000000
+      internalID: -8655071446954910024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39940ec9a07e49cd0800000000000000
+      internalID: -2552161056044594797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_011
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3120e28eb5d8ac780800000000000000
+      internalID: -8661955507416858093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_012
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117dacb80d97a5390800000000000000
+      internalID: -7828811065624701167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_013
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983ee7b597cfd8b60800000000000000
+      internalID: 7750128131930776457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8a8b64708d02340800000000000000
+      internalID: 4837103525558790359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_015
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba53fc82213b38b0800000000000000
+      internalID: -5171485722641474894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_016
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9335ff2867efa30800000000000000
+      internalID: 4250965403285797365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_017
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3950428002cc140800000000000000
+      internalID: 4741199727050462179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_018
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0050e493c4137f90800000000000000
+      internalID: -6957194169108377585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_019
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 800
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1d12517c90c6000800000000000000
+      internalID: 30410048142430716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005bd7736c2db5930800000000000000
+      internalID: 4133128831818904832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_021
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51940c829b3349e50800000000000000
+      internalID: 6815129006464059669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_022
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b98f05d8b77dcf0800000000000000
+      internalID: -227577409279845579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_023
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1e607df68bab5e0800000000000000
+      internalID: -1892997902867439170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_024
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83b4811683d59810800000000000000
+      internalID: 1771554601213145999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_025
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30288c9d85f9bd290800000000000000
+      internalID: -7864517120312704509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_026
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3981e8f59488ee0800000000000000
+      internalID: -1258675421095357452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_027
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f32b0a7a7f5a4e50800000000000000
+      internalID: 6794347967480013815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_028
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4b15ad8e3022590800000000000000
+      internalID: -7700588114220043101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_029
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 700
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4132c8edc9b42eb0800000000000000
+      internalID: -4745463813317185205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cb996157034f300800000000000000
+      internalID: 284905955879664777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_031
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a16f4b88897cfe70800000000000000
+      internalID: 9150322170269753769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_032
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a6dfa67f13bfe20800000000000000
+      internalID: 3385354483620735495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_033
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e927d598f61a2800800000000000000
+      internalID: 588307958246877668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_034
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bad6ea710f60af80800000000000000
+      internalID: -8097350077864551760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_035
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedb9b2a515e19550800000000000000
+      internalID: 6165961245934075375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_036
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccf51dae848d2d90800000000000000
+      internalID: -7120889687478764349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_037
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a2ff4a2e27f21d0800000000000000
+      internalID: -3373351278120850918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_038
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d87a3fc1289bcb00800000000000000
+      internalID: 849940225667528919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_039
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 600
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc76fd20336407e0800000000000000
+      internalID: -1800204892460647224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d747bd8c21853c8a0800000000000000
+      internalID: -6286083817176599427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_041
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb2da756631a4e20800000000000000
+      internalID: 3335499804299832263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_042
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf71a73808389700800000000000000
+      internalID: 547248962669739951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_043
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edd32536bb20a540800000000000000
+      internalID: 5017058046466317792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_044
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3e61d9279088bf0800000000000000
+      internalID: -321996985490545667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_045
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547cbaae6f3f24630800000000000000
+      internalID: 3909955668335642437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_046
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b607b6f070c555fb0800000000000000
+      internalID: -4659717054051684245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_047
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d762f0d3127617f40800000000000000
+      internalID: 5724469993820595837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_048
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b55b9157c4cb490800000000000000
+      internalID: -7729218794648413405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_049
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 500
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02de74d1b2d898bc0800000000000000
+      internalID: -3780335195886457568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ac47e39b449df30800000000000000
+      internalID: 4600784056743152256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_051
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b0afa1e781b41d0800000000000000
+      internalID: -3365569366631773355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_052
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13d0cc4904d850d0800000000000000
+      internalID: -3433761579462503649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_053
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a6857815e259810800000000000000
+      internalID: 1771372956138105489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_054
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9368f4cf1fb24ae0800000000000000
+      internalID: -1566479577202007137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_055
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c88e92335195e260800000000000000
+      internalID: 7126261771901241539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_056
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d64d5cfae258e20800000000000000
+      internalID: 3352136830120390016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_057
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afc3e06859712ac0800000000000000
+      internalID: -3881687983327031392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_058
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d28b2427cfddcea0800000000000000
+      internalID: -5850774294486089000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_059
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 400
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb007a1e62eb9650800000000000000
+      internalID: 6240830671169784814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4702e1eed0e7a5a70800000000000000
+      internalID: 8816497818825793652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_061
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c3d79d58bbb4e00800000000000000
+      internalID: 1030123123338198077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_062
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8aeb7d61ea35c6d0800000000000000
+      internalID: -2970903639302083958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_063
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c1d078bf19de140800000000000000
+      internalID: 4750613691434343550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_064
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157e8c46c473eb7c0800000000000000
+      internalID: -4053741813338937519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_065
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad88a4db8287a2c0800000000000000
+      internalID: -4420420972160971359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_066
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46bf918a42019350800000000000000
+      internalID: 6021596695796627022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_067
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46e9cbc017dbb610800000000000000
+      internalID: 1638139356617762379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_068
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df9ed87411f5b4e0800000000000000
+      internalID: -1966400592047857703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_069
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 300
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6162e6097a8f8b210800000000000000
+      internalID: 1349101486963828246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d057b8558422470800000000000000
+      internalID: 8368330589856927113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_071
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aacd99b7d9156510800000000000000
+      internalID: 1541666861767051944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_072
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775db5977ae0278f0800000000000000
+      internalID: -544356492500019849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_073
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc47b61083c46230800000000000000
+      internalID: 3631242154471804101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_074
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e67b7e4e6e200e60800000000000000
+      internalID: 7926386395470067428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_075
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11488939b283b540800000000000000
+      internalID: 5022501741494026522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_076
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1fc4b5c63f1e0b0800000000000000
+      internalID: -5701008006560550443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_077
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9592c269e879f270800000000000000
+      internalID: 8284785933304370591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_078
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe72d60e6f1735a0800000000000000
+      internalID: -6541725376311034180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_079
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 200
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26023b186577bc0800000000000000
+      internalID: -3785461846725598491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6817a9a4fd9075520800000000000000
+      internalID: 2690630157011153286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_081
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94bbb2dd0bffccf0800000000000000
+      internalID: -229689019183942500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_082
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc6984e591b08520800000000000000
+      internalID: 2702355033764752636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_083
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627a9d3427bae8bf0800000000000000
+      internalID: -320130016243767514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_084
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1487bcbc7b0fc4b0800000000000000
+      internalID: -5418099196333423585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_085
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7781d63675abe550800000000000000
+      internalID: 6191224039895304059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_086
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9ffad7d62fd7f80800000000000000
+      internalID: -8107057202122982934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_087
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7be1f5c4abe9d050800000000000000
+      internalID: 5825946685908577148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_088
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235b023430eae8070800000000000000
+      internalID: 8110611307975193906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_089
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 100
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc70ffb91aeb1b00800000000000000
+      internalID: 800490755103685815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd484917806f0a40800000000000000
+      internalID: 5336590216818347518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_091
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b37a416fe11f120800000000000000
+      internalID: 2445770114896182156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_092
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef82fd5b81a4dc70800000000000000
+      internalID: 8994991975714426859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_093
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7517dd7164f1c5170800000000000000
+      internalID: 8168438210051797335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_094
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad8383aab17ef1b0800000000000000
+      internalID: -5620930238490636884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_095
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a19aafa12d119690800000000000000
+      internalID: -7597259065878998618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_096
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e36b633a4dc8bd0800000000000000
+      internalID: -2626490685201170804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_097
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4624300e5c6cd5380800000000000000
+      internalID: -8980803528737734044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_098
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671a83ec83015db10800000000000000
+      internalID: 2005527045227454838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MechaGolem_099
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 100
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0138e6c8084198220800000000000000
+      internalID: 2488542811443331856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MechaGolem_000: -2788971572643064044
+      MechaGolem_001: 3702582414297395508
+      MechaGolem_002: 6206767101026684215
+      MechaGolem_003: -1255099339794723242
+      MechaGolem_004: 6360311188012323626
+      MechaGolem_005: -8455984170682758620
+      MechaGolem_006: 4937715306819213586
+      MechaGolem_007: -300107505619415389
+      MechaGolem_008: 2232525682718404492
+      MechaGolem_009: -8655071446954910024
+      MechaGolem_010: -2552161056044594797
+      MechaGolem_011: -8661955507416858093
+      MechaGolem_012: -7828811065624701167
+      MechaGolem_013: 7750128131930776457
+      MechaGolem_014: 4837103525558790359
+      MechaGolem_015: -5171485722641474894
+      MechaGolem_016: 4250965403285797365
+      MechaGolem_017: 4741199727050462179
+      MechaGolem_018: -6957194169108377585
+      MechaGolem_019: 30410048142430716
+      MechaGolem_020: 4133128831818904832
+      MechaGolem_021: 6815129006464059669
+      MechaGolem_022: -227577409279845579
+      MechaGolem_023: -1892997902867439170
+      MechaGolem_024: 1771554601213145999
+      MechaGolem_025: -7864517120312704509
+      MechaGolem_026: -1258675421095357452
+      MechaGolem_027: 6794347967480013815
+      MechaGolem_028: -7700588114220043101
+      MechaGolem_029: -4745463813317185205
+      MechaGolem_030: 284905955879664777
+      MechaGolem_031: 9150322170269753769
+      MechaGolem_032: 3385354483620735495
+      MechaGolem_033: 588307958246877668
+      MechaGolem_034: -8097350077864551760
+      MechaGolem_035: 6165961245934075375
+      MechaGolem_036: -7120889687478764349
+      MechaGolem_037: -3373351278120850918
+      MechaGolem_038: 849940225667528919
+      MechaGolem_039: -1800204892460647224
+      MechaGolem_040: -6286083817176599427
+      MechaGolem_041: 3335499804299832263
+      MechaGolem_042: 547248962669739951
+      MechaGolem_043: 5017058046466317792
+      MechaGolem_044: -321996985490545667
+      MechaGolem_045: 3909955668335642437
+      MechaGolem_046: -4659717054051684245
+      MechaGolem_047: 5724469993820595837
+      MechaGolem_048: -7729218794648413405
+      MechaGolem_049: -3780335195886457568
+      MechaGolem_050: 4600784056743152256
+      MechaGolem_051: -3365569366631773355
+      MechaGolem_052: -3433761579462503649
+      MechaGolem_053: 1771372956138105489
+      MechaGolem_054: -1566479577202007137
+      MechaGolem_055: 7126261771901241539
+      MechaGolem_056: 3352136830120390016
+      MechaGolem_057: -3881687983327031392
+      MechaGolem_058: -5850774294486089000
+      MechaGolem_059: 6240830671169784814
+      MechaGolem_060: 8816497818825793652
+      MechaGolem_061: 1030123123338198077
+      MechaGolem_062: -2970903639302083958
+      MechaGolem_063: 4750613691434343550
+      MechaGolem_064: -4053741813338937519
+      MechaGolem_065: -4420420972160971359
+      MechaGolem_066: 6021596695796627022
+      MechaGolem_067: 1638139356617762379
+      MechaGolem_068: -1966400592047857703
+      MechaGolem_069: 1349101486963828246
+      MechaGolem_070: 8368330589856927113
+      MechaGolem_071: 1541666861767051944
+      MechaGolem_072: -544356492500019849
+      MechaGolem_073: 3631242154471804101
+      MechaGolem_074: 7926386395470067428
+      MechaGolem_075: 5022501741494026522
+      MechaGolem_076: -5701008006560550443
+      MechaGolem_077: 8284785933304370591
+      MechaGolem_078: -6541725376311034180
+      MechaGolem_079: -3785461846725598491
+      MechaGolem_080: 2690630157011153286
+      MechaGolem_081: -229689019183942500
+      MechaGolem_082: 2702355033764752636
+      MechaGolem_083: -320130016243767514
+      MechaGolem_084: -5418099196333423585
+      MechaGolem_085: 6191224039895304059
+      MechaGolem_086: -8107057202122982934
+      MechaGolem_087: 5825946685908577148
+      MechaGolem_088: 8110611307975193906
+      MechaGolem_089: 800490755103685815
+      MechaGolem_090: 5336590216818347518
+      MechaGolem_091: 2445770114896182156
+      MechaGolem_092: 8994991975714426859
+      MechaGolem_093: 8168438210051797335
+      MechaGolem_094: -5620930238490636884
+      MechaGolem_095: -7597259065878998618
+      MechaGolem_096: -2626490685201170804
+      MechaGolem_097: -8980803528737734044
+      MechaGolem_098: 2005527045227454838
+      MechaGolem_099: 2488542811443331856
+      MechaGolem_Sheet_0: 5801180595044949964
+      MechaGolem_Sheet_1: -8094071003089573208
+      MechaGolem_Sheet_10: 8807876240468439771
+      MechaGolem_Sheet_11: 8888616220663235323
+      MechaGolem_Sheet_12: 7660913579939669174
+      MechaGolem_Sheet_13: -5286999866668058944
+      MechaGolem_Sheet_14: 8325715042507681081
+      MechaGolem_Sheet_15: -788166438386201397
+      MechaGolem_Sheet_16: -7199281628255636386
+      MechaGolem_Sheet_17: 5316535863380368548
+      MechaGolem_Sheet_18: -1763471127066669544
+      MechaGolem_Sheet_19: -1681716417230079436
+      MechaGolem_Sheet_2: 7799545298566995769
+      MechaGolem_Sheet_20: 844489700566797204
+      MechaGolem_Sheet_21: -5878545050552611327
+      MechaGolem_Sheet_22: 8155113726685727633
+      MechaGolem_Sheet_23: 2758108192995228099
+      MechaGolem_Sheet_24: -4651298926526894884
+      MechaGolem_Sheet_25: 2987768200153233923
+      MechaGolem_Sheet_26: -7204258286868325275
+      MechaGolem_Sheet_27: -7904855326992312658
+      MechaGolem_Sheet_28: -2995946331134232782
+      MechaGolem_Sheet_29: 621281276931588447
+      MechaGolem_Sheet_3: -4263502001891131670
+      MechaGolem_Sheet_30: -5000384067406886024
+      MechaGolem_Sheet_31: 9084805339585378525
+      MechaGolem_Sheet_32: 4250209453215202575
+      MechaGolem_Sheet_33: 1808874565730675130
+      MechaGolem_Sheet_34: 3013591807933145352
+      MechaGolem_Sheet_35: 7627917394155861795
+      MechaGolem_Sheet_36: 3133693138251474296
+      MechaGolem_Sheet_37: 8298565313600826267
+      MechaGolem_Sheet_38: -6900310864983570800
+      MechaGolem_Sheet_39: -7060342845958450844
+      MechaGolem_Sheet_4: -1404088176920813400
+      MechaGolem_Sheet_40: -6598669155434418502
+      MechaGolem_Sheet_41: -514496420434933061
+      MechaGolem_Sheet_42: 4271176298923658582
+      MechaGolem_Sheet_43: 1326425537780308561
+      MechaGolem_Sheet_44: 7013818927887589690
+      MechaGolem_Sheet_45: 5277312236939326736
+      MechaGolem_Sheet_46: 5209966738157842756
+      MechaGolem_Sheet_47: -8814554444736562583
+      MechaGolem_Sheet_48: -7988582250374535429
+      MechaGolem_Sheet_49: -6451470896097451448
+      MechaGolem_Sheet_5: 5305622634821927265
+      MechaGolem_Sheet_50: 254658497051552620
+      MechaGolem_Sheet_51: -8241646467959307533
+      MechaGolem_Sheet_52: 1446489879940456786
+      MechaGolem_Sheet_53: -1375884902562726857
+      MechaGolem_Sheet_54: 2204500841785196251
+      MechaGolem_Sheet_55: 3761078264207424545
+      MechaGolem_Sheet_56: 3357778599940702042
+      MechaGolem_Sheet_57: 9185350413670416630
+      MechaGolem_Sheet_58: -6456209827494993107
+      MechaGolem_Sheet_59: -927320833417300308
+      MechaGolem_Sheet_6: 5786733880778739844
+      MechaGolem_Sheet_60: -7850835619952186487
+      MechaGolem_Sheet_61: -3440359236042703465
+      MechaGolem_Sheet_62: 3461053848234333300
+      MechaGolem_Sheet_63: -3353022328573821670
+      MechaGolem_Sheet_64: 6810221995540230783
+      MechaGolem_Sheet_65: -2125368345577321488
+      MechaGolem_Sheet_66: -6654375407196299950
+      MechaGolem_Sheet_67: 6631538302209941128
+      MechaGolem_Sheet_68: -142046107133669212
+      MechaGolem_Sheet_69: 5942579498465864067
+      MechaGolem_Sheet_7: 6684566040517097062
+      MechaGolem_Sheet_70: -2645272405843019270
+      MechaGolem_Sheet_71: 8740171754544391100
+      MechaGolem_Sheet_72: -1241580868147453296
+      MechaGolem_Sheet_8: -8765732824586461045
+      MechaGolem_Sheet_9: 7074435166209743801
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

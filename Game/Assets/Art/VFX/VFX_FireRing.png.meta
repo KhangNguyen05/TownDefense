@@ -1,0 +1,1909 @@
+fileFormatVersion: 2
+guid: e34577a07d434264d89f0234b0244557
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8018386337394703139
+    second: VFX_FireRing_0
+  - first:
+      213: -3279653645660200426
+    second: VFX_FireRing_1
+  - first:
+      213: 8252875144608425152
+    second: VFX_FireRing_2
+  - first:
+      213: -7108699432645568747
+    second: VFX_FireRing_3
+  - first:
+      213: -2982175818805460806
+    second: VFX_FireRing_4
+  - first:
+      213: -8195117054619500945
+    second: VFX_FireRing_5
+  - first:
+      213: -2205443353657880880
+    second: VFX_FireRing_6
+  - first:
+      213: -6195197571769868913
+    second: VFX_FireRing_7
+  - first:
+      213: -6667362733576308961
+    second: VFX_FireRing_8
+  - first:
+      213: -4928001958524257093
+    second: VFX_FireRing_9
+  - first:
+      213: 5235016603470878425
+    second: VFX_FireRing_10
+  - first:
+      213: 8746747108258691818
+    second: VFX_FireRing_11
+  - first:
+      213: -858958745685375738
+    second: VFX_FireRing_12
+  - first:
+      213: -7798283779232905457
+    second: VFX_FireRing_13
+  - first:
+      213: 4265078112521855229
+    second: VFX_FireRing_14
+  - first:
+      213: -7651294408364438487
+    second: VFX_FireRing_15
+  - first:
+      213: 3397770488826020988
+    second: VFX_FireRing_16
+  - first:
+      213: -4799798702179514568
+    second: VFX_FireRing_17
+  - first:
+      213: -6229125519301770714
+    second: VFX_FireRing_18
+  - first:
+      213: -6596811591128732754
+    second: VFX_FireRing_19
+  - first:
+      213: -8097979063845373228
+    second: VFX_FireRing_20
+  - first:
+      213: 5082381503709096018
+    second: VFX_FireRing_21
+  - first:
+      213: 8543734121930834394
+    second: VFX_FireRing_22
+  - first:
+      213: -3954815482164004549
+    second: VFX_FireRing_23
+  - first:
+      213: 8701673218998770110
+    second: VFX_FireRing_24
+  - first:
+      213: -9021586788650226961
+    second: VFX_FireRing_25
+  - first:
+      213: -9106410708112014974
+    second: VFX_FireRing_26
+  - first:
+      213: -5823685648890646027
+    second: VFX_FireRing_27
+  - first:
+      213: 8985082306183383192
+    second: VFX_FireRing_28
+  - first:
+      213: -821470180910165726
+    second: VFX_FireRing_29
+  - first:
+      213: 627659979200762562
+    second: VFX_FireRing_30
+  - first:
+      213: 3802667853628805343
+    second: VFX_FireRing_31
+  - first:
+      213: -240254116945111307
+    second: VFX_FireRing_32
+  - first:
+      213: -6765336708818207654
+    second: VFX_FireRing_33
+  - first:
+      213: -8547072517266192056
+    second: VFX_FireRing_34
+  - first:
+      213: 7018384091103313683
+    second: VFX_FireRing_35
+  - first:
+      213: -1026263595357563712
+    second: VFX_FireRing_36
+  - first:
+      213: -7989729712637022934
+    second: VFX_FireRing_37
+  - first:
+      213: 7631149069446557410
+    second: VFX_FireRing_38
+  - first:
+      213: -5103890856012691076
+    second: VFX_FireRing_39
+  - first:
+      213: -2548140592686628612
+    second: VFX_FireRing_40
+  - first:
+      213: 495021894478168860
+    second: VFX_FireRing_41
+  - first:
+      213: 4781701403590049185
+    second: VFX_FireRing_42
+  - first:
+      213: 3524509087172656871
+    second: VFX_FireRing_43
+  - first:
+      213: -9042043946100927170
+    second: VFX_FireRing_44
+  - first:
+      213: 2646708737727058273
+    second: VFX_FireRing_45
+  - first:
+      213: -3646813867369469162
+    second: VFX_FireRing_46
+  - first:
+      213: 8338720537891153487
+    second: VFX_FireRing_47
+  - first:
+      213: -298994250670503817
+    second: VFX_FireRing_48
+  - first:
+      213: -4433078654917815959
+    second: VFX_FireRing_49
+  - first:
+      213: -8359292184614164671
+    second: VFX_FireRing_50
+  - first:
+      213: -6760061185268093196
+    second: VFX_FireRing_51
+  - first:
+      213: -806388051620077652
+    second: VFX_FireRing_52
+  - first:
+      213: 913051180570674131
+    second: VFX_FireRing_53
+  - first:
+      213: 8884499164834824093
+    second: VFX_FireRing_54
+  - first:
+      213: -7436753626406751683
+    second: VFX_FireRing_55
+  - first:
+      213: 3404111283407327858
+    second: VFX_FireRing_56
+  - first:
+      213: -533983897681179861
+    second: VFX_FireRing_57
+  - first:
+      213: 729513231611913925
+    second: VFX_FireRing_58
+  - first:
+      213: -6039038957351387003
+    second: VFX_FireRing_59
+  - first:
+      213: -1937844957240515998
+    second: VFX_FireRing_60
+  - first:
+      213: 8105079488792735933
+    second: VFX_FireRing_61
+  - first:
+      213: 2328096945928021424
+    second: VFX_FireRing_62
+  - first:
+      213: 421198511709362812
+    second: VFX_FireRing_63
+  - first:
+      213: 7754055271571102124
+    second: VFX_FireRing_64
+  - first:
+      213: 74381952960474264
+    second: VFX_FireRing_65
+  - first:
+      213: 3377681887677623767
+    second: VFX_FireRing_66
+  - first:
+      213: -8176429732317423833
+    second: VFX_FireRing_67
+  - first:
+      213: -941806653095327159
+    second: VFX_FireRing_68
+  - first:
+      213: -6085714733195189960
+    second: VFX_FireRing_69
+  - first:
+      213: 5251309134868642419
+    second: VFX_FireRing_70
+  - first:
+      213: -5229800578180044726
+    second: VFX_FireRing_71
+  - first:
+      213: -5983920921042497634
+    second: VFX_FireRing_72
+  - first:
+      213: 26090277499237744
+    second: VFX_FireRing_73
+  - first:
+      213: -7576154779624932864
+    second: VFX_FireRing_74
+  - first:
+      213: 7291274053122927500
+    second: VFX_FireRing_75
+  - first:
+      213: -5116175956135178200
+    second: VFX_FireRing_76
+  - first:
+      213: -1038055387010400484
+    second: VFX_FireRing_77
+  - first:
+      213: -5745098214902952418
+    second: VFX_FireRing_78
+  - first:
+      213: 8081178236571473905
+    second: VFX_FireRing_79
+  - first:
+      213: -5719401355293572908
+    second: VFX_FireRing_80
+  - first:
+      213: 4157428495672467176
+    second: VFX_FireRing_81
+  - first:
+      213: -394008585272229107
+    second: VFX_FireRing_82
+  - first:
+      213: -8066332945485954741
+    second: VFX_FireRing_83
+  - first:
+      213: -2223109021260399644
+    second: VFX_FireRing_84
+  - first:
+      213: 6908366718387344828
+    second: VFX_FireRing_85
+  - first:
+      213: -4881239269066052526
+    second: VFX_FireRing_86
+  - first:
+      213: -9170008786497817326
+    second: VFX_FireRing_87
+  - first:
+      213: 8676360058179417001
+    second: VFX_FireRing_88
+  - first:
+      213: 4079766102374210157
+    second: VFX_FireRing_89
+  - first:
+      213: -9131321232913525945
+    second: VFX_FireRing_90
+  - first:
+      213: -1144248931381002151
+    second: VFX_FireRing_91
+  - first:
+      213: -9169834103566288406
+    second: VFX_FireRing_92
+  - first:
+      213: 4554319825887265120
+    second: VFX_FireRing_93
+  - first:
+      213: -512458026716084768
+    second: VFX_FireRing_94
+  - first:
+      213: -275530432471776762
+    second: VFX_FireRing_95
+  - first:
+      213: -2475346901550272602
+    second: VFX_FireRing_96
+  - first:
+      213: 2933739168315782700
+    second: VFX_FireRing_97
+  - first:
+      213: 4036282025364213786
+    second: VFX_FireRing_98
+  - first:
+      213: -4544181099271718006
+    second: VFX_FireRing_99
+  - first:
+      213: 1575581609088506663
+    second: VFX_FireRing_100
+  - first:
+      213: -5465717805116344917
+    second: VFX_FireRing_101
+  - first:
+      213: 6712661589347857440
+    second: VFX_FireRing_102
+  - first:
+      213: -5984642273680446033
+    second: VFX_FireRing_103
+  - first:
+      213: 8288365991609627583
+    second: VFX_FireRing_104
+  - first:
+      213: 1330831719046804736
+    second: VFX_FireRing_105
+  - first:
+      213: -3587349068944208593
+    second: VFX_FireRing_106
+  - first:
+      213: 5494753047243111324
+    second: VFX_FireRing_107
+  - first:
+      213: 7199502367541233367
+    second: VFX_FireRing_108
+  - first:
+      213: 2172922607264607063
+    second: VFX_FireRing_109
+  - first:
+      213: 1787127860779815772
+    second: VFX_FireRing_110
+  - first:
+      213: 7111854561995586558
+    second: VFX_FireRing_111
+  - first:
+      213: 199661795508233103
+    second: VFX_FireRing_112
+  - first:
+      213: -1570587565557571025
+    second: VFX_FireRing_113
+  - first:
+      213: 6785071323857806637
+    second: VFX_FireRing_114
+  - first:
+      213: 8893530327835650081
+    second: VFX_FireRing_115
+  - first:
+      213: 6459417590190749213
+    second: VFX_FireRing_116
+  - first:
+      213: -7668112199458686750
+    second: VFX_FireRing_117
+  - first:
+      213: -3545728889056156714
+    second: VFX_FireRing_118
+  - first:
+      213: -7969401622965968908
+    second: VFX_FireRing_119
+  - first:
+      213: 461768900621594256
+    second: VFX_FireRing_120
+  - first:
+      213: -666456647874741059
+    second: VFX_FireRing_121
+  - first:
+      213: 2732111358172532774
+    second: VFX_FireRing_122
+  - first:
+      213: -489430932414970672
+    second: VFX_FireRing_123
+  - first:
+      213: -2468954630430877486
+    second: VFX_FireRing_124
+  - first:
+      213: -8850136760273407252
+    second: VFX_FireRing_125
+  - first:
+      213: -3100153679496532427
+    second: VFX_FireRing_126
+  - first:
+      213: 683770214802356707
+    second: VFX_FireRing_127
+  - first:
+      213: 3234534255312134262
+    second: VFX_FireRing_128
+  - first:
+      213: -1389155061384963358
+    second: VFX_FireRing_129
+  - first:
+      213: 8407878453557486946
+    second: VFX_FireRing_130
+  - first:
+      213: -3476802280757772213
+    second: VFX_FireRing_131
+  - first:
+      213: -6592307232085161944
+    second: VFX_FireRing_132
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FireRing_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd931fc04e5dab742b7607d7dea965b4
+      internalID: 416834549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_001
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1152
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be6278e4faf5dc249a1c59ff569e4045
+      internalID: 19059018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_002
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1152
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27149b6aca47eaa47bbe9be463ac0a17
+      internalID: -1129715622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_003
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1152
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98784943435f4c14fa26e3fd4fce0b7a
+      internalID: 651614709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_004
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1152
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a871ed198c90d840ac9abdf3ad04df3
+      internalID: -2062784385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_005
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1152
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67491c2e6d1edf44f844449046f352a3
+      internalID: -1213187132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b87d4da128737ac499aa4f95dcacd485
+      internalID: -970359052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_007
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1024
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c0dc53610f65ff4390d777f18098d99
+      internalID: 1210972849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_008
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1024
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85b405811695c414887e03202be0b513
+      internalID: -329720424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_009
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1024
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9697830b186e7a04886fa15eb7b1e58a
+      internalID: 298811391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_010
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1024
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7fbc0f4df0025b49b1de5d73523c14d
+      internalID: 1865306931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_011
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1024
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a7e3cc20ac828940b20e8883c19bee5
+      internalID: -947987255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ee29b108b7d514eb8224cad5e0a6cb
+      internalID: 480599448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_013
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 896
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddfdbd34a0ee596498e147df4c212046
+      internalID: 1423541042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_014
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 896
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c45d06166ade8a44854416840ac2284
+      internalID: 451007459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_015
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 896
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9079e30a846c8841bfff41060267047
+      internalID: -368145611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_016
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 896
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff4d146143cb4ec408cf7d9cd174369e
+      internalID: -524811181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_017
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 896
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4cd70a7c8f7b6e4980425c403d8eac4
+      internalID: -1130722591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c055c42b91377942a4b436e4ab5e796
+      internalID: 588811362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_019
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 768
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a325bbb3a4f0764198e28d8e4e8ed70
+      internalID: -1927900093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_020
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5ae091ca7d28694fbf027284504206e
+      internalID: 1916852252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_021
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 768
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d669707c3bc654baf4eb92c23131de
+      internalID: 1891530449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_022
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 768
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d831c04ad2e29314da8ccd872dadf9e4
+      internalID: -1148891859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_023
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 768
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f3eb3906fd714b4493130a93cd507aa
+      internalID: -1091620466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28549298c546f62489375de1f32bef06
+      internalID: -538754989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_025
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 640
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b5ecdcea9b6c64d8fe66d8a7283151
+      internalID: 217777728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_026
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 160d5916118ad19499109b38c4d2a346
+      internalID: 846628735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_027
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 640
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cbd22719b4dbd844bacf64cad443b39
+      internalID: -665314339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_028
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 640
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5b24a5a806b5b488c10addd3d156ee
+      internalID: -1589051933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_029
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 640
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5982f341fcb7ad47add3fc1292d2a28
+      internalID: 1928743199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6de8ef9418435694284ee227f0e3e1f6
+      internalID: 426040727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_031
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 512
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51fcae3ea12feb24eb3d7a260c99fd66
+      internalID: 825781279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_032
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b30f4ed6e599394d8f71ddebdfaa2e1
+      internalID: -1366479213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_033
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 512
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd21a3f24580f774cab003f8ad9d4f09
+      internalID: 231285541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_034
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 512
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6da5023a5d9f2ca468854f1ca462af73
+      internalID: 1015246899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_035
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 512
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec351da630126b24d9e1cce98e3801eb
+      internalID: 1785376406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8337e29b9e5b2041976c0e578f7293b
+      internalID: -465577985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_037
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 384
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d091f232c4b2044ca8657832481f7cc
+      internalID: 1357147482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_038
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3a6de7e8f9eb345919331acc735a7c
+      internalID: -400304292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_039
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 384
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16cd3f38c9f779545bb6a988888ac125
+      internalID: 576369540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_040
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10cfa9ab3c89bd14cb060ade9e05c45e
+      internalID: -1974515644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_041
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 384
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4c7d40fe6dc3d40a69080ec6827914
+      internalID: 1377013470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f42808372ab8845a08a0fec91bfcc0
+      internalID: 498076454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_043
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7135e12d9a3990b4286c25c29e19d3e8
+      internalID: 1751028325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_044
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ba262a8386b96345af2c7bb5092f60d
+      internalID: -1787134084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_045
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 256
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabb17624997e354383f888abbadd91f
+      internalID: 1532442317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_046
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12d3415ef09b4cb4d93b2ebec3628246
+      internalID: 1296179160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_047
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 256
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a53f6ab45000c334e8ee7e56d376abfa
+      internalID: -286734618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf8cce89a8de7944b7e79f80515f9a5
+      internalID: -1629938751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_049
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3d1091cd7391d44ae5cd2a0ba8ef2c
+      internalID: -1102197779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_050
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58773e8ff2148c4429d3bb5b3db5b69f
+      internalID: 1481571932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_051
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfcb7d8df863ce845ab0f88030a94cff
+      internalID: -1083388810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_052
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dead9f240f10474e927ca756927cd8d
+      internalID: -776059071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_053
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 128
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87fdfdd75e0503c46afcb295a67886aa
+      internalID: 712773651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77cf5b97801a591498142eebcf95223b
+      internalID: -1859230711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_055
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85fc77b1f403bd5498680c84ea052897
+      internalID: 2088098536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_056
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f586b36dbbb4c4a429a539bacd09e340
+      internalID: -1995487152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_057
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3924944c3a795964ba2ca00771381844
+      internalID: 956028004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_058
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a3bb94152c60a4eb3162949777de7c
+      internalID: 2113165688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRing_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 224
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd720030132715a428ef56b1fa4bffe6
+      internalID: -1529611988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ead39ac8b3e5002468fffdbc74f16d51
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FireRing_000: 416834549
+      FireRing_001: 19059018
+      FireRing_002: -1129715622
+      FireRing_003: 651614709
+      FireRing_004: -2062784385
+      FireRing_005: -1213187132
+      FireRing_006: -970359052
+      FireRing_007: 1210972849
+      FireRing_008: -329720424
+      FireRing_009: 298811391
+      FireRing_010: 1865306931
+      FireRing_011: -947987255
+      FireRing_012: 480599448
+      FireRing_013: 1423541042
+      FireRing_014: 451007459
+      FireRing_015: -368145611
+      FireRing_016: -524811181
+      FireRing_017: -1130722591
+      FireRing_018: 588811362
+      FireRing_019: -1927900093
+      FireRing_020: 1916852252
+      FireRing_021: 1891530449
+      FireRing_022: -1148891859
+      FireRing_023: -1091620466
+      FireRing_024: -538754989
+      FireRing_025: 217777728
+      FireRing_026: 846628735
+      FireRing_027: -665314339
+      FireRing_028: -1589051933
+      FireRing_029: 1928743199
+      FireRing_030: 426040727
+      FireRing_031: 825781279
+      FireRing_032: -1366479213
+      FireRing_033: 231285541
+      FireRing_034: 1015246899
+      FireRing_035: 1785376406
+      FireRing_036: -465577985
+      FireRing_037: 1357147482
+      FireRing_038: -400304292
+      FireRing_039: 576369540
+      FireRing_040: -1974515644
+      FireRing_041: 1377013470
+      FireRing_042: 498076454
+      FireRing_043: 1751028325
+      FireRing_044: -1787134084
+      FireRing_045: 1532442317
+      FireRing_046: 1296179160
+      FireRing_047: -286734618
+      FireRing_048: -1629938751
+      FireRing_049: -1102197779
+      FireRing_050: 1481571932
+      FireRing_051: -1083388810
+      FireRing_052: -776059071
+      FireRing_053: 712773651
+      FireRing_054: -1859230711
+      FireRing_055: 2088098536
+      FireRing_056: -1995487152
+      FireRing_057: 956028004
+      FireRing_058: 2113165688
+      FireRing_059: -1529611988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

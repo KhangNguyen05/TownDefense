@@ -1,0 +1,615 @@
+fileFormatVersion: 2
+guid: a9191f310880dc84bbdfc5a8f03aa475
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -505175020059864388
+    second: VFX_BluntHit_0
+  - first:
+      213: -4630492322931257889
+    second: VFX_BluntHit_1
+  - first:
+      213: 3408483006112287414
+    second: VFX_BluntHit_2
+  - first:
+      213: -3983161080202897360
+    second: VFX_BluntHit_3
+  - first:
+      213: 3971359478745366475
+    second: VFX_BluntHit_4
+  - first:
+      213: -5205277243025609429
+    second: VFX_BluntHit_5
+  - first:
+      213: -7361182874340956926
+    second: VFX_BluntHit_6
+  - first:
+      213: -4704437802925036943
+    second: VFX_BluntHit_7
+  - first:
+      213: 5299212912766842075
+    second: VFX_BluntHit_8
+  - first:
+      213: -2091041893755066130
+    second: VFX_BluntHit_9
+  - first:
+      213: -4696344621852389533
+    second: VFX_BluntHit_10
+  - first:
+      213: -4229583641112667350
+    second: VFX_BluntHit_11
+  - first:
+      213: -8695830021239789790
+    second: VFX_BluntHit_12
+  - first:
+      213: 2384792590951661767
+    second: VFX_BluntHit_13
+  - first:
+      213: 8893018212198560061
+    second: VFX_BluntHit_14
+  - first:
+      213: -3585856579632020027
+    second: VFX_BluntHit_15
+  - first:
+      213: 6924581615530090473
+    second: VFX_BluntHit_16
+  - first:
+      213: -5257539302968793084
+    second: VFX_BluntHit_17
+  - first:
+      213: 2506220111204269947
+    second: VFX_BluntHit_18
+  - first:
+      213: 2947626910187627369
+    second: VFX_BluntHit_19
+  - first:
+      213: -3108701409521570113
+    second: VFX_BluntHit_20
+  - first:
+      213: -8327750461139216068
+    second: VFX_BluntHit_21
+  - first:
+      213: 8340902676302930108
+    second: VFX_BluntHit_22
+  - first:
+      213: -1064624968832141005
+    second: VFX_BluntHit_23
+  - first:
+      213: -6409624879360504897
+    second: VFX_BluntHit_24
+  - first:
+      213: -3039412878197934113
+    second: VFX_BluntHit_25
+  - first:
+      213: 8735038071948338480
+    second: VFX_BluntHit_26
+  - first:
+      213: 7832820182873366713
+    second: VFX_BluntHit_27
+  - first:
+      213: -3334948854795087356
+    second: VFX_BluntHit_28
+  - first:
+      213: 5316188465022187114
+    second: VFX_BluntHit_29
+  - first:
+      213: -3324435907334550192
+    second: VFX_BluntHit_30
+  - first:
+      213: 5634015459685589588
+    second: VFX_BluntHit_31
+  - first:
+      213: -1120155043053708369
+    second: VFX_BluntHit_32
+  - first:
+      213: 4733793609809122663
+    second: VFX_BluntHit_33
+  - first:
+      213: 2607011029570224252
+    second: VFX_BluntHit_34
+  - first:
+      213: 5284173710013536966
+    second: VFX_BluntHit_35
+  - first:
+      213: 6120998034717617915
+    second: VFX_BluntHit_36
+  - first:
+      213: 8541306659426585001
+    second: VFX_BluntHit_37
+  - first:
+      213: -6503006830611826668
+    second: VFX_BluntHit_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BluntHit_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0994ca8ac780f674e9f9542d07ffdbf0
+      internalID: 1627016784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 264
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe152dd79e4f3c4899e0115fec85abf
+      internalID: -203304689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 264
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a38c5644831f8b43bcbbc29bf8ffa04
+      internalID: -1254742694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 264
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daecebde191282744a4d1340bcfed042
+      internalID: -1174037671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4819faa7b3443894885d1a43e5557fae
+      internalID: -1484654076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_05
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 176
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26582d0a32d048947ac54cc94c58db27
+      internalID: -1245388713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 176
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02dd1d0ef612c624f9e0fefa866a8679
+      internalID: 161433334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_07
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 176
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9a2822b4e59cb64b930f26e232605b6
+      internalID: 1549560412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72131cf0aaa60864aa18633708b5e702
+      internalID: -1456386662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_09
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 88
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a99248fa6a8994db02f346743fef8b
+      internalID: 1052108044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 88
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12da1ecf791851e43a14474021bd6145
+      internalID: 111981520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 88
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f890a51ca3124498761f3c43a2b6c5
+      internalID: 683675398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4972f58ec02828245ad462d9a1aa559b
+      internalID: -995048192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a2a81ec02c9e32428ed394baaa0386f
+      internalID: 2100962137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c0e4826f5334d47a996f0c66a75763
+      internalID: 1283619707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BluntHit_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f651294872f71d47a743710f81e8440
+      internalID: 919568575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1b92a2e790d3f5c44b415dc97b61b650
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BluntHit_00: 1627016784
+      BluntHit_01: -203304689
+      BluntHit_02: -1254742694
+      BluntHit_03: -1174037671
+      BluntHit_04: -1484654076
+      BluntHit_05: -1245388713
+      BluntHit_06: 161433334
+      BluntHit_07: 1549560412
+      BluntHit_08: -1456386662
+      BluntHit_09: 1052108044
+      BluntHit_10: 111981520
+      BluntHit_11: 683675398
+      BluntHit_12: -995048192
+      BluntHit_13: 2100962137
+      BluntHit_14: 1283619707
+      BluntHit_15: 919568575
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

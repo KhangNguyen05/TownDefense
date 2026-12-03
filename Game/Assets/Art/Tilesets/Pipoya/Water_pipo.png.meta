@@ -1,0 +1,1507 @@
+fileFormatVersion: 2
+guid: 3e62e59ec489e9c4e8c9fe9f6a2b9cfe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6076760533944433084
+    second: Water_pipo_0
+  - first:
+      213: -5801246127554512865
+    second: Water_pipo_1
+  - first:
+      213: -4506767354970828017
+    second: Water_pipo_2
+  - first:
+      213: -7975401646137609994
+    second: Water_pipo_3
+  - first:
+      213: 7124376743078578999
+    second: Water_pipo_4
+  - first:
+      213: -3953178999401921446
+    second: Water_pipo_5
+  - first:
+      213: 3414028596401395012
+    second: Water_pipo_6
+  - first:
+      213: -8240496090683581036
+    second: Water_pipo_7
+  - first:
+      213: 4253889395172010121
+    second: Water_pipo_8
+  - first:
+      213: -3815832156988126762
+    second: Water_pipo_9
+  - first:
+      213: 1805813271933006081
+    second: Water_pipo_10
+  - first:
+      213: 3476220790994055491
+    second: Water_pipo_11
+  - first:
+      213: 22557965865269664
+    second: Water_pipo_12
+  - first:
+      213: -632733558003987084
+    second: Water_pipo_13
+  - first:
+      213: -7288738656260605358
+    second: Water_pipo_14
+  - first:
+      213: -5187370510879463933
+    second: Water_pipo_15
+  - first:
+      213: 2026196445965693546
+    second: Water_pipo_16
+  - first:
+      213: 5707434147356916822
+    second: Water_pipo_17
+  - first:
+      213: -5403386378896123888
+    second: Water_pipo_18
+  - first:
+      213: -750430885072747138
+    second: Water_pipo_19
+  - first:
+      213: 2411774393084947409
+    second: Water_pipo_20
+  - first:
+      213: -7435333793838403806
+    second: Water_pipo_21
+  - first:
+      213: -589010850527918848
+    second: Water_pipo_22
+  - first:
+      213: -3627276061314374495
+    second: Water_pipo_23
+  - first:
+      213: -6510316460895051934
+    second: Water_pipo_24
+  - first:
+      213: 4363202497730099624
+    second: Water_pipo_25
+  - first:
+      213: 7454074329942794566
+    second: Water_pipo_26
+  - first:
+      213: -1452663146048849727
+    second: Water_pipo_27
+  - first:
+      213: -758713386284604326
+    second: Water_pipo_28
+  - first:
+      213: -5474772982434102613
+    second: Water_pipo_29
+  - first:
+      213: 4542935702070394244
+    second: Water_pipo_30
+  - first:
+      213: 2891714283884001276
+    second: Water_pipo_31
+  - first:
+      213: -2601272553844672974
+    second: Water_pipo_32
+  - first:
+      213: -7225359829730850927
+    second: Water_pipo_33
+  - first:
+      213: 5448539516961753605
+    second: Water_pipo_34
+  - first:
+      213: 2226931731064122924
+    second: Water_pipo_35
+  - first:
+      213: 8464418143400222486
+    second: Water_pipo_36
+  - first:
+      213: 5147974726599629162
+    second: Water_pipo_37
+  - first:
+      213: -106450204909764661
+    second: Water_pipo_38
+  - first:
+      213: 8563726970948626332
+    second: Water_pipo_39
+  - first:
+      213: 5254200503817570555
+    second: Water_pipo_40
+  - first:
+      213: -3469003099871847408
+    second: Water_pipo_41
+  - first:
+      213: 4131017494626662855
+    second: Water_pipo_42
+  - first:
+      213: -6292543145992019892
+    second: Water_pipo_43
+  - first:
+      213: -8272497113741355940
+    second: Water_pipo_44
+  - first:
+      213: 411673732186315710
+    second: Water_pipo_45
+  - first:
+      213: 1704460933439512461
+    second: Water_pipo_46
+  - first:
+      213: 8528949888805479585
+    second: Water_pipo_47
+  - first:
+      213: 624050762365179553
+    second: Water_pipo_48
+  - first:
+      213: 5387905812418253691
+    second: Water_pipo_49
+  - first:
+      213: 2600582962880361703
+    second: Water_pipo_50
+  - first:
+      213: -3781313444095785876
+    second: Water_pipo_51
+  - first:
+      213: 5270821272298984973
+    second: Water_pipo_52
+  - first:
+      213: 3899015002387112443
+    second: Water_pipo_53
+  - first:
+      213: -8878243870135417985
+    second: Water_pipo_54
+  - first:
+      213: 438107326975220346
+    second: Water_pipo_55
+  - first:
+      213: 1950355757176276909
+    second: Water_pipo_56
+  - first:
+      213: 3591393069944678650
+    second: Water_pipo_57
+  - first:
+      213: 665358728003597878
+    second: Water_pipo_58
+  - first:
+      213: -6348452993104731497
+    second: Water_pipo_59
+  - first:
+      213: -5845331083371339546
+    second: Water_pipo_60
+  - first:
+      213: 231565991724893557
+    second: Water_pipo_61
+  - first:
+      213: -7883435164701489241
+    second: Water_pipo_62
+  - first:
+      213: 7714287188149335910
+    second: Water_pipo_63
+  - first:
+      213: -2893559325163172413
+    second: Water_pipo_64
+  - first:
+      213: 3242983180547366483
+    second: Water_pipo_65
+  - first:
+      213: -7159880789814299314
+    second: Water_pipo_66
+  - first:
+      213: -7436310308158575730
+    second: Water_pipo_67
+  - first:
+      213: -6765791063964970163
+    second: Water_pipo_68
+  - first:
+      213: -7905083518210953548
+    second: Water_pipo_69
+  - first:
+      213: 3004111419565182598
+    second: Water_pipo_70
+  - first:
+      213: 6447687580818281171
+    second: Water_pipo_71
+  - first:
+      213: -1985529099672339113
+    second: Water_pipo_72
+  - first:
+      213: 8680770830518341550
+    second: Water_pipo_73
+  - first:
+      213: -206795447227447684
+    second: Water_pipo_74
+  - first:
+      213: 6779558198274558030
+    second: Water_pipo_75
+  - first:
+      213: -1570289610068878574
+    second: Water_pipo_76
+  - first:
+      213: 2847000970865465601
+    second: Water_pipo_77
+  - first:
+      213: 4499496606799368046
+    second: Water_pipo_78
+  - first:
+      213: -6350513160920366413
+    second: Water_pipo_79
+  - first:
+      213: -7359818709408635910
+    second: Water_pipo_80
+  - first:
+      213: 1423990116082971267
+    second: Water_pipo_81
+  - first:
+      213: -4272590162773425158
+    second: Water_pipo_82
+  - first:
+      213: 6708377421857496047
+    second: Water_pipo_83
+  - first:
+      213: -8021612916383422124
+    second: Water_pipo_84
+  - first:
+      213: 7988581677620598854
+    second: Water_pipo_85
+  - first:
+      213: 166979804146411796
+    second: Water_pipo_86
+  - first:
+      213: 3317564097134310580
+    second: Water_pipo_87
+  - first:
+      213: 6137651730434948025
+    second: Water_pipo_88
+  - first:
+      213: 2981991488225752295
+    second: Water_pipo_89
+  - first:
+      213: -4088613813996487807
+    second: Water_pipo_90
+  - first:
+      213: 1710317394773650153
+    second: Water_pipo_91
+  - first:
+      213: 2551678409612081
+    second: Water_pipo_92
+  - first:
+      213: -253023759089645367
+    second: Water_pipo_93
+  - first:
+      213: 572752170803346736
+    second: Water_pipo_94
+  - first:
+      213: 2830242678960620216
+    second: Water_pipo_95
+  - first:
+      213: -6611694367096632567
+    second: Water_pipo_96
+  - first:
+      213: 8645931358642991540
+    second: Water_pipo_97
+  - first:
+      213: 782092275018282723
+    second: Water_pipo_98
+  - first:
+      213: 3126888295672247825
+    second: Water_pipo_99
+  - first:
+      213: 6331601762676266097
+    second: Water_pipo_100
+  - first:
+      213: 8917441387516838433
+    second: Water_pipo_101
+  - first:
+      213: -3315607780384162309
+    second: Water_pipo_102
+  - first:
+      213: -7679939018647570040
+    second: Water_pipo_103
+  - first:
+      213: -672686882322068444
+    second: Water_pipo_104
+  - first:
+      213: -8877420016317797105
+    second: Water_pipo_105
+  - first:
+      213: 7570553571581614080
+    second: Water_pipo_106
+  - first:
+      213: 5631070357814555933
+    second: Water_pipo_107
+  - first:
+      213: -2653426061280886510
+    second: Water_pipo_108
+  - first:
+      213: 8040014079983974485
+    second: Water_pipo_109
+  - first:
+      213: -1736814723573604236
+    second: Water_pipo_110
+  - first:
+      213: -862425504078703686
+    second: Water_pipo_111
+  - first:
+      213: 1957073820170123222
+    second: Water_pipo_112
+  - first:
+      213: 4801604997811927317
+    second: Water_pipo_113
+  - first:
+      213: 2527718985678090689
+    second: Water_pipo_114
+  - first:
+      213: -1292920641832181823
+    second: Water_pipo_115
+  - first:
+      213: 7941459254974858390
+    second: Water_pipo_116
+  - first:
+      213: -817444802534404034
+    second: Water_pipo_117
+  - first:
+      213: 7484837540740894148
+    second: Water_pipo_118
+  - first:
+      213: -1925136734087999933
+    second: Water_pipo_119
+  - first:
+      213: -3942200977334869281
+    second: Water_pipo_120
+  - first:
+      213: -8601324237439994493
+    second: Water_pipo_121
+  - first:
+      213: -7935486653479823267
+    second: Water_pipo_122
+  - first:
+      213: 2877817019115234422
+    second: Water_pipo_123
+  - first:
+      213: 3829827581062449202
+    second: Water_pipo_124
+  - first:
+      213: -6532647420768332770
+    second: Water_pipo_125
+  - first:
+      213: 5054306765320866758
+    second: Water_pipo_126
+  - first:
+      213: 2317079258532417133
+    second: Water_pipo_127
+  - first:
+      213: -4121164188876629577
+    second: Water_pipo_128
+  - first:
+      213: 4977228299140426702
+    second: Water_pipo_129
+  - first:
+      213: 1991278011755127434
+    second: Water_pipo_130
+  - first:
+      213: 5722374193770317700
+    second: Water_pipo_131
+  - first:
+      213: 1003140779814557101
+    second: Water_pipo_132
+  - first:
+      213: -3114653923750927780
+    second: Water_pipo_133
+  - first:
+      213: 6510708324334312229
+    second: Water_pipo_134
+  - first:
+      213: 609163687323750780
+    second: Water_pipo_135
+  - first:
+      213: 8727324659160026480
+    second: Water_pipo_136
+  - first:
+      213: 8022822112275432948
+    second: Water_pipo_137
+  - first:
+      213: 1817462792684189509
+    second: Water_pipo_138
+  - first:
+      213: -1199408842402222594
+    second: Water_pipo_139
+  - first:
+      213: 1210891295994647924
+    second: Water_pipo_140
+  - first:
+      213: 1111272206547628860
+    second: Water_pipo_141
+  - first:
+      213: 8207192905524323017
+    second: Water_pipo_142
+  - first:
+      213: 8287304581069183812
+    second: Water_pipo_143
+  - first:
+      213: -1680183849349151891
+    second: Water_pipo_144
+  - first:
+      213: 6920820144726770273
+    second: Water_pipo_145
+  - first:
+      213: 1254476563227050458
+    second: Water_pipo_146
+  - first:
+      213: 8382545469309427976
+    second: Water_pipo_147
+  - first:
+      213: 2730151372341854203
+    second: Water_pipo_148
+  - first:
+      213: -858351603997454018
+    second: Water_pipo_149
+  - first:
+      213: -7772746035865543283
+    second: Water_pipo_150
+  - first:
+      213: 7066585309084898765
+    second: Water_pipo_151
+  - first:
+      213: 6904720847204179109
+    second: Water_pipo_152
+  - first:
+      213: -3253803379258585727
+    second: Water_pipo_153
+  - first:
+      213: -5890758926552971665
+    second: Water_pipo_154
+  - first:
+      213: 1095159229742564356
+    second: Water_pipo_155
+  - first:
+      213: 4460603956549798693
+    second: Water_pipo_156
+  - first:
+      213: -6377152192253186047
+    second: Water_pipo_157
+  - first:
+      213: 1359652907894636662
+    second: Water_pipo_158
+  - first:
+      213: -2182940236994410591
+    second: Water_pipo_159
+  - first:
+      213: 5229115724292190252
+    second: Water_pipo_160
+  - first:
+      213: -4078107744601054376
+    second: Water_pipo_161
+  - first:
+      213: 329007950737193928
+    second: Water_pipo_162
+  - first:
+      213: -6123144140366190198
+    second: Water_pipo_163
+  - first:
+      213: -7474222483062900313
+    second: Water_pipo_164
+  - first:
+      213: -2012431354175978995
+    second: Water_pipo_165
+  - first:
+      213: 4286630262370427625
+    second: Water_pipo_166
+  - first:
+      213: 6943343819062297170
+    second: Water_pipo_167
+  - first:
+      213: 2983585558022307651
+    second: Water_pipo_168
+  - first:
+      213: -8823082235137447092
+    second: Water_pipo_169
+  - first:
+      213: -4564754036553138376
+    second: Water_pipo_170
+  - first:
+      213: 126570180713689398
+    second: Water_pipo_171
+  - first:
+      213: 6285314638504685175
+    second: Water_pipo_172
+  - first:
+      213: 8350472010401262458
+    second: Water_pipo_173
+  - first:
+      213: -6031083274963909740
+    second: Water_pipo_174
+  - first:
+      213: 8530724356059532468
+    second: Water_pipo_175
+  - first:
+      213: -3962667332312142274
+    second: Water_pipo_176
+  - first:
+      213: 5923025348677545189
+    second: Water_pipo_177
+  - first:
+      213: 8189752891233248419
+    second: Water_pipo_178
+  - first:
+      213: 5785114748388692960
+    second: Water_pipo_179
+  - first:
+      213: -1198299696887569164
+    second: Water_pipo_180
+  - first:
+      213: -6074122614090570509
+    second: Water_pipo_181
+  - first:
+      213: 2090024272908232011
+    second: Water_pipo_182
+  - first:
+      213: -8846131137083577436
+    second: Water_pipo_183
+  - first:
+      213: 8312764069367382024
+    second: Water_pipo_184
+  - first:
+      213: -1803053863682775488
+    second: Water_pipo_185
+  - first:
+      213: 6275477873917728792
+    second: Water_pipo_186
+  - first:
+      213: -2433070217213262246
+    second: Water_pipo_187
+  - first:
+      213: -248955991569234434
+    second: Water_pipo_188
+  - first:
+      213: -5110273181560021369
+    second: Water_pipo_189
+  - first:
+      213: -4208406676177719819
+    second: Water_pipo_190
+  - first:
+      213: 5883583873968941227
+    second: Water_pipo_191
+  - first:
+      213: 2968304439529243164
+    second: Water_pipo_192
+  - first:
+      213: -6050927125950785878
+    second: Water_pipo_193
+  - first:
+      213: -4764972053983504359
+    second: Water_pipo_194
+  - first:
+      213: -8944300135328792811
+    second: Water_pipo_195
+  - first:
+      213: -2622018672074892905
+    second: Water_pipo_196
+  - first:
+      213: 1127796746996752379
+    second: Water_pipo_197
+  - first:
+      213: -4294569682798423272
+    second: Water_pipo_198
+  - first:
+      213: -4298591164497574729
+    second: Water_pipo_199
+  - first:
+      213: 5747615079109120947
+    second: Water_pipo_200
+  - first:
+      213: -4044352615014182688
+    second: Water_pipo_201
+  - first:
+      213: -5839506702475254755
+    second: Water_pipo_202
+  - first:
+      213: 1475905964740313036
+    second: Water_pipo_203
+  - first:
+      213: 4138806871408765626
+    second: Water_pipo_204
+  - first:
+      213: -7372960950529895296
+    second: Water_pipo_205
+  - first:
+      213: -6398407325773402579
+    second: Water_pipo_206
+  - first:
+      213: 3286830822596737773
+    second: Water_pipo_207
+  - first:
+      213: -494679165190284602
+    second: Water_pipo_208
+  - first:
+      213: 5257032591028919365
+    second: Water_pipo_209
+  - first:
+      213: 8339320362185761951
+    second: Water_pipo_210
+  - first:
+      213: -8077601168880818965
+    second: Water_pipo_211
+  - first:
+      213: 8646041108258312591
+    second: Water_pipo_212
+  - first:
+      213: -8718754745860823763
+    second: Water_pipo_213
+  - first:
+      213: -8780337647027695150
+    second: Water_pipo_214
+  - first:
+      213: -4843543297765906360
+    second: Water_pipo_215
+  - first:
+      213: 3078845682954047220
+    second: Water_pipo_216
+  - first:
+      213: 3102042069762432678
+    second: Water_pipo_217
+  - first:
+      213: 2570081773698223431
+    second: Water_pipo_218
+  - first:
+      213: 1489798411510477173
+    second: Water_pipo_219
+  - first:
+      213: 4527291796658327448
+    second: Water_pipo_220
+  - first:
+      213: -8292635373494941732
+    second: Water_pipo_221
+  - first:
+      213: 8519460888285432612
+    second: Water_pipo_222
+  - first:
+      213: 6801690977091893057
+    second: Water_pipo_223
+  - first:
+      213: 4274355320849732121
+    second: Water_pipo_224
+  - first:
+      213: -9138230021624281468
+    second: Water_pipo_225
+  - first:
+      213: 5703111050129777126
+    second: Water_pipo_226
+  - first:
+      213: -5504427613569812553
+    second: Water_pipo_227
+  - first:
+      213: 3217027003912810297
+    second: Water_pipo_228
+  - first:
+      213: -339026064966346149
+    second: Water_pipo_229
+  - first:
+      213: -7976471666456335979
+    second: Water_pipo_230
+  - first:
+      213: -7793268412880330863
+    second: Water_pipo_231
+  - first:
+      213: -8998087498181606343
+    second: Water_pipo_232
+  - first:
+      213: 495430675647565790
+    second: Water_pipo_233
+  - first:
+      213: -1745872700767214836
+    second: Water_pipo_234
+  - first:
+      213: -7245143325276770097
+    second: Water_pipo_235
+  - first:
+      213: 5982409489826926547
+    second: Water_pipo_236
+  - first:
+      213: 350992277995342845
+    second: Water_pipo_237
+  - first:
+      213: -572166035873608435
+    second: Water_pipo_238
+  - first:
+      213: 5205229182185125226
+    second: Water_pipo_239
+  - first:
+      213: -5805633502664827776
+    second: Water_pipo_240
+  - first:
+      213: 5383398197139548923
+    second: Water_pipo_241
+  - first:
+      213: -1727793654448199256
+    second: Water_pipo_242
+  - first:
+      213: 5466907994140208584
+    second: Water_pipo_243
+  - first:
+      213: 5116613306163169854
+    second: Water_pipo_244
+  - first:
+      213: 3056835793770246715
+    second: Water_pipo_245
+  - first:
+      213: 2819593755747804705
+    second: Water_pipo_246
+  - first:
+      213: -2360433788406405528
+    second: Water_pipo_247
+  - first:
+      213: 8205923527934494369
+    second: Water_pipo_248
+  - first:
+      213: 555024681600310034
+    second: Water_pipo_249
+  - first:
+      213: 2746179241845100072
+    second: Water_pipo_250
+  - first:
+      213: 435916374916176583
+    second: Water_pipo_251
+  - first:
+      213: 7475224553339732543
+    second: Water_pipo_252
+  - first:
+      213: -6856299558502020040
+    second: Water_pipo_253
+  - first:
+      213: 8896089679582145208
+    second: Water_pipo_254
+  - first:
+      213: -3867195793893273871
+    second: Water_pipo_255
+  - first:
+      213: -9108382350036853180
+    second: Water_pipo_256
+  - first:
+      213: -7190733017724808059
+    second: Water_pipo_257
+  - first:
+      213: -5833756727180931546
+    second: Water_pipo_258
+  - first:
+      213: 5562549391855525159
+    second: Water_pipo_259
+  - first:
+      213: -8578879386531393681
+    second: Water_pipo_260
+  - first:
+      213: -3380433963755376606
+    second: Water_pipo_261
+  - first:
+      213: -3727472237774145990
+    second: Water_pipo_262
+  - first:
+      213: -5164169692851632343
+    second: Water_pipo_263
+  - first:
+      213: 1162285411935035144
+    second: Water_pipo_264
+  - first:
+      213: -2628459555119681408
+    second: Water_pipo_265
+  - first:
+      213: 5124935831848715995
+    second: Water_pipo_266
+  - first:
+      213: 8735650008012998810
+    second: Water_pipo_267
+  - first:
+      213: 4261521364258417659
+    second: Water_pipo_268
+  - first:
+      213: 4184563184529893432
+    second: Water_pipo_269
+  - first:
+      213: -5329789852588759819
+    second: Water_pipo_270
+  - first:
+      213: 4557734354440488209
+    second: Water_pipo_271
+  - first:
+      213: -7557829624588452522
+    second: Water_pipo_272
+  - first:
+      213: 2221512358693369702
+    second: Water_pipo_273
+  - first:
+      213: -7289842929402919173
+    second: Water_pipo_274
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Water_r0_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb9f8a14e9bdb940a0d10c270524059
+      internalID: -584088163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r0_c1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e76b4fd2509b32f4ba552343b22d5116
+      internalID: -1323839024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r0_c2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f387a382fad2963479b2ed3647a98a34
+      internalID: 968093591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r0_c3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4c6977252b5d345997af87360aa058
+      internalID: -366862511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r0_c4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359332f78c2368b46b28c8c229a31e21
+      internalID: -1775007176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r0_c5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f6d3ddf83c145645a460cba67f48304
+      internalID: 261532826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r0_c6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca8f6a0c8a6b6e848b3ee3f39c7aada5
+      internalID: -98241674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r0_c7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1504
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41fa74a681758564296e077494df7057
+      internalID: 1508095792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f5b88fff4c97043828f7edb0dfc898
+      internalID: 1148452441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 065cc3c15b492ef43a3259aae1f09e60
+      internalID: -1954470317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60bb62f2e1d8a9c4b99dd7e68d14638f
+      internalID: -1407720621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e738ffaa72ae6e41b33c040bcdefc08
+      internalID: 641742195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbde0d8d65bffc747bb54c113486e814
+      internalID: 1879553714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4366ee9a7b6358a4189cd9f6ba7c0cc9
+      internalID: 661601206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97dcfa6805fb5624b9ed04848300c724
+      internalID: 449684032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r1_c7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1472
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a7a4a2cfbac1724292474b973d98f0c
+      internalID: -602743640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e1fc7c477428f44b455de16423867a
+      internalID: -305500827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01d5b802c16e93438e8d44cd4a1ed73
+      internalID: 274320277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8461650400b9b6949906fd0828a28503
+      internalID: -1982622582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fcbf3eb41e5376409d53c81be6450a6
+      internalID: -1269765021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 923485d2e1e20bc49a3f4413fcab6052
+      internalID: -708819170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a38fa404b7a869149ad850033629b571
+      internalID: -1663852104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5e5915a387d6c488dbd04c240195b4
+      internalID: -2100172999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Water_r2_c7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1440
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771c7c380d200454784168aa65855e95
+      internalID: -634965236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 09a51e8b98bf22f4597cd8e5a50c49d5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Water_r0_c0: -584088163
+      Water_r0_c1: -1323839024
+      Water_r0_c2: 968093591
+      Water_r0_c3: -366862511
+      Water_r0_c4: -1775007176
+      Water_r0_c5: 261532826
+      Water_r0_c6: -98241674
+      Water_r0_c7: 1508095792
+      Water_r1_c0: 1148452441
+      Water_r1_c1: -1954470317
+      Water_r1_c2: -1407720621
+      Water_r1_c3: 641742195
+      Water_r1_c4: 1879553714
+      Water_r1_c5: 661601206
+      Water_r1_c6: 449684032
+      Water_r1_c7: -602743640
+      Water_r2_c0: -305500827
+      Water_r2_c1: 274320277
+      Water_r2_c2: -1982622582
+      Water_r2_c3: -1269765021
+      Water_r2_c4: -708819170
+      Water_r2_c5: -1663852104
+      Water_r2_c6: -2100172999
+      Water_r2_c7: -634965236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

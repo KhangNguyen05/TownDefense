@@ -1,0 +1,3680 @@
+fileFormatVersion: 2
+guid: de86253b053931c46bb4a785d68389b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2242322412455272016
+    second: VFX_BarrelExplosion_0
+  - first:
+      213: -6983579173510558079
+    second: VFX_BarrelExplosion_1
+  - first:
+      213: -1010063407865963790
+    second: VFX_BarrelExplosion_2
+  - first:
+      213: 4028231713802556244
+    second: VFX_BarrelExplosion_3
+  - first:
+      213: 6136513581434087794
+    second: VFX_BarrelExplosion_4
+  - first:
+      213: 7199916365869277254
+    second: VFX_BarrelExplosion_5
+  - first:
+      213: 8409835996190906705
+    second: VFX_BarrelExplosion_6
+  - first:
+      213: 8509267172670862511
+    second: VFX_BarrelExplosion_7
+  - first:
+      213: 16350665663916417
+    second: VFX_BarrelExplosion_8
+  - first:
+      213: -8913568113117407088
+    second: VFX_BarrelExplosion_9
+  - first:
+      213: -7646573473178855177
+    second: VFX_BarrelExplosion_10
+  - first:
+      213: 3034086611675662322
+    second: VFX_BarrelExplosion_11
+  - first:
+      213: 3720956673840301171
+    second: VFX_BarrelExplosion_12
+  - first:
+      213: 2291850845283871537
+    second: VFX_BarrelExplosion_13
+  - first:
+      213: 8398860992941024385
+    second: VFX_BarrelExplosion_14
+  - first:
+      213: -6430390096039274241
+    second: VFX_BarrelExplosion_15
+  - first:
+      213: -5895332300001475257
+    second: VFX_BarrelExplosion_16
+  - first:
+      213: 8676010281681715827
+    second: VFX_BarrelExplosion_17
+  - first:
+      213: -77363733013059933
+    second: VFX_BarrelExplosion_18
+  - first:
+      213: 592826700265428432
+    second: VFX_BarrelExplosion_19
+  - first:
+      213: 2700910232690297907
+    second: VFX_BarrelExplosion_20
+  - first:
+      213: -9079463144628425342
+    second: VFX_BarrelExplosion_21
+  - first:
+      213: -7331980411449352943
+    second: VFX_BarrelExplosion_22
+  - first:
+      213: 5381022874930452376
+    second: VFX_BarrelExplosion_23
+  - first:
+      213: -1659473863290592060
+    second: VFX_BarrelExplosion_24
+  - first:
+      213: -4831892505936379676
+    second: VFX_BarrelExplosion_25
+  - first:
+      213: -2998500025609151452
+    second: VFX_BarrelExplosion_26
+  - first:
+      213: -979107820392726279
+    second: VFX_BarrelExplosion_27
+  - first:
+      213: -2525385560597591355
+    second: VFX_BarrelExplosion_28
+  - first:
+      213: 6254605407263372937
+    second: VFX_BarrelExplosion_29
+  - first:
+      213: -6808580216498689760
+    second: VFX_BarrelExplosion_30
+  - first:
+      213: -1632830070185263452
+    second: VFX_BarrelExplosion_31
+  - first:
+      213: -196075488466423535
+    second: VFX_BarrelExplosion_32
+  - first:
+      213: -3490424420023795892
+    second: VFX_BarrelExplosion_33
+  - first:
+      213: -7276220172669422174
+    second: VFX_BarrelExplosion_34
+  - first:
+      213: 1687443852098428704
+    second: VFX_BarrelExplosion_35
+  - first:
+      213: -8241193305245546061
+    second: VFX_BarrelExplosion_36
+  - first:
+      213: -8112505773636308842
+    second: VFX_BarrelExplosion_37
+  - first:
+      213: 9118421540009840218
+    second: VFX_BarrelExplosion_38
+  - first:
+      213: 2298020799828902988
+    second: VFX_BarrelExplosion_39
+  - first:
+      213: 4597429221130078100
+    second: VFX_BarrelExplosion_40
+  - first:
+      213: -2895709907047261306
+    second: VFX_BarrelExplosion_41
+  - first:
+      213: 4349108206499566540
+    second: VFX_BarrelExplosion_42
+  - first:
+      213: 6648719237798254461
+    second: VFX_BarrelExplosion_43
+  - first:
+      213: 4433195850022921152
+    second: VFX_BarrelExplosion_44
+  - first:
+      213: 2753666830487389578
+    second: VFX_BarrelExplosion_45
+  - first:
+      213: 2729661988028260097
+    second: VFX_BarrelExplosion_46
+  - first:
+      213: 5750908638742891825
+    second: VFX_BarrelExplosion_47
+  - first:
+      213: 4547517278445138240
+    second: VFX_BarrelExplosion_48
+  - first:
+      213: 5263440318958351440
+    second: VFX_BarrelExplosion_49
+  - first:
+      213: 2427684317304176849
+    second: VFX_BarrelExplosion_50
+  - first:
+      213: 7727733047078800730
+    second: VFX_BarrelExplosion_51
+  - first:
+      213: -3249022778411455259
+    second: VFX_BarrelExplosion_52
+  - first:
+      213: 6847109554324062912
+    second: VFX_BarrelExplosion_53
+  - first:
+      213: -3409746576776760643
+    second: VFX_BarrelExplosion_54
+  - first:
+      213: 8383410392354801731
+    second: VFX_BarrelExplosion_55
+  - first:
+      213: 5052906705813809364
+    second: VFX_BarrelExplosion_56
+  - first:
+      213: -4810938355911008716
+    second: VFX_BarrelExplosion_57
+  - first:
+      213: 3428604822357518725
+    second: VFX_BarrelExplosion_58
+  - first:
+      213: -7441152821093799946
+    second: VFX_BarrelExplosion_59
+  - first:
+      213: 1728279340580857739
+    second: VFX_BarrelExplosion_60
+  - first:
+      213: 7172912306703126724
+    second: VFX_BarrelExplosion_61
+  - first:
+      213: -6511768848104574167
+    second: VFX_BarrelExplosion_62
+  - first:
+      213: 7273585324926680807
+    second: VFX_BarrelExplosion_63
+  - first:
+      213: 4805425229564807025
+    second: VFX_BarrelExplosion_64
+  - first:
+      213: 2335464235650244582
+    second: VFX_BarrelExplosion_65
+  - first:
+      213: 3261744286146961838
+    second: VFX_BarrelExplosion_66
+  - first:
+      213: 3141874233163719222
+    second: VFX_BarrelExplosion_67
+  - first:
+      213: 1952129409076213724
+    second: VFX_BarrelExplosion_68
+  - first:
+      213: -2004087844706639125
+    second: VFX_BarrelExplosion_69
+  - first:
+      213: -7202212094764978687
+    second: VFX_BarrelExplosion_70
+  - first:
+      213: -7876498959815297243
+    second: VFX_BarrelExplosion_71
+  - first:
+      213: 8163250133211138446
+    second: VFX_BarrelExplosion_72
+  - first:
+      213: 4489850056019113719
+    second: VFX_BarrelExplosion_73
+  - first:
+      213: 2715995144176436153
+    second: VFX_BarrelExplosion_74
+  - first:
+      213: -4947830748831520995
+    second: VFX_BarrelExplosion_75
+  - first:
+      213: 7607426568920141832
+    second: VFX_BarrelExplosion_76
+  - first:
+      213: -4466793190143384186
+    second: VFX_BarrelExplosion_77
+  - first:
+      213: 5306211337442351800
+    second: VFX_BarrelExplosion_78
+  - first:
+      213: 8661746967156441603
+    second: VFX_BarrelExplosion_79
+  - first:
+      213: -5387885430332188914
+    second: VFX_BarrelExplosion_80
+  - first:
+      213: 5466613039033765247
+    second: VFX_BarrelExplosion_81
+  - first:
+      213: 8775648190766007779
+    second: VFX_BarrelExplosion_82
+  - first:
+      213: -2321592711729573283
+    second: VFX_BarrelExplosion_83
+  - first:
+      213: 8857002706953926293
+    second: VFX_BarrelExplosion_84
+  - first:
+      213: 4179351567068252457
+    second: VFX_BarrelExplosion_85
+  - first:
+      213: 3461680596703010842
+    second: VFX_BarrelExplosion_86
+  - first:
+      213: -2161137016351917676
+    second: VFX_BarrelExplosion_87
+  - first:
+      213: -4723415715114211085
+    second: VFX_BarrelExplosion_88
+  - first:
+      213: -5416216914867031090
+    second: VFX_BarrelExplosion_89
+  - first:
+      213: -563414297751466554
+    second: VFX_BarrelExplosion_90
+  - first:
+      213: 6461373510007552017
+    second: VFX_BarrelExplosion_91
+  - first:
+      213: -7464547613631711923
+    second: VFX_BarrelExplosion_92
+  - first:
+      213: 6992409739201876292
+    second: VFX_BarrelExplosion_93
+  - first:
+      213: 2272753031652378670
+    second: VFX_BarrelExplosion_94
+  - first:
+      213: -6243468116063865251
+    second: VFX_BarrelExplosion_95
+  - first:
+      213: -7248389845941856860
+    second: VFX_BarrelExplosion_96
+  - first:
+      213: 7586055864453831191
+    second: VFX_BarrelExplosion_97
+  - first:
+      213: -2907382826233593140
+    second: VFX_BarrelExplosion_98
+  - first:
+      213: -1956886685663687114
+    second: VFX_BarrelExplosion_99
+  - first:
+      213: 7488541548254929449
+    second: VFX_BarrelExplosion_100
+  - first:
+      213: 379675608680332154
+    second: VFX_BarrelExplosion_101
+  - first:
+      213: -4270694667504531501
+    second: VFX_BarrelExplosion_102
+  - first:
+      213: -5444995193357409376
+    second: VFX_BarrelExplosion_103
+  - first:
+      213: -3330813766083410131
+    second: VFX_BarrelExplosion_104
+  - first:
+      213: 380619889558292059
+    second: VFX_BarrelExplosion_105
+  - first:
+      213: -966813202563386525
+    second: VFX_BarrelExplosion_106
+  - first:
+      213: 8224752593497351930
+    second: VFX_BarrelExplosion_107
+  - first:
+      213: 3262390340374266457
+    second: VFX_BarrelExplosion_108
+  - first:
+      213: 6761585277048397896
+    second: VFX_BarrelExplosion_109
+  - first:
+      213: 3561555559467971779
+    second: VFX_BarrelExplosion_110
+  - first:
+      213: -3503954881335379595
+    second: VFX_BarrelExplosion_111
+  - first:
+      213: 156127768682547585
+    second: VFX_BarrelExplosion_112
+  - first:
+      213: 2799848334165530771
+    second: VFX_BarrelExplosion_113
+  - first:
+      213: 3548440790986621361
+    second: VFX_BarrelExplosion_114
+  - first:
+      213: 514718347986557338
+    second: VFX_BarrelExplosion_115
+  - first:
+      213: 7905641879951298943
+    second: VFX_BarrelExplosion_116
+  - first:
+      213: 4250133178161664486
+    second: VFX_BarrelExplosion_117
+  - first:
+      213: -7041474093909886740
+    second: VFX_BarrelExplosion_118
+  - first:
+      213: 634021039676715949
+    second: VFX_BarrelExplosion_119
+  - first:
+      213: -2098746898243478512
+    second: VFX_BarrelExplosion_120
+  - first:
+      213: 966823587152468807
+    second: VFX_BarrelExplosion_121
+  - first:
+      213: 6254455121791580611
+    second: VFX_BarrelExplosion_122
+  - first:
+      213: 297615558130497409
+    second: VFX_BarrelExplosion_123
+  - first:
+      213: -1961034693402562680
+    second: VFX_BarrelExplosion_124
+  - first:
+      213: 6582990408133224340
+    second: VFX_BarrelExplosion_125
+  - first:
+      213: 6089735294633782282
+    second: VFX_BarrelExplosion_126
+  - first:
+      213: 5120197623260345413
+    second: VFX_BarrelExplosion_127
+  - first:
+      213: 8370346877545995979
+    second: VFX_BarrelExplosion_128
+  - first:
+      213: -3479337087534910014
+    second: VFX_BarrelExplosion_129
+  - first:
+      213: 5103166358801976433
+    second: VFX_BarrelExplosion_130
+  - first:
+      213: -4858237144027127152
+    second: VFX_BarrelExplosion_131
+  - first:
+      213: 3572201292177714533
+    second: VFX_BarrelExplosion_132
+  - first:
+      213: 209242379709230375
+    second: VFX_BarrelExplosion_133
+  - first:
+      213: 1388189820215603837
+    second: VFX_BarrelExplosion_134
+  - first:
+      213: -8681135646707170804
+    second: VFX_BarrelExplosion_135
+  - first:
+      213: 7759322262162362548
+    second: VFX_BarrelExplosion_136
+  - first:
+      213: -5909636325662113917
+    second: VFX_BarrelExplosion_137
+  - first:
+      213: 2406556137611581756
+    second: VFX_BarrelExplosion_138
+  - first:
+      213: -8303680747342284899
+    second: VFX_BarrelExplosion_139
+  - first:
+      213: 7941939803469621955
+    second: VFX_BarrelExplosion_140
+  - first:
+      213: 2462473140433165133
+    second: VFX_BarrelExplosion_141
+  - first:
+      213: -7618891551734780282
+    second: VFX_BarrelExplosion_142
+  - first:
+      213: -6121760274679174402
+    second: VFX_BarrelExplosion_143
+  - first:
+      213: 3938260332319381278
+    second: VFX_BarrelExplosion_144
+  - first:
+      213: 707713064885652480
+    second: VFX_BarrelExplosion_145
+  - first:
+      213: 2438552469508169099
+    second: VFX_BarrelExplosion_146
+  - first:
+      213: -5861232390690755497
+    second: VFX_BarrelExplosion_147
+  - first:
+      213: 8204070317952897278
+    second: VFX_BarrelExplosion_148
+  - first:
+      213: -1515805721926059451
+    second: VFX_BarrelExplosion_149
+  - first:
+      213: 2398747496365088250
+    second: VFX_BarrelExplosion_150
+  - first:
+      213: -6696856633815444363
+    second: VFX_BarrelExplosion_151
+  - first:
+      213: 2688112698910326691
+    second: VFX_BarrelExplosion_152
+  - first:
+      213: -8637366211501250436
+    second: VFX_BarrelExplosion_153
+  - first:
+      213: -8590317019851522680
+    second: VFX_BarrelExplosion_154
+  - first:
+      213: 8886996866466759404
+    second: VFX_BarrelExplosion_155
+  - first:
+      213: -8834097313504303316
+    second: VFX_BarrelExplosion_156
+  - first:
+      213: 4133470505441309144
+    second: VFX_BarrelExplosion_157
+  - first:
+      213: 8499158798241281214
+    second: VFX_BarrelExplosion_158
+  - first:
+      213: 4772126803549316030
+    second: VFX_BarrelExplosion_159
+  - first:
+      213: 1319451070546189326
+    second: VFX_BarrelExplosion_160
+  - first:
+      213: 678364799611547016
+    second: VFX_BarrelExplosion_161
+  - first:
+      213: 2491972107313840613
+    second: VFX_BarrelExplosion_162
+  - first:
+      213: -8002602738467644341
+    second: VFX_BarrelExplosion_163
+  - first:
+      213: -4413204509275052491
+    second: VFX_BarrelExplosion_164
+  - first:
+      213: 7909084211525254051
+    second: VFX_BarrelExplosion_165
+  - first:
+      213: 3054911821745236830
+    second: VFX_BarrelExplosion_166
+  - first:
+      213: -5337261291440649420
+    second: VFX_BarrelExplosion_167
+  - first:
+      213: 8547861973750269801
+    second: VFX_BarrelExplosion_168
+  - first:
+      213: -7478355618625907903
+    second: VFX_BarrelExplosion_169
+  - first:
+      213: 2398855626527430627
+    second: VFX_BarrelExplosion_170
+  - first:
+      213: 2321098683295372088
+    second: VFX_BarrelExplosion_171
+  - first:
+      213: -8074460372435601839
+    second: VFX_BarrelExplosion_172
+  - first:
+      213: 5926297527587389383
+    second: VFX_BarrelExplosion_173
+  - first:
+      213: -3630607202297747902
+    second: VFX_BarrelExplosion_174
+  - first:
+      213: 5555342525658535985
+    second: VFX_BarrelExplosion_175
+  - first:
+      213: 4791198534662871202
+    second: VFX_BarrelExplosion_176
+  - first:
+      213: 5980297045893249370
+    second: VFX_BarrelExplosion_177
+  - first:
+      213: 7723582267263405399
+    second: VFX_BarrelExplosion_178
+  - first:
+      213: 6461727675920854386
+    second: VFX_BarrelExplosion_179
+  - first:
+      213: -2576256322751839907
+    second: VFX_BarrelExplosion_180
+  - first:
+      213: 8483381535776830071
+    second: VFX_BarrelExplosion_181
+  - first:
+      213: -5795736208852084290
+    second: VFX_BarrelExplosion_182
+  - first:
+      213: -8261592940814123986
+    second: VFX_BarrelExplosion_183
+  - first:
+      213: 911847782679297695
+    second: VFX_BarrelExplosion_184
+  - first:
+      213: -3101175969947243928
+    second: VFX_BarrelExplosion_185
+  - first:
+      213: 7325256752087543518
+    second: VFX_BarrelExplosion_186
+  - first:
+      213: -3027344554305351843
+    second: VFX_BarrelExplosion_187
+  - first:
+      213: 4033228111447581957
+    second: VFX_BarrelExplosion_188
+  - first:
+      213: 2499561047509029981
+    second: VFX_BarrelExplosion_189
+  - first:
+      213: 62475659216938175
+    second: VFX_BarrelExplosion_190
+  - first:
+      213: -435015772741121344
+    second: VFX_BarrelExplosion_191
+  - first:
+      213: 854871060126664694
+    second: VFX_BarrelExplosion_192
+  - first:
+      213: -2497902064870383797
+    second: VFX_BarrelExplosion_193
+  - first:
+      213: -4380674133706491135
+    second: VFX_BarrelExplosion_194
+  - first:
+      213: 3838421158188732935
+    second: VFX_BarrelExplosion_195
+  - first:
+      213: 4106988023553706775
+    second: VFX_BarrelExplosion_196
+  - first:
+      213: 1266101022508611511
+    second: VFX_BarrelExplosion_197
+  - first:
+      213: 5280754955143097139
+    second: VFX_BarrelExplosion_198
+  - first:
+      213: -8936212024025020744
+    second: VFX_BarrelExplosion_199
+  - first:
+      213: 2579107254673149290
+    second: VFX_BarrelExplosion_200
+  - first:
+      213: -4026751778092056418
+    second: VFX_BarrelExplosion_201
+  - first:
+      213: -8799702227243940784
+    second: VFX_BarrelExplosion_202
+  - first:
+      213: 729789071110246051
+    second: VFX_BarrelExplosion_203
+  - first:
+      213: -8390331384323625065
+    second: VFX_BarrelExplosion_204
+  - first:
+      213: -1994495253855299843
+    second: VFX_BarrelExplosion_205
+  - first:
+      213: -6014953792580964682
+    second: VFX_BarrelExplosion_206
+  - first:
+      213: -6331386657503879799
+    second: VFX_BarrelExplosion_207
+  - first:
+      213: 7963507283356674293
+    second: VFX_BarrelExplosion_208
+  - first:
+      213: -4234055411949144747
+    second: VFX_BarrelExplosion_209
+  - first:
+      213: 6765081236158187031
+    second: VFX_BarrelExplosion_210
+  - first:
+      213: -7275144156506758800
+    second: VFX_BarrelExplosion_211
+  - first:
+      213: -3734532953591012834
+    second: VFX_BarrelExplosion_212
+  - first:
+      213: 1057433920223462040
+    second: VFX_BarrelExplosion_213
+  - first:
+      213: 2558323717776904568
+    second: VFX_BarrelExplosion_214
+  - first:
+      213: -8466865385749610396
+    second: VFX_BarrelExplosion_215
+  - first:
+      213: 1505364669306464091
+    second: VFX_BarrelExplosion_216
+  - first:
+      213: -5862214194445560007
+    second: VFX_BarrelExplosion_217
+  - first:
+      213: -9054909994429653596
+    second: VFX_BarrelExplosion_218
+  - first:
+      213: 3912648472096022705
+    second: VFX_BarrelExplosion_219
+  - first:
+      213: -8193799465998647149
+    second: VFX_BarrelExplosion_220
+  - first:
+      213: 6462479376191600772
+    second: VFX_BarrelExplosion_221
+  - first:
+      213: 503364735979087875
+    second: VFX_BarrelExplosion_222
+  - first:
+      213: -2185916944641746520
+    second: VFX_BarrelExplosion_223
+  - first:
+      213: -2114153983241231437
+    second: VFX_BarrelExplosion_224
+  - first:
+      213: 4887739631566233094
+    second: VFX_BarrelExplosion_225
+  - first:
+      213: -6976787490757437317
+    second: VFX_BarrelExplosion_226
+  - first:
+      213: 2066308655056552281
+    second: VFX_BarrelExplosion_227
+  - first:
+      213: 1722043043536670025
+    second: VFX_BarrelExplosion_228
+  - first:
+      213: 5392948595315824069
+    second: VFX_BarrelExplosion_229
+  - first:
+      213: 8098249095086643932
+    second: VFX_BarrelExplosion_230
+  - first:
+      213: -8639853864281959137
+    second: VFX_BarrelExplosion_231
+  - first:
+      213: 5642395525315313603
+    second: VFX_BarrelExplosion_232
+  - first:
+      213: 4976344309622804292
+    second: VFX_BarrelExplosion_233
+  - first:
+      213: -2993644823133016201
+    second: VFX_BarrelExplosion_234
+  - first:
+      213: -5697406158934668056
+    second: VFX_BarrelExplosion_235
+  - first:
+      213: -7305136887507943372
+    second: VFX_BarrelExplosion_236
+  - first:
+      213: -1024673940698155186
+    second: VFX_BarrelExplosion_237
+  - first:
+      213: 8714159328288646622
+    second: VFX_BarrelExplosion_238
+  - first:
+      213: -446711297905272636
+    second: VFX_BarrelExplosion_239
+  - first:
+      213: -1122767082075862751
+    second: VFX_BarrelExplosion_240
+  - first:
+      213: 4575572022777489108
+    second: VFX_BarrelExplosion_241
+  - first:
+      213: -3532578380537085429
+    second: VFX_BarrelExplosion_242
+  - first:
+      213: -9112232741082288341
+    second: VFX_BarrelExplosion_243
+  - first:
+      213: -5719430532968128899
+    second: VFX_BarrelExplosion_244
+  - first:
+      213: 8119145405387391450
+    second: VFX_BarrelExplosion_245
+  - first:
+      213: -1153610115031030416
+    second: VFX_BarrelExplosion_246
+  - first:
+      213: 28187956246767287
+    second: VFX_BarrelExplosion_247
+  - first:
+      213: 1399039159099149725
+    second: VFX_BarrelExplosion_248
+  - first:
+      213: -6745091999227577818
+    second: VFX_BarrelExplosion_249
+  - first:
+      213: 8494857146167104258
+    second: VFX_BarrelExplosion_250
+  - first:
+      213: 7334776586313032450
+    second: VFX_BarrelExplosion_251
+  - first:
+      213: -8656282064289440146
+    second: VFX_BarrelExplosion_252
+  - first:
+      213: 9040035702499450375
+    second: VFX_BarrelExplosion_253
+  - first:
+      213: 4834231953401656696
+    second: VFX_BarrelExplosion_254
+  - first:
+      213: -3778599498658697088
+    second: VFX_BarrelExplosion_255
+  - first:
+      213: 2955715264664289035
+    second: VFX_BarrelExplosion_256
+  - first:
+      213: 3853876083980778808
+    second: VFX_BarrelExplosion_257
+  - first:
+      213: 1141800350331573438
+    second: VFX_BarrelExplosion_258
+  - first:
+      213: 3513050452135216764
+    second: VFX_BarrelExplosion_259
+  - first:
+      213: 3986271762419622069
+    second: VFX_BarrelExplosion_260
+  - first:
+      213: 5031675013788774285
+    second: VFX_BarrelExplosion_261
+  - first:
+      213: 3527817141120809364
+    second: VFX_BarrelExplosion_262
+  - first:
+      213: 1800539889931796944
+    second: VFX_BarrelExplosion_263
+  - first:
+      213: -1681428202336259093
+    second: VFX_BarrelExplosion_264
+  - first:
+      213: -687343827596595234
+    second: VFX_BarrelExplosion_265
+  - first:
+      213: 231385632319432171
+    second: VFX_BarrelExplosion_266
+  - first:
+      213: -2676588834620525773
+    second: VFX_BarrelExplosion_267
+  - first:
+      213: 6012453884742318101
+    second: VFX_BarrelExplosion_268
+  - first:
+      213: -2531366126354511569
+    second: VFX_BarrelExplosion_269
+  - first:
+      213: 9150442557084480157
+    second: VFX_BarrelExplosion_270
+  - first:
+      213: 1470974741569808279
+    second: VFX_BarrelExplosion_271
+  - first:
+      213: -240498413153895265
+    second: VFX_BarrelExplosion_272
+  - first:
+      213: -3856277226597144167
+    second: VFX_BarrelExplosion_273
+  - first:
+      213: -1288378814158191029
+    second: VFX_BarrelExplosion_274
+  - first:
+      213: 3278698880888378028
+    second: VFX_BarrelExplosion_275
+  - first:
+      213: 5597782258590572638
+    second: VFX_BarrelExplosion_276
+  - first:
+      213: -1431112227750303867
+    second: VFX_BarrelExplosion_277
+  - first:
+      213: -1935195805067982682
+    second: VFX_BarrelExplosion_278
+  - first:
+      213: -4034924000893861485
+    second: VFX_BarrelExplosion_279
+  - first:
+      213: 2161137986443845991
+    second: VFX_BarrelExplosion_280
+  - first:
+      213: 7483734416619412719
+    second: VFX_BarrelExplosion_281
+  - first:
+      213: 5974291865371712807
+    second: VFX_BarrelExplosion_282
+  - first:
+      213: 7542939433632724879
+    second: VFX_BarrelExplosion_283
+  - first:
+      213: -2154186381358231872
+    second: VFX_BarrelExplosion_284
+  - first:
+      213: 3553125889537689053
+    second: VFX_BarrelExplosion_285
+  - first:
+      213: -4315563946709611536
+    second: VFX_BarrelExplosion_286
+  - first:
+      213: -8346833308153144
+    second: VFX_BarrelExplosion_287
+  - first:
+      213: 6629045565185923211
+    second: VFX_BarrelExplosion_288
+  - first:
+      213: -4175793968353512541
+    second: VFX_BarrelExplosion_289
+  - first:
+      213: 7357922074947551762
+    second: VFX_BarrelExplosion_290
+  - first:
+      213: -2326795068743654619
+    second: VFX_BarrelExplosion_291
+  - first:
+      213: -5406268670616104634
+    second: VFX_BarrelExplosion_292
+  - first:
+      213: -1953235027926839153
+    second: VFX_BarrelExplosion_293
+  - first:
+      213: -6983766027502347007
+    second: VFX_BarrelExplosion_294
+  - first:
+      213: 9157589635013031685
+    second: VFX_BarrelExplosion_295
+  - first:
+      213: 2139852480383999338
+    second: VFX_BarrelExplosion_296
+  - first:
+      213: -8690481048423351589
+    second: VFX_BarrelExplosion_297
+  - first:
+      213: -7131313709583747218
+    second: VFX_BarrelExplosion_298
+  - first:
+      213: -7626142884134892227
+    second: VFX_BarrelExplosion_299
+  - first:
+      213: -6633614730675516710
+    second: VFX_BarrelExplosion_300
+  - first:
+      213: 3157779952478230825
+    second: VFX_BarrelExplosion_301
+  - first:
+      213: -3620599059570224531
+    second: VFX_BarrelExplosion_302
+  - first:
+      213: 7364464439311078471
+    second: VFX_BarrelExplosion_303
+  - first:
+      213: -8217931462592357424
+    second: VFX_BarrelExplosion_304
+  - first:
+      213: 5234777776116947795
+    second: VFX_BarrelExplosion_305
+  - first:
+      213: -4770180715961632701
+    second: VFX_BarrelExplosion_306
+  - first:
+      213: 5872610891899023560
+    second: VFX_BarrelExplosion_307
+  - first:
+      213: 1359361263729115934
+    second: VFX_BarrelExplosion_308
+  - first:
+      213: 6572580553023814180
+    second: VFX_BarrelExplosion_309
+  - first:
+      213: -7250787878576783099
+    second: VFX_BarrelExplosion_310
+  - first:
+      213: -6121480357288742478
+    second: VFX_BarrelExplosion_311
+  - first:
+      213: -6950211080610105474
+    second: VFX_BarrelExplosion_312
+  - first:
+      213: -3540543542810974830
+    second: VFX_BarrelExplosion_313
+  - first:
+      213: -5503656785063714853
+    second: VFX_BarrelExplosion_314
+  - first:
+      213: -6211361711101680786
+    second: VFX_BarrelExplosion_315
+  - first:
+      213: -6201730680009428989
+    second: VFX_BarrelExplosion_316
+  - first:
+      213: 4086942260623738243
+    second: VFX_BarrelExplosion_317
+  - first:
+      213: -1534353207310130739
+    second: VFX_BarrelExplosion_318
+  - first:
+      213: -1879551674945918457
+    second: VFX_BarrelExplosion_319
+  - first:
+      213: -3845053236172056331
+    second: VFX_BarrelExplosion_320
+  - first:
+      213: -236199062860928958
+    second: VFX_BarrelExplosion_321
+  - first:
+      213: 2354821228495858654
+    second: VFX_BarrelExplosion_322
+  - first:
+      213: 5170075490655225431
+    second: VFX_BarrelExplosion_323
+  - first:
+      213: 550476753191067806
+    second: VFX_BarrelExplosion_324
+  - first:
+      213: -3133202751430807365
+    second: VFX_BarrelExplosion_325
+  - first:
+      213: 5489265562117067193
+    second: VFX_BarrelExplosion_326
+  - first:
+      213: -3282127043228448741
+    second: VFX_BarrelExplosion_327
+  - first:
+      213: -8520446959288672374
+    second: VFX_BarrelExplosion_328
+  - first:
+      213: -3362467683110417059
+    second: VFX_BarrelExplosion_329
+  - first:
+      213: 809998383492818571
+    second: VFX_BarrelExplosion_330
+  - first:
+      213: 4521377889427812389
+    second: VFX_BarrelExplosion_331
+  - first:
+      213: 8320443960718956301
+    second: VFX_BarrelExplosion_332
+  - first:
+      213: 6980088737930624691
+    second: VFX_BarrelExplosion_333
+  - first:
+      213: -435683479768497945
+    second: VFX_BarrelExplosion_334
+  - first:
+      213: 4569760912817962999
+    second: VFX_BarrelExplosion_335
+  - first:
+      213: 5651642907542166649
+    second: VFX_BarrelExplosion_336
+  - first:
+      213: -4038356741388555418
+    second: VFX_BarrelExplosion_337
+  - first:
+      213: -4513411820473870151
+    second: VFX_BarrelExplosion_338
+  - first:
+      213: 9193834542029881269
+    second: VFX_BarrelExplosion_339
+  - first:
+      213: 1194882681206082113
+    second: VFX_BarrelExplosion_340
+  - first:
+      213: -2223065401601735643
+    second: VFX_BarrelExplosion_341
+  - first:
+      213: 3353471854561292946
+    second: VFX_BarrelExplosion_342
+  - first:
+      213: 5611299380488832928
+    second: VFX_BarrelExplosion_343
+  - first:
+      213: -429769450757309059
+    second: VFX_BarrelExplosion_344
+  - first:
+      213: -4091869528991720198
+    second: VFX_BarrelExplosion_345
+  - first:
+      213: -7175012103417621867
+    second: VFX_BarrelExplosion_346
+  - first:
+      213: 6968489445904327249
+    second: VFX_BarrelExplosion_347
+  - first:
+      213: 984148893032286784
+    second: VFX_BarrelExplosion_348
+  - first:
+      213: -1235936157406737818
+    second: VFX_BarrelExplosion_349
+  - first:
+      213: 3266486986143089814
+    second: VFX_BarrelExplosion_350
+  - first:
+      213: -6681189146498768228
+    second: VFX_BarrelExplosion_351
+  - first:
+      213: 370228045674169388
+    second: VFX_BarrelExplosion_352
+  - first:
+      213: -3075955526870396834
+    second: VFX_BarrelExplosion_353
+  - first:
+      213: -859753087727116050
+    second: VFX_BarrelExplosion_354
+  - first:
+      213: -9005597253466884525
+    second: VFX_BarrelExplosion_355
+  - first:
+      213: 1365134612455251310
+    second: VFX_BarrelExplosion_356
+  - first:
+      213: 8210185352544478372
+    second: VFX_BarrelExplosion_357
+  - first:
+      213: -717631271147351290
+    second: VFX_BarrelExplosion_358
+  - first:
+      213: -7679708219483346741
+    second: VFX_BarrelExplosion_359
+  - first:
+      213: -3485992997247962844
+    second: VFX_BarrelExplosion_360
+  - first:
+      213: 5381168937310008796
+    second: VFX_BarrelExplosion_361
+  - first:
+      213: -6402125366165874210
+    second: VFX_BarrelExplosion_362
+  - first:
+      213: -8735588988111922818
+    second: VFX_BarrelExplosion_363
+  - first:
+      213: -5060936470994503940
+    second: VFX_BarrelExplosion_364
+  - first:
+      213: 6986571987689007493
+    second: VFX_BarrelExplosion_365
+  - first:
+      213: -202837547513809002
+    second: VFX_BarrelExplosion_366
+  - first:
+      213: -5692569807449457975
+    second: VFX_BarrelExplosion_367
+  - first:
+      213: -5420531015394148302
+    second: VFX_BarrelExplosion_368
+  - first:
+      213: -5228775485466884712
+    second: VFX_BarrelExplosion_369
+  - first:
+      213: -4594399350930079056
+    second: VFX_BarrelExplosion_370
+  - first:
+      213: -735809276389861399
+    second: VFX_BarrelExplosion_371
+  - first:
+      213: -6670589791966790034
+    second: VFX_BarrelExplosion_372
+  - first:
+      213: -4585987295049524391
+    second: VFX_BarrelExplosion_373
+  - first:
+      213: 6245963291504630763
+    second: VFX_BarrelExplosion_374
+  - first:
+      213: -3209901156064776598
+    second: VFX_BarrelExplosion_375
+  - first:
+      213: -6658276554421626882
+    second: VFX_BarrelExplosion_376
+  - first:
+      213: -5178589095243500677
+    second: VFX_BarrelExplosion_377
+  - first:
+      213: -3522541436752632654
+    second: VFX_BarrelExplosion_378
+  - first:
+      213: -1376689386662099433
+    second: VFX_BarrelExplosion_379
+  - first:
+      213: 2431725971775118477
+    second: VFX_BarrelExplosion_380
+  - first:
+      213: -8817701903146468595
+    second: VFX_BarrelExplosion_381
+  - first:
+      213: -1339609849593808339
+    second: VFX_BarrelExplosion_382
+  - first:
+      213: 253021764735655342
+    second: VFX_BarrelExplosion_383
+  - first:
+      213: 6426821859387491639
+    second: VFX_BarrelExplosion_384
+  - first:
+      213: -719107261787358933
+    second: VFX_BarrelExplosion_385
+  - first:
+      213: -389146444752992046
+    second: VFX_BarrelExplosion_386
+  - first:
+      213: -6732812164869518526
+    second: VFX_BarrelExplosion_387
+  - first:
+      213: -4061221310405868043
+    second: VFX_BarrelExplosion_388
+  - first:
+      213: -1411495060790163698
+    second: VFX_BarrelExplosion_389
+  - first:
+      213: -3376036544211090081
+    second: VFX_BarrelExplosion_390
+  - first:
+      213: -4512791026816001200
+    second: VFX_BarrelExplosion_391
+  - first:
+      213: -3248616954840724298
+    second: VFX_BarrelExplosion_392
+  - first:
+      213: -5363906169075842987
+    second: VFX_BarrelExplosion_393
+  - first:
+      213: 6095063800443527461
+    second: VFX_BarrelExplosion_394
+  - first:
+      213: 2787858746865881674
+    second: VFX_BarrelExplosion_395
+  - first:
+      213: 4163321699470976182
+    second: VFX_BarrelExplosion_396
+  - first:
+      213: 7519139846703654601
+    second: VFX_BarrelExplosion_397
+  - first:
+      213: 8048415930547372789
+    second: VFX_BarrelExplosion_398
+  - first:
+      213: -8679544138184541467
+    second: VFX_BarrelExplosion_399
+  - first:
+      213: -1532421758244714235
+    second: VFX_BarrelExplosion_400
+  - first:
+      213: -8445736790403907057
+    second: VFX_BarrelExplosion_401
+  - first:
+      213: -8547749156945846156
+    second: VFX_BarrelExplosion_402
+  - first:
+      213: -4867468692383044648
+    second: VFX_BarrelExplosion_403
+  - first:
+      213: -3714727866246164542
+    second: VFX_BarrelExplosion_404
+  - first:
+      213: -4839959151856646142
+    second: VFX_BarrelExplosion_405
+  - first:
+      213: -1775988365834966258
+    second: VFX_BarrelExplosion_406
+  - first:
+      213: 5158194989677390151
+    second: VFX_BarrelExplosion_407
+  - first:
+      213: -294567941670179967
+    second: VFX_BarrelExplosion_408
+  - first:
+      213: 2891055552272544119
+    second: VFX_BarrelExplosion_409
+  - first:
+      213: 3373605016089262406
+    second: VFX_BarrelExplosion_410
+  - first:
+      213: 2653720409549199761
+    second: VFX_BarrelExplosion_411
+  - first:
+      213: -4529833097111613268
+    second: VFX_BarrelExplosion_412
+  - first:
+      213: -3605423826737406680
+    second: VFX_BarrelExplosion_413
+  - first:
+      213: 1501138870390850059
+    second: VFX_BarrelExplosion_414
+  - first:
+      213: 8999610976274456964
+    second: VFX_BarrelExplosion_415
+  - first:
+      213: -1309939140348930735
+    second: VFX_BarrelExplosion_416
+  - first:
+      213: 4357645656012270275
+    second: VFX_BarrelExplosion_417
+  - first:
+      213: -3399009501245751936
+    second: VFX_BarrelExplosion_418
+  - first:
+      213: 3787328741277521275
+    second: VFX_BarrelExplosion_419
+  - first:
+      213: -3984558109677350928
+    second: VFX_BarrelExplosion_420
+  - first:
+      213: -8442711280912709963
+    second: VFX_BarrelExplosion_421
+  - first:
+      213: -6720096502949084969
+    second: VFX_BarrelExplosion_422
+  - first:
+      213: -6823715999626732141
+    second: VFX_BarrelExplosion_423
+  - first:
+      213: -8460609894842938054
+    second: VFX_BarrelExplosion_424
+  - first:
+      213: -6500735632501930541
+    second: VFX_BarrelExplosion_425
+  - first:
+      213: -4674149059481258277
+    second: VFX_BarrelExplosion_426
+  - first:
+      213: -8335093197392187493
+    second: VFX_BarrelExplosion_427
+  - first:
+      213: 3549036891053313628
+    second: VFX_BarrelExplosion_428
+  - first:
+      213: -978978273468634521
+    second: VFX_BarrelExplosion_429
+  - first:
+      213: 3418339545803403675
+    second: VFX_BarrelExplosion_430
+  - first:
+      213: 8496150126341199584
+    second: VFX_BarrelExplosion_431
+  - first:
+      213: 2243615957163967801
+    second: VFX_BarrelExplosion_432
+  - first:
+      213: -4619442762407767992
+    second: VFX_BarrelExplosion_433
+  - first:
+      213: -6044584468806110828
+    second: VFX_BarrelExplosion_434
+  - first:
+      213: 8130879651064303341
+    second: VFX_BarrelExplosion_435
+  - first:
+      213: -4767592600855522665
+    second: VFX_BarrelExplosion_436
+  - first:
+      213: -3661812699822697239
+    second: VFX_BarrelExplosion_437
+  - first:
+      213: -7126462383905399815
+    second: VFX_BarrelExplosion_438
+  - first:
+      213: -7241888034658068625
+    second: VFX_BarrelExplosion_439
+  - first:
+      213: 108158030569755998
+    second: VFX_BarrelExplosion_440
+  - first:
+      213: 1483751189027685726
+    second: VFX_BarrelExplosion_441
+  - first:
+      213: 8303298872561336464
+    second: VFX_BarrelExplosion_442
+  - first:
+      213: -1360996975718672824
+    second: VFX_BarrelExplosion_443
+  - first:
+      213: 1977173515085844779
+    second: VFX_BarrelExplosion_444
+  - first:
+      213: 2471809579862746900
+    second: VFX_BarrelExplosion_445
+  - first:
+      213: -1584721135219020876
+    second: VFX_BarrelExplosion_446
+  - first:
+      213: -8489184390905300367
+    second: VFX_BarrelExplosion_447
+  - first:
+      213: -6645989554799786047
+    second: VFX_BarrelExplosion_448
+  - first:
+      213: 65815307651222114
+    second: VFX_BarrelExplosion_449
+  - first:
+      213: -8987673311456625332
+    second: VFX_BarrelExplosion_450
+  - first:
+      213: -8330552157639951754
+    second: VFX_BarrelExplosion_451
+  - first:
+      213: -3291091316928284378
+    second: VFX_BarrelExplosion_452
+  - first:
+      213: 9187145924716789038
+    second: VFX_BarrelExplosion_453
+  - first:
+      213: 4570827207488478721
+    second: VFX_BarrelExplosion_454
+  - first:
+      213: 7421217418565565678
+    second: VFX_BarrelExplosion_455
+  - first:
+      213: 500127962497203396
+    second: VFX_BarrelExplosion_456
+  - first:
+      213: -2844636146257550180
+    second: VFX_BarrelExplosion_457
+  - first:
+      213: -2395943366083913785
+    second: VFX_BarrelExplosion_458
+  - first:
+      213: 557426520026338535
+    second: VFX_BarrelExplosion_459
+  - first:
+      213: -4553774013960803160
+    second: VFX_BarrelExplosion_460
+  - first:
+      213: -6951184780093295045
+    second: VFX_BarrelExplosion_461
+  - first:
+      213: 6271641937641051016
+    second: VFX_BarrelExplosion_462
+  - first:
+      213: 4458029392568055277
+    second: VFX_BarrelExplosion_463
+  - first:
+      213: -9196941885323270426
+    second: VFX_BarrelExplosion_464
+  - first:
+      213: 14674820058538811
+    second: VFX_BarrelExplosion_465
+  - first:
+      213: -658425659117643777
+    second: VFX_BarrelExplosion_466
+  - first:
+      213: -7405560356144854235
+    second: VFX_BarrelExplosion_467
+  - first:
+      213: 4154286520101273338
+    second: VFX_BarrelExplosion_468
+  - first:
+      213: -5502349839789825805
+    second: VFX_BarrelExplosion_469
+  - first:
+      213: -2556629285352574001
+    second: VFX_BarrelExplosion_470
+  - first:
+      213: 5976418260210340057
+    second: VFX_BarrelExplosion_471
+  - first:
+      213: -4226495013180277563
+    second: VFX_BarrelExplosion_472
+  - first:
+      213: 1672799474452347884
+    second: VFX_BarrelExplosion_473
+  - first:
+      213: 7223685352593533482
+    second: VFX_BarrelExplosion_474
+  - first:
+      213: 8984801055621791643
+    second: VFX_BarrelExplosion_475
+  - first:
+      213: 6029072808841923074
+    second: VFX_BarrelExplosion_476
+  - first:
+      213: -1442453960113094825
+    second: VFX_BarrelExplosion_477
+  - first:
+      213: 2328327761655631758
+    second: VFX_BarrelExplosion_478
+  - first:
+      213: 4058282381658533092
+    second: VFX_BarrelExplosion_479
+  - first:
+      213: -6510966868129536374
+    second: VFX_BarrelExplosion_480
+  - first:
+      213: -1779948119283961802
+    second: VFX_BarrelExplosion_481
+  - first:
+      213: 5138170392066491341
+    second: VFX_BarrelExplosion_482
+  - first:
+      213: -2107645667762444900
+    second: VFX_BarrelExplosion_483
+  - first:
+      213: 4576931565830745947
+    second: VFX_BarrelExplosion_484
+  - first:
+      213: 8932549323914101236
+    second: VFX_BarrelExplosion_485
+  - first:
+      213: 7814525578446573260
+    second: VFX_BarrelExplosion_486
+  - first:
+      213: 6446770751926647903
+    second: VFX_BarrelExplosion_487
+  - first:
+      213: -8985294797470962215
+    second: VFX_BarrelExplosion_488
+  - first:
+      213: -5113762270527896692
+    second: VFX_BarrelExplosion_489
+  - first:
+      213: 4564281666884523895
+    second: VFX_BarrelExplosion_490
+  - first:
+      213: 6272193141554535031
+    second: VFX_BarrelExplosion_491
+  - first:
+      213: 7113309668204741419
+    second: VFX_BarrelExplosion_492
+  - first:
+      213: -5014712708906069082
+    second: VFX_BarrelExplosion_493
+  - first:
+      213: 497829147801953938
+    second: VFX_BarrelExplosion_494
+  - first:
+      213: 2863468226051739680
+    second: VFX_BarrelExplosion_495
+  - first:
+      213: -7522728390841788357
+    second: VFX_BarrelExplosion_496
+  - first:
+      213: -4047823979454311081
+    second: VFX_BarrelExplosion_497
+  - first:
+      213: 8682066930313399566
+    second: VFX_BarrelExplosion_498
+  - first:
+      213: 2358678028804203451
+    second: VFX_BarrelExplosion_499
+  - first:
+      213: -1581767263492244396
+    second: VFX_BarrelExplosion_500
+  - first:
+      213: -3382437601187867223
+    second: VFX_BarrelExplosion_501
+  - first:
+      213: -1411487420981217400
+    second: VFX_BarrelExplosion_502
+  - first:
+      213: -7125891623323877692
+    second: VFX_BarrelExplosion_503
+  - first:
+      213: 2991792156759453849
+    second: VFX_BarrelExplosion_504
+  - first:
+      213: 7640046513934813112
+    second: VFX_BarrelExplosion_505
+  - first:
+      213: 5954299617306998193
+    second: VFX_BarrelExplosion_506
+  - first:
+      213: -7382175112868403493
+    second: VFX_BarrelExplosion_507
+  - first:
+      213: -9057270364354062629
+    second: VFX_BarrelExplosion_508
+  - first:
+      213: 4529631858535235082
+    second: VFX_BarrelExplosion_509
+  - first:
+      213: -4258661693824323104
+    second: VFX_BarrelExplosion_510
+  - first:
+      213: 7926008310020619488
+    second: VFX_BarrelExplosion_511
+  - first:
+      213: 7871608127949977818
+    second: VFX_BarrelExplosion_512
+  - first:
+      213: -6097369169348773915
+    second: VFX_BarrelExplosion_513
+  - first:
+      213: -2499980437017019656
+    second: VFX_BarrelExplosion_514
+  - first:
+      213: -780337459883013698
+    second: VFX_BarrelExplosion_515
+  - first:
+      213: -7472596075589254757
+    second: VFX_BarrelExplosion_516
+  - first:
+      213: -438943941285215815
+    second: VFX_BarrelExplosion_517
+  - first:
+      213: -7956149687162121485
+    second: VFX_BarrelExplosion_518
+  - first:
+      213: 3531768283973879193
+    second: VFX_BarrelExplosion_519
+  - first:
+      213: 4478040655583184657
+    second: VFX_BarrelExplosion_520
+  - first:
+      213: -4189958897914451637
+    second: VFX_BarrelExplosion_521
+  - first:
+      213: -2267986406910104545
+    second: VFX_BarrelExplosion_522
+  - first:
+      213: -8530171492912490408
+    second: VFX_BarrelExplosion_523
+  - first:
+      213: -4636506467900047131
+    second: VFX_BarrelExplosion_524
+  - first:
+      213: -8590796528759134180
+    second: VFX_BarrelExplosion_525
+  - first:
+      213: 623570251145924301
+    second: VFX_BarrelExplosion_526
+  - first:
+      213: -7520023339590745150
+    second: VFX_BarrelExplosion_527
+  - first:
+      213: -3920114526842476999
+    second: VFX_BarrelExplosion_528
+  - first:
+      213: -3455238113653221945
+    second: VFX_BarrelExplosion_529
+  - first:
+      213: 7631861558376400097
+    second: VFX_BarrelExplosion_530
+  - first:
+      213: 6679256119397553290
+    second: VFX_BarrelExplosion_531
+  - first:
+      213: -5246591362591776862
+    second: VFX_BarrelExplosion_532
+  - first:
+      213: 8424329293449798414
+    second: VFX_BarrelExplosion_533
+  - first:
+      213: 8732828669597114777
+    second: VFX_BarrelExplosion_534
+  - first:
+      213: 7799250293302265820
+    second: VFX_BarrelExplosion_535
+  - first:
+      213: 2793419691811664701
+    second: VFX_BarrelExplosion_536
+  - first:
+      213: -5315418986992347679
+    second: VFX_BarrelExplosion_537
+  - first:
+      213: 23163644872811859
+    second: VFX_BarrelExplosion_538
+  - first:
+      213: -8212784774854530675
+    second: VFX_BarrelExplosion_539
+  - first:
+      213: -4484247524812706269
+    second: VFX_BarrelExplosion_540
+  - first:
+      213: 1616560756548807744
+    second: VFX_BarrelExplosion_541
+  - first:
+      213: -6540212545833619601
+    second: VFX_BarrelExplosion_542
+  - first:
+      213: -298149876578151083
+    second: VFX_BarrelExplosion_543
+  - first:
+      213: -1061724277341391187
+    second: VFX_BarrelExplosion_544
+  - first:
+      213: 786593177787156877
+    second: VFX_BarrelExplosion_545
+  - first:
+      213: 8659911083861023849
+    second: VFX_BarrelExplosion_546
+  - first:
+      213: -9120830911173828144
+    second: VFX_BarrelExplosion_547
+  - first:
+      213: -2536834265592912341
+    second: VFX_BarrelExplosion_548
+  - first:
+      213: -1603355506999482240
+    second: VFX_BarrelExplosion_549
+  - first:
+      213: -55779360593667949
+    second: VFX_BarrelExplosion_550
+  - first:
+      213: 3536636155565737772
+    second: VFX_BarrelExplosion_551
+  - first:
+      213: -4137756009541818958
+    second: VFX_BarrelExplosion_552
+  - first:
+      213: -7003918450498361288
+    second: VFX_BarrelExplosion_553
+  - first:
+      213: 5360661993639727594
+    second: VFX_BarrelExplosion_554
+  - first:
+      213: 3249269334461315408
+    second: VFX_BarrelExplosion_555
+  - first:
+      213: -7120977616218725524
+    second: VFX_BarrelExplosion_556
+  - first:
+      213: 8021989030534402052
+    second: VFX_BarrelExplosion_557
+  - first:
+      213: 1494614741235926835
+    second: VFX_BarrelExplosion_558
+  - first:
+      213: -6286765511881199652
+    second: VFX_BarrelExplosion_559
+  - first:
+      213: 8296632060079829410
+    second: VFX_BarrelExplosion_560
+  - first:
+      213: 3151850314772415383
+    second: VFX_BarrelExplosion_561
+  - first:
+      213: 7566639685473336737
+    second: VFX_BarrelExplosion_562
+  - first:
+      213: 6584220565950335613
+    second: VFX_BarrelExplosion_563
+  - first:
+      213: 4584125739642830465
+    second: VFX_BarrelExplosion_564
+  - first:
+      213: 7290404672075501085
+    second: VFX_BarrelExplosion_565
+  - first:
+      213: -5146830797558986804
+    second: VFX_BarrelExplosion_566
+  - first:
+      213: -326015475852877817
+    second: VFX_BarrelExplosion_567
+  - first:
+      213: 4713429840037203172
+    second: VFX_BarrelExplosion_568
+  - first:
+      213: -830992451011858217
+    second: VFX_BarrelExplosion_569
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 56
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BarrelExp_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47969f0bdf8ab9046a479470fb8cc71b
+      internalID: 755775790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_001
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981e5eec32086db478de5a0f4cdd66e3
+      internalID: 471116170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_002
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0dd8cb543f01294686118ba0f3845b2
+      internalID: 563880733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_003
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6812234506e3d1478fae7d5441c835a
+      internalID: -737716879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_004
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b16d8fa6a73dfc2408856dc62d3da9de
+      internalID: -1511759736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_005
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde8cdb422d621a42b799d664efa197b
+      internalID: 1866945070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_006
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efdb5bbbcac075147b092e27b3ee9dcc
+      internalID: 54086857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_007
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 2160
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 667de145e1b66dc4f9584bdf67d760b6
+      internalID: 1383545278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e4d68201ffa6e4892480f7ed65b7dc
+      internalID: 938897648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_009
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c2e9c31f68425b44b876dd6df14f518
+      internalID: -1317429907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_010
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33707bc9cf1b1304c856fc6c7ae1855f
+      internalID: 1292700132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_011
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbac529c3b829ab4d8d8b647c40c9a31
+      internalID: 1566609565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_012
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bef0f93f7b35454490ac0b1ee934363
+      internalID: -796930657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_013
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6575dcff46f974391166ea56bd75d8
+      internalID: -1192474785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_014
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdb92b4b30031e144b7ebf1251874d31
+      internalID: -268741448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_015
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1920
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc352045cae7834d8bf218ca81450f4
+      internalID: 199428893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b30b08ddc15cb44fb2b7a346cc5f2b7
+      internalID: -834652449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_017
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8a378a1c4d41b4ca7c9dc2e23d1eb2
+      internalID: 1660651520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_018
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c9b138c7a943941b8cb0a0aff5dc7d
+      internalID: -1256491856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_019
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7456f05afc4def4d859b4a49304c7fe
+      internalID: 729790156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_020
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a97a4b568b73c47aef98d1e4175dc9
+      internalID: 39067163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_021
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98cf66196b2fd748a6dffefddbab72f
+      internalID: 1778727956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_022
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3890d079237935a49abc2e87ba3d24a4
+      internalID: 450889569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_023
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1680
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 084a554ee87f7564cb0d827c5de6a085
+      internalID: 1103623209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7515cf7445d353e4a81b9d60490a2816
+      internalID: -432514356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_025
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49bd977a29c46c241a1e1cd14b4b03a8
+      internalID: -1504490375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_026
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f838ab0a37a7f4aa6f8779c8290814
+      internalID: -36796496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_027
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f21924caca1c0d4dafe75b141007bae
+      internalID: -1034610704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_028
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b5a6df85fb174f4fba9d3cf12488bf8
+      internalID: 1244847828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_029
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b356a24e44caf2748898562ab87ae690
+      internalID: 540143872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_030
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e928ee4b8532f40893e5d72b60e254
+      internalID: -270111822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_031
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1440
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd3fa31b9b5fda4cbced9abaca353dd
+      internalID: -420863881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d0bd3537994cfe43a9b1e18c9f578e8
+      internalID: 1653896081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_033
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d083390b012d7438ce17f866a5cd20
+      internalID: -1479483484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_034
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95900d1f1b7e5a42be73016a455c9bf
+      internalID: -498696663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_035
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a39fc62338470d4fad3e36eb0fd6789
+      internalID: -85458044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_036
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b64ea4457ed16478fbe635dd2a6ec4
+      internalID: 700447243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_037
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c7db7d3811c2be44ad0b17ecbf62cb8
+      internalID: 916042719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_038
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70688ff74fe0bf94ca6cbb2c68438136
+      internalID: -1377418533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_039
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 1200
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f727cfcf2a4fd4e929c71d72bdeb76
+      internalID: 777416166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b35d983db6097d4c8082f714b2a1be5
+      internalID: 438100853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_041
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4aec50b47f02c42bf14a4d6a79cac9
+      internalID: 728889677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_042
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d304c68c2b42aa74ea016c8ee7561019
+      internalID: 947435040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_043
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd080bf4772b87c4cb543eef28712f0c
+      internalID: -683052981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_044
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6844d9c9b1afe241957ff811630b240
+      internalID: 51054442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_045
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 792f3c30a071b0f45b703d61b9013195
+      internalID: 1116750923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_046
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3670d6d31d4d702458534da27dfb70e2
+      internalID: 1354044529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_047
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 960
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a34390ee1242f940aa5102865736d50
+      internalID: -437071334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a8a276701ca59478a3c4ffa7d8c7b3
+      internalID: -1922595519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_049
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149879c136578c34ea5506109373aa6a
+      internalID: 1530302609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_050
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d77f59c3a0e41d248bb7efebceeb9410
+      internalID: 1691292559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_051
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e28027d4ef5884fa7ab09fe07e63ea
+      internalID: -1587150045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_052
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abf15a1e1816c2d418ba578b258c41c3
+      internalID: 154865363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_053
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beccb43e3f87cac4eaac159d8776ec24
+      internalID: 1707734534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_054
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 701f233603fe69840908ba069ef78e92
+      internalID: 586461990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_055
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 720
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e33135b1c6e08b4cb15068407e346ba
+      internalID: -266363074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e708e82d7d843f247bcfbf246d237db1
+      internalID: 2000606616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_057
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45d2e038fac38e14db6a1787974fb0b4
+      internalID: 1591799564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_058
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d216642be2965c441beadb515b62d4ee
+      internalID: 1968349433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_059
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a84bc1ddc9a8284b95441ddcb6ba073
+      internalID: 128495659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_060
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f891c9af0a158248b4d1da56f160897
+      internalID: 393612364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_061
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e28fe97c40f0f594eaea1c21f032b21c
+      internalID: 275882759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_062
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e985103c40506446a0440833fe91e4c
+      internalID: -2129559829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_063
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 480
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d701326d0240c9478a240e52976d7fb
+      internalID: -2000210991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca5a213000b4fe43950c810a7423786
+      internalID: -632311655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_065
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a9f8affc002fa246be6318408253111
+      internalID: -461153350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_066
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08575e6e5156087438091e3d1eff5dc5
+      internalID: -2048398735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_067
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b628f14413add6b47aec9351a50ef41c
+      internalID: -262574957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_068
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 728f6a94038b1e147a639857f935494e
+      internalID: -545700753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_069
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac40a817a3439e408bf36d4544f918f
+      internalID: -1729332835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_070
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d26656c74ed8a34391070e0d83f2a09
+      internalID: 1226463648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_071
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 240
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ef93e43419b8444a9804cad70a73b7
+      internalID: -1522370704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a337159cd5aeb54cb12f1b1f6bb4773
+      internalID: 1899537833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_073
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65751e8e3a9b0e841ba5aa6951a0e7ab
+      internalID: -1691341549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_074
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f0499228be148d4da4753b64e97bbe7
+      internalID: 1906830778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_075
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5cfff9419ed45e459bf8c1a066d111d
+      internalID: 1842014249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_076
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c498307cfb3b14ba396139aefb553f
+      internalID: -492641859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_077
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1045be2851ef742a73c0914811629c
+      internalID: 1604139823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_078
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327e3b087a350e943906a24c4681b68a
+      internalID: -1436183819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BarrelExp_079
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 0
+        width: 300
+        height: 240
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea3ff8a18ac921448b83fe5bbc930e7a
+      internalID: 2076367359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 84bd020e11a391547b317f698f102367
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BarrelExp_000: 755775790
+      BarrelExp_001: 471116170
+      BarrelExp_002: 563880733
+      BarrelExp_003: -737716879
+      BarrelExp_004: -1511759736
+      BarrelExp_005: 1866945070
+      BarrelExp_006: 54086857
+      BarrelExp_007: 1383545278
+      BarrelExp_008: 938897648
+      BarrelExp_009: -1317429907
+      BarrelExp_010: 1292700132
+      BarrelExp_011: 1566609565
+      BarrelExp_012: -796930657
+      BarrelExp_013: -1192474785
+      BarrelExp_014: -268741448
+      BarrelExp_015: 199428893
+      BarrelExp_016: -834652449
+      BarrelExp_017: 1660651520
+      BarrelExp_018: -1256491856
+      BarrelExp_019: 729790156
+      BarrelExp_020: 39067163
+      BarrelExp_021: 1778727956
+      BarrelExp_022: 450889569
+      BarrelExp_023: 1103623209
+      BarrelExp_024: -432514356
+      BarrelExp_025: -1504490375
+      BarrelExp_026: -36796496
+      BarrelExp_027: -1034610704
+      BarrelExp_028: 1244847828
+      BarrelExp_029: 540143872
+      BarrelExp_030: -270111822
+      BarrelExp_031: -420863881
+      BarrelExp_032: 1653896081
+      BarrelExp_033: -1479483484
+      BarrelExp_034: -498696663
+      BarrelExp_035: -85458044
+      BarrelExp_036: 700447243
+      BarrelExp_037: 916042719
+      BarrelExp_038: -1377418533
+      BarrelExp_039: 777416166
+      BarrelExp_040: 438100853
+      BarrelExp_041: 728889677
+      BarrelExp_042: 947435040
+      BarrelExp_043: -683052981
+      BarrelExp_044: 51054442
+      BarrelExp_045: 1116750923
+      BarrelExp_046: 1354044529
+      BarrelExp_047: -437071334
+      BarrelExp_048: -1922595519
+      BarrelExp_049: 1530302609
+      BarrelExp_050: 1691292559
+      BarrelExp_051: -1587150045
+      BarrelExp_052: 154865363
+      BarrelExp_053: 1707734534
+      BarrelExp_054: 586461990
+      BarrelExp_055: -266363074
+      BarrelExp_056: 2000606616
+      BarrelExp_057: 1591799564
+      BarrelExp_058: 1968349433
+      BarrelExp_059: 128495659
+      BarrelExp_060: 393612364
+      BarrelExp_061: 275882759
+      BarrelExp_062: -2129559829
+      BarrelExp_063: -2000210991
+      BarrelExp_064: -632311655
+      BarrelExp_065: -461153350
+      BarrelExp_066: -2048398735
+      BarrelExp_067: -262574957
+      BarrelExp_068: -545700753
+      BarrelExp_069: -1729332835
+      BarrelExp_070: 1226463648
+      BarrelExp_071: -1522370704
+      BarrelExp_072: 1899537833
+      BarrelExp_073: -1691341549
+      BarrelExp_074: 1906830778
+      BarrelExp_075: 1842014249
+      BarrelExp_076: -492641859
+      BarrelExp_077: 1604139823
+      BarrelExp_078: -1436183819
+      BarrelExp_079: 2076367359
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
