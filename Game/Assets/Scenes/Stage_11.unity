@@ -8802,7 +8802,7 @@ Transform:
   m_GameObject: {fileID: 145618827}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 14.5, y: -1.5, z: 0}
+  m_LocalPosition: {x: 11.5, y: -1.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9801,7 +9801,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 14, y: -2, z: 0}
+  - first: {x: 11, y: -2, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 9
@@ -13734,7 +13734,6 @@ Transform:
   - {fileID: 757406839}
   - {fileID: 1786366358}
   - {fileID: 1092164448}
-  - {fileID: 1657056256}
   - {fileID: 759218537}
   - {fileID: 1683646989}
   - {fileID: 692565629}
@@ -16058,6 +16057,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TowerDefense.Gameplay.TDGameManager
   stageNumber: 11
+  isEndlessMode: 0
   defenders:
   - id: Ren
     displayName: Ren
@@ -17144,6 +17144,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: fb9a92680a8906642bdd876b467d5c56, type: 2}
     defaultSprite: {fileID: 1884002722, guid: aa0d92ecd4562a6459aa7016f1195fcc, type: 3}
   - id: Skeleton
@@ -17160,6 +17168,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 7.5
     stunDuration: 0.75
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: 788c907566a45fb4281f4f0610ae9714, type: 2}
     defaultSprite: {fileID: -923720702, guid: 6f503b218362daa48940f620fed98d1a, type: 3}
   - id: Zombie
@@ -17176,6 +17192,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: 873f2344a9112874da1cd78f8c79aa3f, type: 2}
     defaultSprite: {fileID: 1691862834, guid: e1e45d51439a45140a71661794a35066, type: 3}
   - id: MiniBat
@@ -17192,6 +17216,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: 0c6ac3af634376e4694c7d3c1b8ad660, type: 2}
     defaultSprite: {fileID: -2092832938, guid: 3953d4e7bc7344d4aaef0a318e6013e5, type: 3}
   - id: Bat
@@ -17208,6 +17240,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: deedaa493356bff40ba17e35bf9be9b9, type: 2}
     defaultSprite: {fileID: 1470276503, guid: 9820df56893f4cd469d741c381cc4ae2, type: 3}
   - id: Mosquito
@@ -17224,6 +17264,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: 21a570e42245c6047ac9fcd094b4a361, type: 2}
     defaultSprite: {fileID: -757830837, guid: 8d6b7761c3fdebd4ba96778541544563, type: 3}
   - id: Eyeball
@@ -17240,6 +17288,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: bb6b672c4a45f664b97cd5d375f83c5a, type: 2}
     defaultSprite: {fileID: 728445739, guid: bcdb5360a98faac4ea0548ecc035f0ea, type: 3}
   - id: LizardDemon
@@ -17256,6 +17312,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: c6e004ce4902ecb4f85a0c6e3478d2be, type: 2}
     defaultSprite: {fileID: 1533825653, guid: ea7df8b871ea58b44ba220b1f2f4c21d, type: 3}
   - id: Orc
@@ -17272,6 +17336,14 @@ MonoBehaviour:
     rangedRange: 3.2
     rangedCooldown: 4.5
     stunDuration: 1.2
+    armorReduction: 0
+    berserkAtLowHp: 0
+    immuneToSlow: 0
+    summonEnemyId: 
+    summonCooldown: 6.5
+    summonCount: 2
+    useFlipXForFacing: 0
+    faceLeftByDefault: 0
     animatorController: {fileID: 9100000, guid: 7619ec14de727ff48b530de2b8731c23, type: 2}
     defaultSprite: {fileID: 667382091, guid: 10491328b42b66e4ca1ec8a2d61f5895, type: 3}
   waypoints:
@@ -17283,6 +17355,7 @@ MonoBehaviour:
   - {x: 9.5, y: -4.5, z: 0}
   - {x: 9.5, y: 4.5, z: 0}
   - {x: 17.5, y: 4.5, z: 0}
+  extraLanes: []
   buildSpots:
   - {fileID: 1057099583}
   - {fileID: 372148671}
@@ -24908,98 +24981,6 @@ SpriteRenderer:
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 0.625, y: 0.625}
-  m_AdaptiveModeThreshold: 0.5
-  m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
---- !u!1 &1657056255
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1657056256}
-  - component: {fileID: 1657056257}
-  m_Layer: 0
-  m_Name: Ch4_Prop_PineSmall
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1657056256
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1657056255}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.5, y: -0.85, z: 0}
-  m_LocalScale: {x: 0.88, y: 0.88, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 534649729}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &1657056257
-SpriteRenderer:
-  serializedVersion: 3
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1657056255}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: -3
-  m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: ed88b4861aed2c246a961d97dcad2cf0, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
-  m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 1, y: 2}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

@@ -46,7 +46,7 @@ namespace TowerDefense.Gameplay
     {
         public static string BaseUrl
         {
-            get => PlayerPrefs.GetString("TD_ApiUrl", "http://localhost:3000");
+            get => PlayerPrefs.GetString("TD_ApiUrl", "https://towerdefense-api-1muu.onrender.com");
             set { PlayerPrefs.SetString("TD_ApiUrl", value.Trim().TrimEnd('/')); PlayerPrefs.Save(); }
         }
         public static string Token { get; private set; }

@@ -282,7 +282,7 @@ namespace TowerDefense.Gameplay
             get => false;
             set { }
 #else
-            get => PlayerPrefs.GetInt(K("TestSupportCh1"), 1) == 1; // Enabled by default so user can test 9 NPCs immediately!
+            get => PlayerPrefs.GetInt(K("TestSupportCh1"), 0) == 1; // Off by default: chapters 1-2 carry no support NPCs
             set
             {
                 PlayerPrefs.SetInt(K("TestSupportCh1"), value ? 1 : 0);

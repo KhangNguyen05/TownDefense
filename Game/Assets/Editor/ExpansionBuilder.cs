@@ -252,7 +252,7 @@ namespace TowerDefense.Editor
                 maxHp = 120, moveSpeed = 1.65f, goldReward = 68, baseDamage = 4,
                 scale = 1.25f, sortingOrder = 15,
                 berserkAtLowHp = true, immuneToSlow = true,
-                useFlipXForFacing = true, faceLeftByDefault = false,
+                useFlipXForFacing = true, faceLeftByDefault = true,
                 animatorController = mnCtrl, defaultSprite = mnWalk.FirstOrDefault()
             });
 

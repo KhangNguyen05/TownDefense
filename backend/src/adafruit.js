@@ -13,7 +13,8 @@ export async function sendToAdafruit(values, force = false) {
   last = now;
   const feeds = Object.entries(values)
     .filter(([, v]) => v !== undefined && v !== null)
-    .map(([key, value]) => ({ key, value: String(value) }));
+    // Adafruit feed keys allow only lowercase letters, digits and dashes.
+    .map(([key, value]) => ({ key: key.replace(/_/g, "-"), value: String(value) }));
   try {
     const r = await fetch(`https://io.adafruit.com/api/v2/${USER}/groups/${GROUP}/data`, {
       method: "POST",

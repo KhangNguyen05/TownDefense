@@ -61,4 +61,4 @@ Mô phỏng 150 bản đồ 2–3 đường, phòng thủ không đều, cùng c
 |---|---|---|
 | D1 | `docker compose up --build` → 2 container (`backend-api-1`, `backend-db-1` healthy), `/health` ok | ✅ |
 | D2 | Đăng ký + gửi kết quả ải → `docker compose restart` → bảng xếp hạng và bảng `runs` vẫn còn dữ liệu (volume `pgdata`) | ✅ |
-| D3 | Render deploy, `/health` qua HTTPS | |
+| D3 | Render deploy (Blueprint `render.yaml`): `https://towerdefense-api-1muu.onrender.com/health` ok; đăng ký, config, lưu/tải cloud save, gửi kết quả ải, bảng xếp hạng, telemetry đều chạy qua HTTPS | ✅ |

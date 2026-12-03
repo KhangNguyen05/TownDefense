@@ -925,16 +925,6 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: -17, y: 4, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 9
-      m_TileSpriteIndex: 9
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 14, y: 4, z: 0}
     second:
       serializedVersion: 2
@@ -976,6 +966,16 @@ Tilemap:
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
   - first: {x: 7, y: 5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 9
+      m_TileSpriteIndex: 9
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: -17, y: 6, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 9
@@ -26097,7 +26097,7 @@ Transform:
   m_GameObject: {fileID: 1564183287}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -16.5, y: 4.5, z: 0}
+  m_LocalPosition: {x: -16.5, y: 6.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -31738,7 +31738,7 @@ MonoBehaviour:
     summonCooldown: 6.5
     summonCount: 2
     useFlipXForFacing: 1
-    faceLeftByDefault: 0
+    faceLeftByDefault: 1
     animatorController: {fileID: 9100000, guid: 9bcacdb23e219254e8d43b25307958c7, type: 2}
     defaultSprite: {fileID: -8709933408522028438, guid: 82167f91f63e3d648a1b0b38af690fab, type: 3}
   - id: UndeadExecutioner

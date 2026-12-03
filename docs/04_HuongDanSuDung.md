@@ -5,7 +5,7 @@ Từ màn hình chính bấm **Online • AI • AR**:
 
 | Mục | Cách dùng |
 |---|---|
-| Server API | Địa chỉ server, vd `https://towerdefense-xxxx.onrender.com` |
+| Server API | Địa chỉ server, mặc định `https://towerdefense-api-1muu.onrender.com` (đổi thành `http://<IP-máy>:3000` nếu chạy Docker trong mạng LAN) |
 | Đăng ký / Đăng nhập | Tạo tài khoản, mật khẩu ≥ 4 ký tự. Sau khi đăng nhập, game tải cấu hình độ khó từ server. |
 | Lưu lên cloud | Gửi tiến trình **ô lưu đang chọn** (ải đã mở, sao, nâng cấp, đội hình) lên server |
 | Tải từ cloud | Ghi đè ô lưu đang chọn bằng bản trên server. Dùng khi đổi sang máy khác. |

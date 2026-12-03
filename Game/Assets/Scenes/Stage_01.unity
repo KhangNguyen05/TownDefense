@@ -11552,7 +11552,7 @@ MonoBehaviour:
     summonCooldown: 6.5
     summonCount: 2
     useFlipXForFacing: 1
-    faceLeftByDefault: 0
+    faceLeftByDefault: 1
     animatorController: {fileID: 9100000, guid: 9bcacdb23e219254e8d43b25307958c7, type: 2}
     defaultSprite: {fileID: -8709933408522028438, guid: 82167f91f63e3d648a1b0b38af690fab, type: 3}
   - id: UndeadExecutioner
