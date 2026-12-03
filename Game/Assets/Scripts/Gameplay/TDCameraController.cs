@@ -70,6 +70,8 @@ namespace TowerDefense.Gameplay
                 RecalculateFit(wasAtFullFit);
             }
 
+            if (TDArBridge.Active) return; // AR: the player moves the phone instead of panning the camera
+
             float dt = Time.unscaledDeltaTime;
             var touch = Touchscreen.current;
             var mouse = Mouse.current;

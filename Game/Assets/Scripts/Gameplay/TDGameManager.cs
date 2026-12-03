@@ -59,6 +59,19 @@ namespace TowerDefense.Gameplay
         private TDBuildSpot selectedSpot;
         private TDBuildSpot hoveredSpot;
         private TDSupportManager supportManager;
+
+        // ---- Barem integration (AI director, cloud, AR) ----
+        public TDLaneDirector Director { get; private set; }
+        public int Leaks { get; private set; }
+        public int StageNumber => currentStage;
+        public bool IsEndless => isEndlessMode;
+        public bool IsStageFinished => stageFinished;
+        public bool IsStageWon => stageWon;
+        public int EarnedStars => lastEarnedStars;
+        public int CurrentWave => nextWaveToCall;
+        public int BaseHp => baseHp;
+        public int Gold => gold;
+        public int AliveEnemies => aliveEnemies;
         private readonly List<TDPathPreview> pathPreviews = new List<TDPathPreview>();
         private readonly List<Vector3[]> allLanes = new List<Vector3[]>();
         private int nextLaneRobin;
@@ -171,6 +184,10 @@ namespace TowerDefense.Gameplay
                 ctrl.minOrthoSize = 6.5f;
                 ctrl.autoFitFullMapOnStart = true;
             }
+
+            Director = new TDLaneDirector();
+            if (GetComponent<TDCloudHooks>() == null) gameObject.AddComponent<TDCloudHooks>();
+            if (!SandboxTestMode) TDArMode.EnsureForStage(mainCam);
         }
 
         private void Start()
@@ -186,6 +203,7 @@ namespace TowerDefense.Gameplay
 
         private void OnDestroy()
         {
+            Director?.Dispose();
             Time.timeScale = 1f;
             ResetRunModifiers();
         }
@@ -224,6 +242,7 @@ namespace TowerDefense.Gameplay
             ResetRunModifiers();
             runGoldMult = 1f;
             nextLaneRobin = 0;
+            Leaks = 0;
 
             currentStage = Mathf.Clamp(stageNumber, 1, TDProgressManager.ImplementedStages);
             stageWaves = isEndlessMode ? new List<WaveDef>() : BuildStageWaves(currentStage);
@@ -249,13 +268,13 @@ namespace TowerDefense.Gameplay
             }
             else if (isEndlessMode)
             {
-                gold = Mathf.Max(520, startingGold) + TDProgressManager.BonusStartGold;
+                gold = Mathf.Max(520, startingGold) + TDProgressManager.BonusStartGold + TDCloudConfig.BonusStartGold;
                 currentMaxBaseHp = Mathf.Max(25, startingBaseHp) + TDProgressManager.BonusBaseHp;
                 baseHp = currentMaxBaseHp;
             }
             else
             {
-                gold = Mathf.Max(260, startingGold) + Mathf.Min(currentStage - 1, 16) * 35 + TDProgressManager.BonusStartGold;
+                gold = Mathf.Max(260, startingGold) + Mathf.Min(currentStage - 1, 16) * 35 + TDProgressManager.BonusStartGold + TDCloudConfig.BonusStartGold;
                 currentMaxBaseHp = startingBaseHp + TDProgressManager.BonusBaseHp;
                 baseHp = currentMaxBaseHp;
             }
@@ -902,13 +921,17 @@ namespace TowerDefense.Gameplay
         {
             TDProgressManager.UnlockEnemy(bp.id);
             TryQueueEnemyIntel(bp);
+            hpMult *= TDCloudConfig.EnemyHpMult;
             Vector3[] chosenPath = overridePath;
+            int laneUsed = overridePath != null ? allLanes.IndexOf(overridePath) : -1;
             if (chosenPath == null)
             {
                 if (allLanes.Count > 0)
                 {
-                    int idx = laneIndex >= 0 ? (laneIndex % allLanes.Count) : (nextLaneRobin++ % allLanes.Count);
+                    int aiLane = (laneIndex < 0 && !SandboxTestMode && Director != null) ? Director.ChooseLane(allLanes, bp, hpMult, speedMult) : -1;
+                    int idx = aiLane >= 0 ? aiLane : laneIndex >= 0 ? (laneIndex % allLanes.Count) : (nextLaneRobin++ % allLanes.Count);
                     chosenPath = allLanes[idx];
+                    laneUsed = idx;
                 }
                 else
                 {
@@ -921,6 +944,7 @@ namespace TowerDefense.Gameplay
             enemy.Initialize(bp, chosenPath, hpMult, speedMult, startWpIdx, startPos);
             enemy.OnRemoved += HandleEnemyRemoved;
             enemy.OnSummonRequested += HandleEnemySummonRequested;
+            Director?.Track(enemy, laneUsed);
             aliveEnemies++;
         }
 
@@ -943,7 +967,9 @@ namespace TowerDefense.Gameplay
         private void HandleEnemyRemoved(TDEnemy enemy, bool killedByPlayer)
         {
             aliveEnemies = Mathf.Max(0, aliveEnemies - 1);
+            Director?.Untrack(enemy);
             if (stageFinished) return;
+            if (!killedByPlayer) Leaks++;
 
             if (killedByPlayer)
             {
@@ -1014,11 +1040,10 @@ namespace TowerDefense.Gameplay
                 || (selectedSpot != null && screenPos.y < 146f * hudScale && screenPos.x < buildPanelHitW * hudScale)
                 || (screenPos.y < 92f * hudScale && screenPos.x > Screen.width - 490f * hudScale);
 
-            Vector3 worldPos = cam.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, -cam.transform.position.z));
-            worldPos.z = 0f;
+            bool onBoard = TDArBridge.ScreenToWorld(cam, screenPos, out Vector3 worldPos); // AR: tap on the table board
 
             TDBuildSpot hitSpot = null;
-            if (!overHud)
+            if (!overHud && onBoard)
             {
                 Collider2D col = isTouchTap
                     ? Physics2D.OverlapCircle(worldPos, 0.45f)
@@ -1069,6 +1094,7 @@ namespace TowerDefense.Gameplay
             GUI.matrix = Matrix4x4.TRS(Vector3.zero, Quaternion.identity, new Vector3(scale, scale, 1f));
 
             DrawTopBar();
+            if (!stageFinished && !SandboxTestMode && Director != null) Director.DrawHud(hudW, hudH, allLanes.Count);
             if (!stageFinished && !isPaused && !awaitingEndlessBuff && !activeIntelCard.HasValue && selectedSpot != null)
             {
                 DrawBottomBuildPanel();

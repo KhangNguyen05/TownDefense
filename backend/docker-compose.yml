@@ -1,0 +1,29 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: td
+      POSTGRES_PASSWORD: td
+      POSTGRES_DB: towerdefense
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U td -d towerdefense"]
+      interval: 3s
+      retries: 10
+  api:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgres://td:td@db:5432/towerdefense
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:

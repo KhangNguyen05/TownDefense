@@ -30,6 +30,7 @@ namespace TowerDefense.Gameplay
         private bool faceLeftByDefault;
 
         private int currentHp;
+        public int CurrentHp => currentHp;
         private Vector3[] waypoints;
         private int waypointIndex;
         private bool isDead;

@@ -71,7 +71,7 @@ namespace TowerDefense.Gameplay
 
             foreach (var e in entries)
             {
-                Vector3 sp = cam.WorldToScreenPoint(e.worldPos);
+                Vector3 sp = TDArBridge.WorldToScreen(cam, e.worldPos); // AR-aware
                 if (sp.z < 0f) continue;
 
                 float alpha = Mathf.Clamp01(1f - Mathf.Max(0f, (e.elapsed / e.duration) - 0.55f) / 0.45f);

@@ -18,7 +18,7 @@ namespace TowerDefense.Gameplay
         public CodexSpriteEntry[] codexSprites;
         public string donateOrItchUrl = "https://itch.io/";
 
-        public enum MenuScreen { Home, SaveSlots, SlotHub, StageSelect, HeroLoadout, StarUpgrades, Codex, NpcLoadout, Credits }
+        public enum MenuScreen { Home, SaveSlots, SlotHub, StageSelect, HeroLoadout, StarUpgrades, Codex, NpcLoadout, Credits, Online }
         public static MenuScreen? RequestedScreenOnLoad;
 
         private MenuScreen currentScreen = MenuScreen.Home;
@@ -226,6 +226,7 @@ namespace TowerDefense.Gameplay
                 case MenuScreen.Codex: DrawCodex(); break;
                 case MenuScreen.NpcLoadout: DrawNpcLoadout(); break;
                 case MenuScreen.Credits: DrawCredits(); break;
+                case MenuScreen.Online: if (TDOnlinePanel.Draw(uiW, uiH)) currentScreen = MenuScreen.Home; break;
             }
 
             GUI.matrix = prevMatrix;
@@ -235,7 +236,7 @@ namespace TowerDefense.Gameplay
         private void DrawHome()
         {
             float w = 460f;
-            float h = 390f;
+            float h = 446f;
             float x = (uiW - w) * 0.5f;
             float y = (uiH - h) * 0.5f;
 
@@ -262,7 +263,12 @@ namespace TowerDefense.Gameplay
                 if (!string.IsNullOrEmpty(donateOrItchUrl)) Application.OpenURL(donateOrItchUrl);
             }
 
-            if (GUI.Button(new Rect(x + 145, y + 292, w - 290, 40), TDLoc.T("Thoát Game", "Quit"), TDUiTheme.SmallButton))
+            if (GUI.Button(new Rect(x + 64, y + 284, w - 128, 44), TDLoc.T("Online • AI • AR", "Online • AI • AR"), TDUiTheme.Button))
+            {
+                currentScreen = MenuScreen.Online;
+            }
+
+            if (GUI.Button(new Rect(x + 145, y + 348, w - 290, 40), TDLoc.T("Thoát Game", "Quit"), TDUiTheme.SmallButton))
             {
 #if UNITY_EDITOR
                 UnityEditor.EditorApplication.isPlaying = false;

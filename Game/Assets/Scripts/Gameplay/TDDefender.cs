@@ -254,9 +254,9 @@ namespace TowerDefense.Gameplay
             if (rangeRing != null) rangeRing.enabled = visible;
         }
 
-        private float EffectiveRange => (attackRange + bonusRange) * TDProgressManager.AttackRangeMultiplier * TDGameManager.RunRangeMult;
-        private int EffectiveDamage => Mathf.Max(1, Mathf.RoundToInt(attackDamage * dmgBuffMult * TDGameManager.RunDamageMult));
-        private bool EffectiveCanHitAir => canHitAir || tempAirBuff;
+        public float EffectiveRange => (attackRange + bonusRange) * TDProgressManager.AttackRangeMultiplier * TDGameManager.RunRangeMult;
+        public int EffectiveDamage => Mathf.Max(1, Mathf.RoundToInt(attackDamage * dmgBuffMult * TDGameManager.RunDamageMult));
+        public bool EffectiveCanHitAir => canHitAir || tempAirBuff;
 
         private void Update()
         {

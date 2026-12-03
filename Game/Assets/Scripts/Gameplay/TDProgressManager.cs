@@ -25,7 +25,7 @@ namespace TowerDefense.Gameplay
         private const string SaveVersionKey = "TD_SaveVersion";
 
         private const string ActiveSlotKey = "TD_ActiveSlot";
-        private static readonly string[] AllEnemyIds =
+        public static readonly string[] AllEnemyIds =
         {
             "Goblin", "Skeleton", "Zombie", "MiniBat", "Bat", "Mosquito", "Eyeball", "LizardDemon", "Orc",
             "FlyingDemon", "MechaGolem", "Minotaur", "UndeadExecutioner", "SoulWisp"

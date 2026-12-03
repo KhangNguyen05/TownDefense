@@ -1,0 +1,30 @@
+# Render Blueprint: New > Blueprint > chọn repo này. Render tạo cả Postgres lẫn API.
+databases:
+  - name: towerdefense-db
+    plan: free
+    databaseName: towerdefense
+    user: td
+
+services:
+  - type: web
+    name: towerdefense-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: towerdefense-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: AIO_GROUP
+        value: towerdefense
+      - key: TELEMETRY_INTERVAL_MS
+        value: "10000"
+      - key: AIO_USERNAME
+        sync: false
+      - key: AIO_KEY
+        sync: false

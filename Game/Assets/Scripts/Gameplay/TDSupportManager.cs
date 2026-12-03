@@ -126,10 +126,11 @@ namespace TowerDefense.Gameplay
                         float scale = TDLoc.GetHudScale();
                         if (sp.y < Screen.height - 68f * scale && sp.y > 92f * scale)
                         {
-                            Vector3 wp = cam.ScreenToWorldPoint(new Vector3(sp.x, sp.y, -cam.transform.position.z));
-                            wp.z = 0f;
-                            ExecuteSkill(targetingSlotIndex, wp);
-                            targetingSlotIndex = -1;
+                            if (TDArBridge.ScreenToWorld(cam, sp, out Vector3 wp)) // AR-aware
+                            {
+                                ExecuteSkill(targetingSlotIndex, wp);
+                                targetingSlotIndex = -1;
+                            }
                         }
                     }
                 }

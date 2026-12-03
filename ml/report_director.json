@@ -1,0 +1,11 @@
+{
+  "test_samples": 11426,
+  "leak_rate_in_data": 0.461,
+  "accuracy_formula_expected_damage_lt_hp": 0.77,
+  "accuracy_neural_net": 0.921,
+  "leak_percent_by_routing (higher = harder for player)": {
+    "round_robin": 38.0,
+    "neural_director": 77.3,
+    "heuristic_director": 77.3
+  }
+}
