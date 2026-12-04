@@ -69,6 +69,9 @@ namespace TowerDefense.Gameplay
         public bool IsStageWon => stageWon;
         public int EarnedStars => lastEarnedStars;
         public int CurrentWave => nextWaveToCall;
+        public IReadOnlyList<Vector3[]> Lanes => allLanes;
+        public TDSupportManager SupportManager => supportManager != null ? supportManager : (supportManager = FindAnyObjectByType<TDSupportManager>());
+        public bool ShowsAiChip => !SandboxTestMode && Director != null && allLanes.Count >= 2;
         public int BaseHp => baseHp;
         public int Gold => gold;
         public int AliveEnemies => aliveEnemies;
@@ -180,10 +183,10 @@ namespace TowerDefense.Gameplay
                 var ppc = mainCam.GetComponent<UnityEngine.Rendering.Universal.PixelPerfectCamera>();
                 if (ppc != null) ppc.enabled = false;
                 var ctrl = mainCam.gameObject.AddComponent<TDCameraController>();
-                ctrl.mapHalfBounds = new Vector2(18f, 10f);
-                ctrl.minOrthoSize = 6.5f;
-                ctrl.autoFitFullMapOnStart = true;
             }
+            TDHudLayout.ResetForNewStage();
+            TDHudLayout.TopLeftWidth = SandboxTestMode ? 450f : (isEndlessMode ? 722f : 540f);
+            TDHudLayout.TopRightWidth = SandboxTestMode ? 568f : 416f;
 
             Director = new TDLaneDirector();
             if (GetComponent<TDCloudHooks>() == null) gameObject.AddComponent<TDCloudHooks>();
@@ -1036,9 +1039,8 @@ namespace TowerDefense.Gameplay
 
             float hudScale = TDLoc.GetHudScale();
             float buildPanelHitW = isEndlessMode ? 740f : 650f;
-            bool overHud = screenPos.y > Screen.height - 68f * hudScale
-                || (selectedSpot != null && screenPos.y < 146f * hudScale && screenPos.x < buildPanelHitW * hudScale)
-                || (screenPos.y < 92f * hudScale && screenPos.x > Screen.width - 490f * hudScale);
+            bool overHud = TDHudLayout.Blocks(screenPos)
+                || (selectedSpot != null && screenPos.y < 146f * hudScale && screenPos.x < buildPanelHitW * hudScale);
 
             bool onBoard = TDArBridge.ScreenToWorld(cam, screenPos, out Vector3 worldPos); // AR: tap on the table board
 
@@ -1166,7 +1168,9 @@ namespace TowerDefense.Gameplay
 
         private void DrawTopBar()
         {
-            GUI.Box(new Rect(0, 0, hudW, 64), "", TDUiTheme.TopBarBox);
+            // Two floating clusters instead of a full-width bar, so the map can use the whole screen.
+            GUI.Box(TDHudLayout.TopLeft, "", TDUiTheme.PanelBox);
+            GUI.Box(TDHudLayout.TopRight, "", TDUiTheme.PanelBox);
 
             GUIStyle labelStyle = new GUIStyle(TDUiTheme.Label) { fontSize = 16 };
             GUIStyle btnStyle = TDUiTheme.Button;
@@ -1236,10 +1240,10 @@ namespace TowerDefense.Gameplay
                     return;
                 }
 
-                GUI.Label(new Rect(116, 11, 116, 42), TDLoc.T($"Ải {currentStage} / {TDProgressManager.ImplementedStages}", $"Stage {currentStage}/{TDProgressManager.ImplementedStages}"), labelStyle);
-                GUI.Label(new Rect(234, 11, 126, 42), TDLoc.T($"Đợt: {nextWaveToCall} / {stageWaves.Count}", $"Wave: {nextWaveToCall}/{stageWaves.Count}"), labelStyle);
-                GUI.Label(new Rect(362, 11, 132, 42), TDLoc.T($"Vàng: {gold}", $"Gold: {gold}"), labelStyle);
-                GUI.Label(new Rect(496, 11, 170, 42), TDLoc.T($"Máu làng: {baseHp}/{currentMaxBaseHp}", $"HP: {baseHp}/{currentMaxBaseHp}"), labelStyle);
+                GUI.Label(new Rect(116, 11, 116, 42), TDLoc.T($"Ải {currentStage}/{TDProgressManager.ImplementedStages}", $"Stage {currentStage}/{TDProgressManager.ImplementedStages}"), labelStyle);
+                GUI.Label(new Rect(234, 11, 94, 42), TDLoc.T($"Đợt {nextWaveToCall}/{stageWaves.Count}", $"Wave {nextWaveToCall}/{stageWaves.Count}"), labelStyle);
+                GUI.Label(new Rect(330, 11, 100, 42), TDLoc.T($"Vàng {gold}", $"Gold {gold}"), labelStyle);
+                GUI.Label(new Rect(432, 11, 108, 42), TDLoc.T($"Máu {baseHp}/{currentMaxBaseHp}", $"HP {baseHp}/{currentMaxBaseHp}"), labelStyle);
 
                 bool canCall = !stageFinished && !isPaused && nextWaveToCall < stageWaves.Count;
                 GUI.enabled = canCall;

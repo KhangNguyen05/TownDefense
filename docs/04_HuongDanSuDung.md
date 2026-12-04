@@ -17,12 +17,17 @@ Khi đã đăng nhập, mỗi lần kết thúc ải game **tự gửi kết qu�
 
 ## Chơi ở chế độ AR
 1. Bật **Chế độ AR mặt bàn** trong menu Online → vào ải bất kỳ.
-2. Hướng camera xuống bàn, di chuyển chậm. Khi lưới trắng hiện ra, **chạm vào lưới** để đặt bản đồ. Game tạm dừng cho tới lúc đặt xong.
+2. Hướng camera xuống bàn, di chuyển chậm, quét khắp mặt bàn. Khi lưới trắng phủ gần hết bàn, **chạm vào lưới**: bản đồ tự căn thẳng theo mép bàn và phóng vừa bàn. Game tạm dừng cho tới lúc đặt xong.
 3. Chơi như bình thường: **chạm lên bản đồ trên bàn** để chọn ô xây tháp. Thanh trên cùng và bảng xây tháp vẫn nằm trên màn hình.
-4. Đi vòng quanh bàn để nhìn từ góc khác. **"Đặt lại bàn"** để đổi vị trí.
+4. **Hai ngón xoay** để xoay bản đồ, **chụm/mở hai ngón** để thu nhỏ/phóng to. Đi vòng quanh bàn để nhìn từ góc khác. **"Đặt lại bàn"** để đặt lại.
 5. Máy không hỗ trợ AR: chọn **"Đặt trước camera"** hoặc **"Tắt AR, chơi thường"**.
 
+## Màn hình chơi
+- Camera cố định: luôn thấy trọn bản đồ trên mọi màn hình (điện thoại, máy tính bảng, PC), không cần phóng to/thu nhỏ.
+- Góc trên trái: nút Chọn ải, ải, đợt, vàng, máu. Góc trên phải: Gọi đợt, Tốc độ, Tạm dừng.
+- Nút NPC hỗ trợ hình tròn, vòng viền chạy quanh khi đang hồi chiêu. Nút và ô AI tự nằm ở góc trống, không che đường quái hay ô xây tháp.
+
 ## Đọc HUD AI Chỉ Huy
-Góc dưới trái: `AI Director → Lane 2   L1: 35%  L2: 88%`
-- **Lane 2**: đường AI vừa chọn cho con quái mới nhất.
-- **L1/L2 %**: xác suất mạng nơ-ron dự đoán quái lọt qua từng đường. Số càng cao, đường đó càng yếu. Hãy xây thêm tháp ở đường có % cao.
+Ô nhỏ ở một góc trống: `AI → Đường 2  Đ1 35% Đ2 88%`
+- **Đường 2**: đường AI vừa chọn cho con quái mới nhất.
+- **Đ1/Đ2 %**: xác suất mạng nơ-ron dự đoán quái lọt qua từng đường. Số càng cao, đường đó càng yếu. Hãy xây thêm tháp ở đường có % cao.

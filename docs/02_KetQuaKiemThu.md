@@ -45,6 +45,7 @@ Mô phỏng 150 bản đồ 2–3 đường, phòng thủ không đều, cùng c
 | U6 | Chạm vào tâm tấm phẳng → quy đổi đúng tâm bản đồ game (0.00, 1.75) | ✅ |
 | U7 | Game ↔ backend: đăng ký, tải config, lưu và tải lại cloud save (giống hệt), gửi kết quả, bảng xếp hạng, telemetry | ✅ |
 | U8 | Chơi trọn một ải, xây/nâng cấp tháp khi bật AR | (điền) |
+| U9 | Camera cố định + HUD nổi: 31 màn × 3 tỉ lệ (20:9, 16:9, 4:3) = 93 trường hợp, không nút nào che đường quái hay ô xây tháp (`docs/hud_layout_check.txt`) | ✅ (`img/hud_mobile_stage20.jpg`) |
 
 ## 2.4 Điện thoại (điền sau khi build)
 | # | Test | Kết quả |

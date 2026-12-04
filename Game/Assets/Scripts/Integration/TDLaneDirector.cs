@@ -120,20 +120,19 @@ namespace TowerDefense.Gameplay
         public void DrawHud(float hudW, float hudH, int laneCount)
         {
             if (laneCount < 2) return;
-            var style = new GUIStyle(TDUiTheme.Label) { fontSize = 13, fontStyle = FontStyle.Bold, wordWrap = false };
+            var style = new GUIStyle(TDUiTheme.Label) { fontSize = 12, fontStyle = FontStyle.Bold, wordWrap = false, clipping = TextClipping.Clip };
             string text;
-            if (!Active) text = TDLoc.T("AI Chỉ Huy: TẮT", "AI Director: OFF");
-            else if (LastLane < 0) text = TDLoc.T("AI Chỉ Huy: đang quan sát...", "AI Director: watching...");
+            if (!Active) text = TDLoc.T("AI Chỉ Huy: tắt", "AI Director: off");
+            else if (LastLane < 0) text = TDLoc.T("AI Chỉ Huy: quan sát...", "AI Director: watching...");
             else
             {
-                text = TDLoc.T($"AI Chỉ Huy → Đường {LastLane + 1}", $"AI Director → Lane {LastLane + 1}");
+                text = TDLoc.T($"AI → Đường {LastLane + 1} ", $"AI → Lane {LastLane + 1} ");
                 for (int i = 0; i < LastProbs.Length; i++)
-                    text += $"   {TDLoc.T("Đ", "L")}{i + 1}: {LastProbs[i] * 100f:0}%";
+                    text += $" {TDLoc.T("Đ", "L")}{i + 1} {LastProbs[i] * 100f:0}%";
             }
-            var size = style.CalcSize(new GUIContent(text));
-            var rect = new Rect(10f, hudH - 40f, size.x + 24f, 30f);
+            var rect = TDHudLayout.AiChip; // a corner that covers no path or build spot
             GUI.Box(rect, "", TDUiTheme.PanelBox);
-            GUI.Label(new Rect(rect.x + 12f, rect.y + 5f, size.x, 22f), text, style);
+            GUI.Label(new Rect(rect.x + 10f, rect.y + 5f, rect.width - 20f, 22f), text, style);
         }
     }
 }

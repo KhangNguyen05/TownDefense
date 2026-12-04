@@ -411,6 +411,47 @@ namespace TowerDefense.Gameplay
             }
         }
 
+        public int ActiveSlotCount => activeSlots.Count;
+
+        const int RingSteps = 33;
+        static Texture2D circleTex;
+        static Texture2D[] ringTex;
+
+        static void EnsureRoundTextures()
+        {
+            if (circleTex != null) return;
+            const int n = 128;
+            float c = (n - 1) * 0.5f, outer = n * 0.5f - 1f, inner = outer - 9f;
+            circleTex = new Texture2D(n, n, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, hideFlags = HideFlags.HideAndDontSave };
+            var px = new Color32[n * n];
+            for (int y = 0; y < n; y++)
+                for (int x = 0; x < n; x++)
+                {
+                    float dist = Mathf.Sqrt((x - c) * (x - c) + (y - c) * (y - c));
+                    px[y * n + x] = new Color32(255, 255, 255, (byte)(Mathf.Clamp01(outer - dist + 0.5f) * 255));
+                }
+            circleTex.SetPixels32(px); circleTex.Apply();
+
+            ringTex = new Texture2D[RingSteps];
+            for (int k = 0; k < RingSteps; k++)
+            {
+                float frac = k / (float)(RingSteps - 1);
+                var t = new Texture2D(n, n, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, hideFlags = HideFlags.HideAndDontSave };
+                for (int y = 0; y < n; y++)
+                    for (int x = 0; x < n; x++)
+                    {
+                        float dx = x - c, dy = y - c, dist = Mathf.Sqrt(dx * dx + dy * dy);
+                        float a = Mathf.Clamp01(outer - dist + 0.5f) * Mathf.Clamp01(dist - inner + 0.5f);
+                        // Angle from 12 o'clock going clockwise (texture rows run bottom-up).
+                        float ang = Mathf.Repeat(Mathf.Atan2(dx, dy) / (Mathf.PI * 2f), 1f);
+                        if (ang > frac) a *= 0.18f;
+                        px[y * n + x] = new Color32(255, 255, 255, (byte)(a * 255));
+                    }
+                t.SetPixels32(px); t.Apply();
+                ringTex[k] = t;
+            }
+        }
+
         private void OnGUI()
         {
             if (activeSlots.Count == 0) return;
@@ -422,39 +463,29 @@ namespace TowerDefense.Gameplay
             Matrix4x4 prevMatrix = GUI.matrix;
             GUI.matrix = Matrix4x4.TRS(Vector3.zero, Quaternion.identity, new Vector3(scale, scale, 1f));
 
-            GUIStyle nameStyle = new GUIStyle(TDUiTheme.CenterLabel) { fontSize = 12, fontStyle = FontStyle.Bold, wordWrap = true };
-            GUIStyle statusStyle = new GUIStyle(TDUiTheme.CenterLabel) { fontSize = 11, wordWrap = false };
             GUIStyle toastStyle = new GUIStyle(TDUiTheme.PanelBox) { fontSize = 14, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };
 
-            // Place NPC support cards neatly at the BOTTOM-RIGHT corner!
-            float cardW = 176f;
-            float cardH = 78f;
-            float gap = 8f;
-            float startX = hudW - 12f - activeSlots.Count * cardW - (activeSlots.Count - 1) * gap;
-            float cardY = hudH - cardH - 10f;
+            // Round NPC buttons (Kingdom Rush style) in the corner TDHudLayout found free of paths and build spots.
+            EnsureRoundTextures();
+            Rect group = TDHudLayout.Npc;
+            float d = TDHudLayout.NpcSize, gap = TDHudLayout.NpcGap;
+            GUIStyle cdStyle = new GUIStyle(TDUiTheme.CenterLabel) { fontSize = 20, fontStyle = FontStyle.Bold };
+            GUIStyle tagStyle = new GUIStyle(TDUiTheme.CenterLabel) { fontSize = 11, fontStyle = FontStyle.Bold };
 
             for (int i = 0; i < activeSlots.Count; i++)
             {
                 NpcSkillDef def = activeSlots[i];
                 float cd = cooldownTimers[i];
-                Rect r = new Rect(startX + i * (cardW + gap), cardY, cardW, cardH);
+                Rect r = TDHudLayout.NpcVertical
+                    ? new Rect(group.x + 8f, group.y + 8f + i * (d + gap), d, d)
+                    : new Rect(group.x + 8f + i * (d + gap), group.y + 8f, d, d);
 
                 bool ready = cd <= 0f;
-                GUI.enabled = ready;
-                if (GUI.Button(r, "", TDUiTheme.Button))
-                {
-                    if (def.needsGroundClick)
-                    {
-                        targetingSlotIndex = i;
-                        string n = GetSkillName(def.id, def.name);
-                        ShowToast(TDLoc.T($"Bấm chuột trái lên bản đồ để thả {n} (Chuột phải để hủy)", $"Left-click map to cast {n} (Right-click to cancel)"));
-                    }
-                    else
-                    {
-                        ExecuteSkill(i, Vector3.zero);
-                    }
-                }
-                GUI.enabled = true;
+                bool targeting = targetingSlotIndex == i;
+
+                GUI.color = new Color(0.12f, 0.1f, 0.09f, 0.92f);
+                GUI.DrawTexture(r, circleTex);
+                GUI.color = Color.white;
 
                 Sprite sp = GetPortrait(def.id);
                 if (sp != null && sp.texture != null)
@@ -462,15 +493,36 @@ namespace TowerDefense.Gameplay
                     Texture2D tex = sp.texture;
                     Rect tr = sp.textureRect;
                     Rect uv = new Rect(tr.x / tex.width, tr.y / tex.height, tr.width / tex.width, tr.height / tex.height);
-                    GUI.DrawTextureWithTexCoords(new Rect(r.x + 8, r.y + 15, 48, 48), tex, uv, true);
+                    float pad = d * 0.18f;
+                    GUI.color = ready ? Color.white : new Color(0.55f, 0.55f, 0.55f, 1f);
+                    GUI.DrawTextureWithTexCoords(new Rect(r.x + pad, r.y + pad, d - pad * 2f, d - pad * 2f), tex, uv, true);
+                    GUI.color = Color.white;
                 }
 
-                string displayName = GetSkillName(def.id, def.name);
-                string status = targetingSlotIndex == i
-                    ? TDLoc.T("Chọn vị trí...", "Pick spot...")
-                    : (ready ? TDLoc.T("Sẵn sàng", "Ready") : TDLoc.T($"Hồi: {Mathf.CeilToInt(cd)}s", $"CD: {Mathf.CeilToInt(cd)}s"));
-                GUI.Label(new Rect(r.x + 58, r.y + 8, 112, 38), displayName, nameStyle);
-                GUI.Label(new Rect(r.x + 58, r.y + 48, 112, 22), status, statusStyle);
+                // Rim: gold when ready, filling clockwise while cooling down, bright when picking a spot.
+                float frac = ready ? 1f : 1f - Mathf.Clamp01(cd / Mathf.Max(0.01f, def.cooldown));
+                GUI.color = targeting ? new Color(1f, 0.95f, 0.4f, 1f) : (ready ? new Color(0.98f, 0.78f, 0.32f, 1f) : new Color(0.55f, 0.75f, 1f, 1f));
+                GUI.DrawTexture(r, ringTex[Mathf.Clamp(Mathf.RoundToInt(frac * (RingSteps - 1)), 0, RingSteps - 1)]);
+                GUI.color = Color.white;
+
+                if (!ready) GUI.Label(r, Mathf.CeilToInt(cd).ToString(), cdStyle);
+                if (targeting) GUI.Label(new Rect(r.x - 10f, r.yMax - 16f, d + 20f, 16f), TDLoc.T("Chọn chỗ", "Pick spot"), tagStyle);
+
+                GUI.enabled = ready;
+                if (GUI.Button(r, new GUIContent("", GetSkillName(def.id, def.name)), GUIStyle.none))
+                {
+                    if (def.needsGroundClick)
+                    {
+                        targetingSlotIndex = i;
+                        string n = GetSkillName(def.id, def.name);
+                        ShowToast(TDLoc.T($"Chạm lên bản đồ để thả {n} (chuột phải để hủy)", $"Tap the map to cast {n} (right-click to cancel)"));
+                    }
+                    else
+                    {
+                        ExecuteSkill(i, Vector3.zero);
+                    }
+                }
+                GUI.enabled = true;
             }
 
             if (toastTimer > 0f && !string.IsNullOrEmpty(toastMessage))

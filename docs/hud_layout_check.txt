@@ -1,0 +1,97 @@
+        Stage_01 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_02 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_03 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_04 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_05 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_06 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_07 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1448, y:597, width:92, height:92) vert=False ai=-
+        Stage_08 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1448, y:597, width:92, height:92) vert=False ai=-
+        Stage_09 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1448, y:597, width:92, height:92) vert=False ai=-
+        Stage_10 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1362, y:597, width:178, height:92) vert=False ai=-
+        Stage_11 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1362, y:597, width:178, height:92) vert=False ai=-
+        Stage_12 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1362, y:597, width:178, height:92) vert=False ai=-
+        Stage_13 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=-
+        Stage_14 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=-
+        Stage_15 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=-
+        Stage_16 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=-
+        Stage_17 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_18 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_19 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_20 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_21 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_22 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_23 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_24 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_25 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_26 2400x1080 screen=2400x1080 score=0 zoom=1.09 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_27 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_28 2400x1080 screen=2400x1080 score=0 zoom=1.00 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_29 2400x1080 screen=2400x1080 score=0 zoom=1.09 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_30 2400x1080 screen=2400x1080 score=0 zoom=1.09 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_Endless 2400x1080 screen=2400x1080 score=0 zoom=1.05 npc=(x:1276, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_01 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_02 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_03 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_04 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_05 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_06 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_07 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:1139, y:597, width:92, height:92) vert=False ai=-
+        Stage_08 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:1139, y:597, width:92, height:92) vert=False ai=-
+        Stage_09 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:1139, y:597, width:92, height:92) vert=False ai=-
+        Stage_10 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:1053, y:597, width:178, height:92) vert=False ai=-
+        Stage_11 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:1053, y:597, width:178, height:92) vert=False ai=-
+        Stage_12 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:1053, y:597, width:178, height:92) vert=False ai=-
+        Stage_13 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=-
+        Stage_14 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=-
+        Stage_15 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=-
+        Stage_16 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=-
+        Stage_17 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_18 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_19 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_20 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_21 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_22 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_23 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_24 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_25 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_26 1920x1080 screen=1920x1080 score=0 zoom=1.05 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_27 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_28 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_29 1920x1080 screen=1920x1080 score=0 zoom=1.05 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_30 1920x1080 screen=1920x1080 score=0 zoom=1.05 npc=(x:1139, y:425, width:92, height:264) vert=True ai=(x:8, y:659, width:250, height:30)
+        Stage_Endless 1920x1080 screen=1920x1080 score=0 zoom=1.00 npc=(x:967, y:597, width:264, height:92) vert=False ai=(x:8, y:659, width:250, height:30)
+        Stage_01 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_02 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_03 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_04 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_05 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_06 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=- vert=False ai=-
+        Stage_07 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1221, y:891, width:92, height:92) vert=False ai=-
+        Stage_08 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1221, y:891, width:92, height:92) vert=False ai=-
+        Stage_09 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1221, y:891, width:92, height:92) vert=False ai=-
+        Stage_10 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1135, y:891, width:178, height:92) vert=False ai=-
+        Stage_11 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1135, y:891, width:178, height:92) vert=False ai=-
+        Stage_12 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1135, y:891, width:178, height:92) vert=False ai=-
+        Stage_13 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=-
+        Stage_14 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=-
+        Stage_15 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=-
+        Stage_16 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=-
+        Stage_17 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_18 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_19 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_20 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_21 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_22 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_23 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_24 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_25 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_26 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_27 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_28 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_29 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_30 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+        Stage_Endless 2048x1536 screen=2048x1536 score=0 zoom=1.00 npc=(x:1049, y:891, width:264, height:92) vert=False ai=(x:8, y:953, width:250, height:30)
+diagnostics: []
+compileMs: 1570
+executeMs: 114018
+assemblyName: PipelineRunScript_Shots_9af360622ccb4ea1b853294ea59f8604
