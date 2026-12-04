@@ -138,6 +138,7 @@ namespace TowerDefense.Gameplay
             gameCam.cullingMask &= ~(1 << BoardLayer);
             SetRigActive(true);
             if (!Placed) Time.timeScale = 0f; // wait until the board is on the table
+            if (!CameraAllowed) UnityEngine.Android.Permission.RequestUserPermission(UnityEngine.Android.Permission.Camera);
         }
 
         void Update()
@@ -258,6 +259,49 @@ namespace TowerDefense.Gameplay
             PlaceAt(ArCamera.transform.position + fwd * 0.55f + Vector3.down * 0.55f);
         }
 
+        static bool CameraAllowed =>
+            Application.platform != RuntimePlatform.Android ||
+            UnityEngine.Android.Permission.HasUserAuthorizedPermission(UnityEngine.Android.Permission.Camera);
+
+        /// <summary>Why AR is not ready, in words the player can act on.</summary>
+        static string StatusText()
+        {
+            if (Application.isEditor)
+                return TDLoc.T("Đang chạy trong Editor: không có AR thật.", "Running in the Editor: no real AR.");
+            if (!CameraAllowed)
+                return TDLoc.T("Game chưa được cấp quyền Camera. Vào Cài đặt > Ứng dụng > TowerDefense > Quyền > Camera, rồi bấm Thử lại AR.",
+                    "Camera permission is off. Allow it in Settings > Apps > Permissions, then tap Retry AR.");
+            switch (ARSession.state)
+            {
+                case ARSessionState.None:
+                case ARSessionState.CheckingAvailability:
+                case ARSessionState.Installing:
+                case ARSessionState.SessionInitializing:
+                    return TDLoc.T($"Đang khởi động AR... ({ARSession.state})", $"Starting AR... ({ARSession.state})");
+                case ARSessionState.NeedsInstall:
+                    return TDLoc.T("Cần cài/cập nhật \"Google Play Services for AR\" trên CH Play, rồi bấm Thử lại AR.",
+                        "Install/update \"Google Play Services for AR\" from Play Store, then tap Retry AR.");
+                default:
+                    return TDLoc.T($"Máy không hỗ trợ AR ({ARSession.state}).", $"AR not available on this device ({ARSession.state}).");
+            }
+        }
+
+        void RetrySession()
+        {
+            if (!CameraAllowed) UnityEngine.Android.Permission.RequestUserPermission(UnityEngine.Android.Permission.Camera);
+            StartCoroutine(RetryRoutine());
+        }
+
+        System.Collections.IEnumerator RetryRoutine()
+        {
+            if (ARSession.state == ARSessionState.NeedsInstall) yield return ARSession.Install();
+            yield return ARSession.CheckAvailability();
+            sessionGo.SetActive(false);
+            yield return null;
+            sessionGo.SetActive(true);
+            sessionGo.GetComponent<ARSession>().Reset();
+        }
+
         public void Replace()
         {
             Placed = false;
@@ -279,7 +323,10 @@ namespace TowerDefense.Gameplay
                 var style = new GUIStyle(TDUiTheme.CenterLabel) { fontSize = 16, wordWrap = true };
                 GUI.Label(new Rect(20, h * 0.75f + 8, w - 40, 40), ArSupported
                     ? TDLoc.T("Quét chậm mặt bàn. Khi thấy lưới, chạm vào đó để đặt bản đồ.", "Scan the table slowly, then tap the grid to place the map.")
-                    : TDLoc.T("Máy không hỗ trợ AR (hoặc đang chạy trong Editor).", "AR not available on this device (or in the Editor)."), style);
+                    : StatusText(), style);
+                if (!ArSupported && Application.platform == RuntimePlatform.Android &&
+                    GUI.Button(new Rect(w - 170, h * 0.75f - 54, 160, 44), TDLoc.T("Thử lại AR", "Retry AR"), TDUiTheme.SmallButton))
+                    RetrySession();
                 float bw = 300f, by = h * 0.75f + 56f;
                 if (GUI.Button(new Rect(w / 2 - bw - 10, by, bw, 46), TDLoc.T("Đặt trước camera", "Place in front of camera"), TDUiTheme.Button))
                     PlaceInFrontOfCamera();
